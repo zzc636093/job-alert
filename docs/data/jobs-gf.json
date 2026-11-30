@@ -1,6 +1,198 @@
 {
  "jobs": [
   {
+   "site": "saramin",
+   "id": "55708232",
+   "title": "[현대카드/본사] CLM팀 채용 - 마케팅/프로그램운영/SQL",
+   "company": "(주)씨아이템프러리",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55708232",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 영등포구 · 경력무관 · 학력무관 · 계약직 · 3,610 만원",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "saramin:55708232",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55700325",
+   "title": "마케팅 배너 기획 및 CRM 운영자",
+   "company": "(주)케이뱅크",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700325",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/13(일)",
+   "meta": "서울 중구 · 신입·경력 · 학력무관 · 계약직",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "saramin:55700325",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55691140",
+   "title": "2026년도 하반기 마케팅 직무 경력직원 채용",
+   "company": "에셋플러스자산운용(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55691140",
+   "posted": "2026-11-27",
+   "deadline": "~ 12/06(일)",
+   "meta": "경기 성남시 분당구 · 경력 · 학력무관 · 계약직·인턴직",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "saramin:55691140",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55677477",
+   "title": "[유니크자산운용] 자산운용 마케팅 본부장(IPO 및 코벤펀드)",
+   "company": "유니크자산운용(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55677477",
+   "posted": "2026-11-26",
+   "deadline": "~ 01/25(월)",
+   "meta": "서울 강남구 · 경력10년↑ · 초대졸↑ · 정규직·무기계약직",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "saramin:55677477",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50457091",
+   "title": "마케팅 배너 기획 및 CRM 운영자",
+   "company": "㈜케이뱅크은행",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50457091",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 중구 · 은행·금융, 마케팅기획, CRM마케터 · 신입·경력",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "jobkorea:50457091",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50456409",
+   "title": "Media&Marketing실 '디지털 채널 및 콘텐츠 담당' 경력채용(대리-과장급)",
+   "company": "한화생명보험㈜한화그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50456409",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "콘텐츠"
+   ],
+   "key": "jobkorea:50456409",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50446922",
+   "title": "광고마케팅(블로그,검색) 신입 & 경력 정규직 직원모집",
+   "company": "㈜보험닷컴",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50446922",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 종로구 · 증권·보험·카드, 퍼포먼스마케터, 온라인마케터, 홍보 · 즉시 지원",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "jobkorea:50446922",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50445231",
+   "title": "문화 콘텐츠 어시스턴트 (체험형 인턴)",
+   "company": "카카오뱅크",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445231",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 성남시 · 은행·금융, 마케팅기획 · 신입",
+   "keywords": [
+    "콘텐츠"
+   ],
+   "key": "jobkorea:50445231",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50442920",
+   "title": "[토스증권] 마케팅 디자인 어시스턴트 (Marketing Design Assistant)",
+   "company": "토스증권㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50442920",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 증권·보험·카드, 그래픽디자이너 · 월급 240만원~",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "jobkorea:50442920",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50441896",
+   "title": "사무보조(수수료담당, 총무업무, 마케팅, 웹개발 등)채용",
+   "company": "㈜리치금융서비스",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50441896",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 금천구 · 증권·보험·카드, 사무담당자, 노무사, 경리 · 시급 ~11,000원",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "jobkorea:50441896",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50436225",
+   "title": "(현대카드/연3610) 제휴마케팅팀 납부관리/수수료정산 채용",
+   "company": "㈜제이앤비컨설팅",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436225",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 외 5 · 증권·보험·카드, 사무담당자, 사무보조, 회계담당자 · 연봉 3,610~4,000만원",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "jobkorea:50436225",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50385461",
+   "title": "[두물머리투자자문] 사업지원 및 마케팅 경력 채용 공고",
+   "company": "두물머리투자자문",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50385461",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 은행·금융, 마케팅기획 · 즉시 지원",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "jobkorea:50385461",
+   "first_seen": "2026-11-30T16:58:14+09:00",
+   "last_seen": "2026-11-30T16:58:14+09:00"
+  },
+  {
    "site": "kofia",
    "id": "43338",
    "title": "[신한투자증권] 데이터마케팅부 경력직 채용",
@@ -14,7 +206,7 @@
    ],
    "key": "kofia:43338",
    "first_seen": "2026-11-30T15:14:41+09:00",
-   "last_seen": "2026-11-30T15:35:32+09:00"
+   "last_seen": "2026-11-30T16:58:14+09:00"
   },
   {
    "site": "kofia",
@@ -30,7 +222,7 @@
    ],
    "key": "kofia:43331",
    "first_seen": "2026-11-30T15:14:41+09:00",
-   "last_seen": "2026-11-30T15:35:32+09:00"
+   "last_seen": "2026-11-30T16:58:14+09:00"
   },
   {
    "site": "kofia",
@@ -46,7 +238,7 @@
    ],
    "key": "kofia:43330",
    "first_seen": "2026-11-30T15:14:41+09:00",
-   "last_seen": "2026-11-30T15:35:32+09:00"
+   "last_seen": "2026-11-30T16:58:14+09:00"
   },
   {
    "site": "kofia",
@@ -62,7 +254,7 @@
    ],
    "key": "kofia:43322",
    "first_seen": "2026-11-30T15:14:41+09:00",
-   "last_seen": "2026-11-30T15:35:32+09:00"
+   "last_seen": "2026-11-30T16:58:14+09:00"
   },
   {
    "site": "kofia",
@@ -78,7 +270,7 @@
    ],
    "key": "kofia:43321",
    "first_seen": "2026-11-30T15:14:41+09:00",
-   "last_seen": "2026-11-30T15:35:32+09:00"
+   "last_seen": "2026-11-30T16:58:14+09:00"
   },
   {
    "site": "kofia",
@@ -94,10 +286,10 @@
    ],
    "key": "kofia:43320",
    "first_seen": "2026-11-30T15:14:41+09:00",
-   "last_seen": "2026-11-30T15:35:32+09:00"
+   "last_seen": "2026-11-30T16:58:14+09:00"
   }
  ],
- "updated": "2026-11-30T15:35:32+09:00",
+ "updated": "2026-11-30T16:58:14+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -109,11 +301,11 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 304
+   "count": 655
   },
   "jobkorea": {
    "ok": true,
-   "count": 180
+   "count": 340
   },
   "kofia": {
    "ok": true,
