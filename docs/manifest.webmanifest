@@ -1,0 +1,16 @@
+{
+  "name": "채용 알리미",
+  "short_name": "채용알리미",
+  "description": "금투협·사람인·잡코리아·잡플래닛 키워드 채용공고 모아보기",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f8",
+  "theme_color": "#14213d",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

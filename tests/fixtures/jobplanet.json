@@ -1,0 +1,4 @@
+{"status":"success","code":200,"data":{"search_result":{"meta":{"total":2},"jobs":[
+{"id":1832017,"sponsored":false,"jd":{"job_type":{"name":"정규직","id":3},"end_at":"2026-12-19T14:59:59Z","cities":["서울"],"created_at":"2026-11-14T04:31:28Z","title":"비트코인 선물 프랍 트레이더 모집","url":"/companies/529836/job_postings/1832017/slug?_rs_act=search","jobkorea_posting_id":50352144,"deadline_message":null,"career_text":"1년↑"},"company":{"name":"다트원에이티","id":529836}},
+{"id":1850825,"sponsored":false,"jd":{"job_type":{"name":"정규직","id":3},"end_at":null,"cities":["경기"],"created_at":"2026-11-19T22:32:10Z","title":"트레이더스 화서점 베이커리 경력직 모집","url":"/companies/73985/job_postings/1850825/x","jobkorea_posting_id":null,"deadline_message":"상시채용","career_text":"경력무관"},"company":{"name":"(주)SPC삼립"}}
+]}}}

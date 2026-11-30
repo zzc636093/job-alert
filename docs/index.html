@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14213d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="채용알리미">
+<title>채용 알리미</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root {
+    --navy: #14213d; --navy-2: #1f3366; --bg: #f4f5f8; --card: #fff; --ink: #161a23;
+    --sub: #5d6575; --line: #e5e7ee; --new: #e4572e; --star: #f2a900;
+    --kofia: #1f3366; --saramin: #2c6bed; --jobkorea: #0f9d6e; --jobplanet: #00a3c4;
+  }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink);
+    font-family: "Pretendard Variable", Pretendard, -apple-system, system-ui, sans-serif; }
+  button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+
+  header { position: sticky; top: 0; z-index: 10; background: var(--navy); color: #fff;
+    padding: calc(env(safe-area-inset-top) + 14px) 16px 12px; }
+  .top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  h1 { font-size: 19px; margin: 0; letter-spacing: -.3px; }
+  .updated { font-size: 12px; opacity: .7; margin-top: 2px; }
+  .refresh { width: 36px; height: 36px; border-radius: 10px; background: rgba(255,255,255,.12);
+    display: grid; place-items: center; font-size: 17px; }
+  .refresh.spin { animation: spin .8s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  .search { margin-top: 12px; position: relative; }
+  .search input { width: 100%; height: 40px; border-radius: 11px; border: 0; padding: 0 12px 0 36px;
+    font: inherit; font-size: 15px; background: rgba(255,255,255,.95); color: var(--ink); outline: none; }
+  .search::before { content: "⌕"; position: absolute; left: 12px; top: 8px; font-size: 19px; color: #8a90a0; }
+
+  .tabs { display: flex; gap: 4px; margin-top: 12px; background: rgba(255,255,255,.1); padding: 3px; border-radius: 11px; }
+  .tabs button { flex: 1; height: 32px; border-radius: 9px; font-size: 14px; font-weight: 600; opacity: .75; }
+  .tabs button.on { background: #fff; color: var(--navy); opacity: 1; }
+  .tabs .count { font-size: 11px; font-weight: 700; margin-left: 3px; }
+
+  .filters { padding: 10px 12px 4px; display: flex; flex-direction: column; gap: 8px; }
+  .row { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 0 4px; }
+  .row::-webkit-scrollbar { display: none; }
+  .chip { flex: none; height: 30px; padding: 0 12px; border-radius: 15px; background: #fff;
+    border: 1px solid var(--line); font-size: 13px; font-weight: 600; color: var(--sub); white-space: nowrap; }
+  .chip.on { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .chip .n { font-weight: 500; opacity: .7; margin-left: 2px; }
+
+  .warn { margin: 8px 16px 0; padding: 9px 12px; border-radius: 10px; background: #fff4e5;
+    color: #8a4b00; font-size: 12.5px; line-height: 1.45; }
+
+  main { padding: 6px 12px calc(env(safe-area-inset-bottom) + 24px); }
+  .day { font-size: 12.5px; font-weight: 700; color: var(--sub); margin: 14px 6px 6px; }
+  .card { background: var(--card); border-radius: 14px; padding: 13px 14px 12px; margin-bottom: 8px;
+    border: 1px solid var(--line); display: block; color: inherit; text-decoration: none; position: relative; }
+  .card.isnew { border-color: #f6c7b8; box-shadow: 0 0 0 1px #f6c7b8 inset; }
+  .card .head { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; padding-right: 64px; }
+  .badge { font-size: 11px; font-weight: 700; color: #fff; padding: 2px 7px; border-radius: 6px; }
+  .badge.kofia { background: var(--kofia); } .badge.saramin { background: var(--saramin); }
+  .badge.jobkorea { background: var(--jobkorea); } .badge.jobplanet { background: var(--jobplanet); }
+  .newtag { font-size: 11px; font-weight: 800; color: var(--new); }
+  .company { font-size: 13px; color: var(--sub); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .title { font-size: 15.5px; font-weight: 700; line-height: 1.38; letter-spacing: -.2px; margin: 0 0 6px; word-break: keep-all; }
+  .meta { font-size: 12.5px; color: var(--sub); line-height: 1.45; }
+  .foot { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; font-size: 12px; color: var(--sub); }
+  .kw { background: #eef1f8; color: var(--navy-2); font-weight: 600; padding: 2px 7px; border-radius: 6px; }
+  .dl { color: var(--new); font-weight: 600; }
+  .acts { position: absolute; right: 6px; top: 6px; display: flex; }
+  .acts button { width: 34px; height: 34px; font-size: 18px; color: #b3b8c4; border-radius: 9px; }
+  .acts button.on { color: var(--star); }
+  .empty { text-align: center; color: var(--sub); padding: 60px 20px; font-size: 14px; line-height: 1.6; }
+  .more { display: block; width: 100%; height: 44px; margin-top: 4px; border-radius: 12px; background: #fff;
+    border: 1px solid var(--line); font-weight: 600; color: var(--navy); }
+  .toast { position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom) + 20px); transform: translateX(-50%);
+    background: rgba(20,33,61,.94); color: #fff; padding: 10px 16px; border-radius: 12px; font-size: 13px;
+    opacity: 0; transition: opacity .2s; pointer-events: none; }
+  .toast.show { opacity: 1; }
+  .toast button { color: #9ec1ff; font-weight: 700; margin-left: 10px; pointer-events: auto; }
+</style>
+</head>
+<body>
+<header>
+  <div class="top">
+    <div>
+      <h1>채용 알리미</h1>
+      <div class="updated" id="updated">불러오는 중…</div>
+    </div>
+    <button class="refresh" id="refresh" aria-label="새로고침">↻</button>
+  </div>
+  <div class="search"><input id="q" type="search" placeholder="회사명·제목 검색" autocomplete="off"></div>
+  <div class="tabs" id="tabs">
+    <button data-tab="new" class="on">새 공고<span class="count" id="c-new"></span></button>
+    <button data-tab="all">전체<span class="count" id="c-all"></span></button>
+    <button data-tab="saved">저장함<span class="count" id="c-saved"></span></button>
+  </div>
+</header>
+
+<div id="warn"></div>
+<div class="filters">
+  <div class="row" id="sites"></div>
+  <div class="row" id="kws"></div>
+</div>
+<main id="list"></main>
+<div class="toast" id="toast"></div>
+
+<script>
+const SITES = { kofia: "금투협", saramin: "사람인", jobkorea: "잡코리아", jobplanet: "잡플래닛" };
+const PAGE = 60;
+
+// 브라우저 저장소: 기기별 개인 상태(저장함/숨김/마지막 확인 시각). 막혀 있어도 앱은 동작.
+const store = {
+  get(k, d) { try { const v = localStorage.getItem("ja:" + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("ja:" + k, JSON.stringify(v)); } catch {} },
+};
+
+const state = {
+  data: null, tab: "new", site: "all", kw: "all", q: "", limit: PAGE,
+  saved: new Set(store.get("saved", [])),
+  hidden: new Set(store.get("hidden", [])),
+  // '새 공고' 기준: 직전 방문 시각 (처음이면 최근 3일)
+  since: store.get("lastVisit", new Date(Date.now() - 3 * 864e5).toISOString()),
+};
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const ts = (iso) => new Date(iso).getTime();
+
+function relTime(iso) {
+  const m = Math.round((Date.now() - ts(iso)) / 6e4);
+  if (m < 1) return "방금";
+  if (m < 60) return `${m}분 전`;
+  if (m < 1440) return `${Math.round(m / 60)}시간 전`;
+  return `${Math.round(m / 1440)}일 전`;
+}
+function dayLabel(iso) {
+  const d = new Date(iso), t = new Date();
+  const k = (x) => x.toLocaleDateString("ko-KR", { timeZone: "Asia/Seoul" });
+  if (k(d) === k(t)) return "오늘 발견";
+  if (k(d) === k(new Date(Date.now() - 864e5))) return "어제 발견";
+  return d.toLocaleDateString("ko-KR", { timeZone: "Asia/Seoul", month: "long", day: "numeric", weekday: "short" }) + " 발견";
+}
+
+async function load(manual = false) {
+  $("#refresh").classList.add("spin");
+  try {
+    const res = await fetch(`data/jobs.json?t=${Date.now()}`, { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    state.data = await res.json();
+    if (manual) toast("최신 목록을 불러왔어요");
+  } catch (e) {
+    if (!state.data) state.data = { jobs: [] };
+    toast("목록을 불러오지 못했어요");
+  } finally {
+    $("#refresh").classList.remove("spin");
+    render();
+  }
+}
+
+function isNew(j) { return ts(j.first_seen) > ts(state.since); }
+
+function base() {
+  return (state.data?.jobs ?? []).filter((j) => !state.hidden.has(j.key));
+}
+
+function filtered() {
+  const q = state.q.trim().toLowerCase();
+  return base().filter((j) => {
+    if (state.tab === "new" && !isNew(j)) return false;
+    if (state.tab === "saved" && !state.saved.has(j.key)) return false;
+    if (state.site !== "all" && j.site !== state.site) return false;
+    if (state.kw !== "all" && !(j.keywords ?? []).includes(state.kw)) return false;
+    if (q && !`${j.title} ${j.company} ${j.meta}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+}
+
+function chips(el, items, current, key) {
+  el.innerHTML = items.map(([v, label, n]) =>
+    `<button class="chip ${v === current ? "on" : ""}" data-${key}="${esc(v)}">${esc(label)}${n != null ? `<span class="n">${n}</span>` : ""}</button>`
+  ).join("");
+}
+
+function render() {
+  const d = state.data ?? { jobs: [] };
+  $("#updated").textContent = d.updated ? `마지막 수집 ${relTime(d.updated)}` : "아직 수집 전이에요";
+
+  // 수집 실패한 사이트 안내
+  const bad = Object.entries(d.sources ?? {}).filter(([, s]) => !s.ok).map(([k]) => SITES[k]);
+  $("#warn").innerHTML = bad.length ? `<div class="warn">⚠️ ${bad.join(", ")} 수집이 이번에 실패했어요. 다음 수집 때 다시 시도합니다.</div>` : "";
+
+  const all = base();
+  $("#c-new").textContent = all.filter(isNew).length || "";
+  $("#c-all").textContent = all.length || "";
+  $("#c-saved").textContent = all.filter((j) => state.saved.has(j.key)).length || "";
+  document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === state.tab));
+
+  const scope = all.filter((j) => state.tab !== "new" || isNew(j)).filter((j) => state.tab !== "saved" || state.saved.has(j.key));
+  const siteCount = (s) => scope.filter((j) => j.site === s).length;
+  chips($("#sites"), [["all", "전체 사이트", null], ...Object.entries(SITES).map(([k, v]) => [k, v, siteCount(k)])], state.site, "site");
+  const kws = [...new Set([...(d.keywords ?? []), ...all.flatMap((j) => j.keywords ?? [])])];
+  const kwCount = (k) => scope.filter((j) => (j.keywords ?? []).includes(k)).length;
+  chips($("#kws"), [["all", "전체 키워드", null], ...kws.map((k) => [k, "#" + k, kwCount(k)])], state.kw, "kw");
+
+  const list = filtered();
+  if (!list.length) {
+    const msg = state.tab === "new" ? "새로 올라온 공고가 없어요.<br>‘전체’ 탭에서 지난 공고를 볼 수 있어요."
+      : state.tab === "saved" ? "☆ 를 눌러 저장한 공고가 여기에 모여요."
+      : d.updated ? "조건에 맞는 공고가 없어요." : "첫 수집이 끝나면 여기에 공고가 표시돼요.";
+    $("#list").innerHTML = `<div class="empty">${msg}</div>`;
+    return;
+  }
+
+  let html = "", lastDay = "";
+  for (const j of list.slice(0, state.limit)) {
+    const day = dayLabel(j.first_seen);
+    if (day !== lastDay) { html += `<div class="day">${day}</div>`; lastDay = day; }
+    const saved = state.saved.has(j.key);
+    html += `
+      <a class="card ${isNew(j) ? "isnew" : ""}" href="${esc(j.url)}" target="_blank" rel="noopener">
+        <div class="head">
+          <span class="badge ${j.site}">${SITES[j.site]}</span>
+          ${isNew(j) ? '<span class="newtag">NEW</span>' : ""}
+          <span class="company">${esc(j.company)}</span>
+        </div>
+        <p class="title">${esc(j.title)}</p>
+        ${j.meta ? `<div class="meta">${esc(j.meta)}</div>` : ""}
+        <div class="foot">
+          ${(j.keywords ?? []).map((k) => `<span class="kw">#${esc(k)}</span>`).join("")}
+          ${j.deadline ? `<span class="dl">${esc(j.deadline)}</span>` : ""}
+          ${j.posted ? `<span>등록 ${esc(j.posted.slice(5).replace("-", "/"))}</span>` : ""}
+        </div>
+        <div class="acts">
+          <button data-save="${esc(j.key)}" class="${saved ? "on" : ""}" aria-label="저장">${saved ? "★" : "☆"}</button>
+          <button data-hide="${esc(j.key)}" aria-label="숨기기">✕</button>
+        </div>
+      </a>`;
+  }
+  if (list.length > state.limit) html += `<button class="more" id="more">더 보기 (${list.length - state.limit}건)</button>`;
+  $("#list").innerHTML = html;
+}
+
+let toastTimer;
+function toast(msg, undo) {
+  const t = $("#toast");
+  t.innerHTML = esc(msg) + (undo ? '<button id="undo">되돌리기</button>' : "");
+  t.classList.add("show");
+  if (undo) $("#undo").onclick = () => { undo(); t.classList.remove("show"); };
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove("show"), 3000);
+}
+
+// ── 이벤트 ──
+$("#tabs").addEventListener("click", (e) => {
+  const b = e.target.closest("button"); if (!b) return;
+  state.tab = b.dataset.tab; state.limit = PAGE; render(); scrollTo({ top: 0 });
+});
+$("#sites").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-site]"); if (!b) return;
+  state.site = b.dataset.site; state.limit = PAGE; render();
+});
+$("#kws").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-kw]"); if (!b) return;
+  state.kw = b.dataset.kw; state.limit = PAGE; render();
+});
+$("#q").addEventListener("input", (e) => { state.q = e.target.value; state.limit = PAGE; render(); });
+$("#refresh").addEventListener("click", () => load(true));
+$("#list").addEventListener("click", (e) => {
+  const s = e.target.closest("[data-save]"), h = e.target.closest("[data-hide]"), m = e.target.closest("#more");
+  if (m) { state.limit += PAGE; render(); return; }
+  if (!s && !h) return;
+  e.preventDefault();
+  if (s) {
+    const k = s.dataset.save;
+    state.saved.has(k) ? state.saved.delete(k) : state.saved.add(k);
+    store.set("saved", [...state.saved]);
+    toast(state.saved.has(k) ? "저장함에 담았어요" : "저장을 해제했어요");
+  } else {
+    const k = h.dataset.hide;
+    state.hidden.add(k); store.set("hidden", [...state.hidden]);
+    toast("공고를 숨겼어요", () => { state.hidden.delete(k); store.set("hidden", [...state.hidden]); render(); });
+  }
+  render();
+});
+
+// 앱을 떠날 때 '마지막 확인 시각' 갱신 → 다음에 열면 그 이후 공고만 NEW
+//   (공고 링크를 보고 금방 돌아온 경우엔 NEW 표시 유지, 30분 넘게 비웠으면 기준 갱신)
+let hiddenAt = 0;
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "hidden") {
+    hiddenAt = Date.now();
+    store.set("lastVisit", new Date().toISOString());
+  } else if (hiddenAt && Date.now() - hiddenAt > 30 * 6e4) {
+    state.since = new Date(hiddenAt).toISOString();
+    load();
+  }
+});
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+load();
+</script>
+</body>
+</html>
