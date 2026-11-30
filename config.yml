@@ -3,41 +3,49 @@
 #  (GitHub 웹에서 연필 아이콘으로 수정 → Commit 하면 바로 다시 수집)
 # ─────────────────────────────────────────────
 
-# 찾고 싶은 키워드 (사이트마다 이 단어로 검색)
-keywords:
-  - 트레이더
-  - 운용역
-  - 채권
-  - 주식운용
-  - 자산운용
+# 사람마다 따로: 키워드 / 제외어 / 알림 방식
+#   앱 주소 뒤에 ?p=아이디 를 붙이면 그 사람 화면이 열려요
+#   예) https://zzc636093.github.io/job-alert/?p=gf
+profiles:
 
-# 제목에 이 단어가 들어가면 버림 (노이즈 제거)
-#   예) '트레이더' 검색 시 '이마트 트레이더스' 매장 공고가 섞여 나옴
-exclude:
-  - 추심
-  - 메타트레이더
-  - 크리에이터
-  - 리딩
-  - 트레이더스
-  - 이마트
-  - 보험설계
-  - 텔레마케팅
+  me:                       # 아이디 (영어 소문자)
+    name: 도훈              # 앱 맨 위에 보일 이름
+    keywords:               # 찾을 키워드 (사이트마다 이 단어로 검색)
+      - 트레이더
+      - 운용역
+      - 채권
+      - 주식운용
+      - 자산운용
+    exclude:                # 제목에 이 단어가 있으면 버림
+      - 추심
+      - 메타트레이더
+      - 크리에이터
+      - 리딩
+      - 트레이더스
+      - 이마트
+      - 보험설계
+      - 텔레마케팅
+    title_only: true        # true = 제목에 키워드가 있는 공고만
+    notify: off             # 알림: digest(묶음) / each(하나씩) / off(끔)
 
-# true면 '제목'에 키워드가 있는 공고만 남김 (본문만 걸린 공고는 버림)
-title_only: true
+  gf:
+    name: 채용 알리미
+    keywords:
+      - 마케팅
+      - 콘텐츠
+    exclude:
+      - 텔레마케팅
+      - 보험
+    title_only: true
+    notify: digest
 
 # 수집할 사이트
+#   kofia(금투협)는 해외 접속을 막아서 윈도우 PC 수집기가 올린 걸 씀 → pc
 sites:
-  kofia: false      # 금융투자협회 채용안내
-  saramin: true    # 사람인
-  jobkorea: true   # 잡코리아
-  jobplanet: false  # 잡플래닛
+  kofia: pc
+  saramin: true
+  jobkorea: true
+  jobplanet: false
 
-# 금투협 게시판은 금융사 공고만 올라오므로,
-# true로 바꾸면 키워드와 상관없이 금투협 공고는 전부 받음
-kofia_all: false
-kofia_pages: 3          # 금투협 최근 몇 페이지(1페이지=10건)를 볼지
-
-pages_per_keyword: 1    # 사람인/잡코리아/잡플래닛 키워드당 검색 페이지 수
+pages_per_keyword: 1    # 키워드당 검색 페이지 수 (사람인 1페이지=40건, 잡코리아=20건)
 keep_days: 60           # 처음 발견 후 며칠 지난 공고는 목록에서 정리
-notify: true            # 새 공고 텔레그램 알림
