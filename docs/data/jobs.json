@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:41:57+09:00",
+ "updated": "2026-11-30T13:51:28+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -11,11 +11,11 @@
   "kofia": {
    "ok": false,
    "count": 0,
-   "error": "https://www.kofia.or.kr/brd/m_96/list.do?page=1 요청 실패: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofia.or.kr', port=443) at 0x7fc3c1027890>, 'Connection to www.kofia.or.kr t"
+   "error": "https://www.kofia.or.kr/brd/m_96/list.do?page=1 요청 실패: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofia.or.kr', port=443) at 0x7231ad8d3890>, 'Connection to www.kofia.or.kr t"
   },
   "saramin": {
    "ok": true,
-   "count": 174
+   "count": 143
   },
   "jobkorea": {
    "ok": true,
@@ -28,6 +28,198 @@
   }
  },
  "jobs": [
+  {
+   "site": "saramin",
+   "id": "55699496",
+   "title": "신기술금융사 농식품모태펀드(수산계정) 운용역",
+   "company": "(주)프로써치코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699496",
+   "posted": "2026-11-29",
+   "deadline": "채용시",
+   "meta": "서울 강남구 · 경력 3~7년 · 대졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55699496",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55690369",
+   "title": "[제니스그룹투자일임㈜] 투자자문운용본부 운용역 신입/경력",
+   "company": "제니스그룹투자일임주식회사",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690369",
+   "posted": "2026-11-27",
+   "deadline": "채용시",
+   "meta": "서울 서초구 · 신입·경력 · 대졸↑ · 계약직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55690369",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55665117",
+   "title": "리버스톤자산운용(주)에서 주식 운용지원을 모시고 있어요",
+   "company": "리버스톤자산운용(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55665117",
+   "posted": "2026-11-25",
+   "deadline": "~ 12/07(월)",
+   "meta": "서울 강남구 · 경력2년↑ · 고졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55665117",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55620197",
+   "title": "투자운용본부 운용역(펀드매니저) 신입, 경력직 채용",
+   "company": "에이엠에스자산운용(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55620197",
+   "posted": "2026-11-19",
+   "deadline": "~ 12/09(수)",
+   "meta": "서울 강남구 · 경력무관 · 고졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55620197",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55607090",
+   "title": "(주)퍼시픽캐피탈 투자운용역 경력 채용 공고",
+   "company": "(주)퍼시픽캐피탈",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55607090",
+   "posted": "2026-11-18",
+   "deadline": "~ 12/04(금)",
+   "meta": "서울 강남구 · 경력 5~15년 · 대졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55607090",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55586548",
+   "title": "[글로벌 사모펀드사] 투자운용역 채용 (4년 이상)",
+   "company": "(주)피너클써치",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586548",
+   "posted": "2026-11-16",
+   "deadline": "내일마감",
+   "meta": "서울 영등포구 · 경력 4~7년 · 대졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55586548",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50449860",
+   "title": "남산돈까스 트레이더스 연산점 채용",
+   "company": "101번지 남산돈까스 이마트트레이더스 연산점",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50449860",
+   "posted": "",
+   "deadline": "",
+   "meta": "부산 연제구 · 음식료·외식·프랜차이즈, 요리사, 조리사, 카페·레스토랑매니저 · 시급 10,700원~",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50449860",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50400456",
+   "title": "트레이더스 화서점 베이커리 경력직 모집",
+   "company": "(주) 삼립SPC그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50400456",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50400456",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50400403",
+   "title": "트레이더스 동탄점 베이커리 정직원 모집",
+   "company": "(주) 삼립SPC그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50400403",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50400403",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50400715",
+   "title": "트레이더스 송림점 주간 보안사원 모집",
+   "company": "㈜이세큐",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50400715",
+   "posted": "",
+   "deadline": "",
+   "meta": "인천 제물포구 · 시설관리·보안·경비, 경호·경비 · 월급 ~220만원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50400715",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50363370",
+   "title": "마곡역 트레이더스 내 직원식당 조리담당,부담당 모집",
+   "company": "본푸드서비스㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50363370",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강서구 · 음식료·외식·프랜차이즈, 요리사, 조리사, 주방보조 · 연봉 3,000~3,960만원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50363370",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50325925",
+   "title": "[주5일근무/정규직]이마트 트레이더스 의정부점 정규직 제빵사원모집",
+   "company": "㈜한우리종합컨설팅",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50325925",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 의정부시 외 5 · 음식료·외식·프랜차이즈, 조리사, 제과제빵사, 카페·레스토랑매니저 · 연봉 ~4,200만원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50325925",
+   "first_seen": "2026-11-30T13:51:28+09:00",
+   "last_seen": "2026-11-30T13:51:28+09:00"
+  },
   {
    "site": "saramin",
    "id": "55705703",
@@ -276,7 +468,7 @@
    ],
    "key": "saramin:55703157",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "saramin",
@@ -873,7 +1065,7 @@
    ],
    "key": "saramin:55703182",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "saramin",
@@ -1403,7 +1595,7 @@
    ],
    "key": "saramin:55703218",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "saramin",
@@ -1711,7 +1903,7 @@
    ],
    "key": "saramin:55700038",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "saramin",
@@ -1760,7 +1952,7 @@
    ],
    "key": "saramin:55699504",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "saramin",
@@ -2433,7 +2625,7 @@
    ],
    "key": "saramin:55540735",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "saramin",
@@ -2513,7 +2705,7 @@
    ],
    "key": "jobkorea:50312868",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -2545,7 +2737,7 @@
    ],
    "key": "jobkorea:50352144",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -2561,7 +2753,7 @@
    ],
    "key": "jobkorea:50312822",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -2705,7 +2897,7 @@
    ],
    "key": "jobkorea:50397511",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -2721,7 +2913,7 @@
    ],
    "key": "jobkorea:50398937",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3027,7 +3219,7 @@
    ],
    "key": "jobkorea:50441356",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3107,7 +3299,7 @@
    ],
    "key": "jobkorea:50388347",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3123,7 +3315,7 @@
    ],
    "key": "jobkorea:50327091",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3139,7 +3331,7 @@
    ],
    "key": "jobkorea:50424933",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3219,7 +3411,7 @@
    ],
    "key": "jobkorea:50273359",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3235,7 +3427,7 @@
    ],
    "key": "jobkorea:50276197",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3251,7 +3443,7 @@
    ],
    "key": "jobkorea:50299886",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3283,7 +3475,7 @@
    ],
    "key": "jobkorea:50276178",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3332,7 +3524,7 @@
    ],
    "key": "jobkorea:50386937",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3348,7 +3540,7 @@
    ],
    "key": "jobkorea:50154787",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3364,7 +3556,7 @@
    ],
    "key": "jobkorea:50420636",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3380,7 +3572,7 @@
    ],
    "key": "jobkorea:50437971",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3636,7 +3828,7 @@
    ],
    "key": "jobkorea:50422194",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3652,7 +3844,7 @@
    ],
    "key": "jobkorea:50429484",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3668,7 +3860,7 @@
    ],
    "key": "jobkorea:50433681",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3684,7 +3876,7 @@
    ],
    "key": "jobkorea:50433139",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3700,7 +3892,7 @@
    ],
    "key": "jobkorea:50429239",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3716,7 +3908,7 @@
    ],
    "key": "jobkorea:50339850",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3732,7 +3924,7 @@
    ],
    "key": "jobkorea:50396518",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3748,7 +3940,7 @@
    ],
    "key": "jobkorea:50429201",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3764,7 +3956,7 @@
    ],
    "key": "jobkorea:50429218",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3780,7 +3972,7 @@
    ],
    "key": "jobkorea:50429171",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3796,7 +3988,7 @@
    ],
    "key": "jobkorea:50449257",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3812,7 +4004,7 @@
    ],
    "key": "jobkorea:50433705",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3828,7 +4020,7 @@
    ],
    "key": "jobkorea:50363433",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3844,7 +4036,7 @@
    ],
    "key": "jobkorea:50449254",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3860,7 +4052,7 @@
    ],
    "key": "jobkorea:50429271",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3876,7 +4068,7 @@
    ],
    "key": "jobkorea:50429186",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3892,7 +4084,7 @@
    ],
    "key": "jobkorea:50429065",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3908,7 +4100,7 @@
    ],
    "key": "jobkorea:50429254",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   },
   {
    "site": "jobkorea",
@@ -3924,7 +4116,7 @@
    ],
    "key": "jobkorea:50449255",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-11-30T13:41:57+09:00"
+   "last_seen": "2026-11-30T13:51:28+09:00"
   }
  ]
 }
