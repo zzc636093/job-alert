@@ -2,12 +2,14 @@ name: 채용공고 수집
 
 on:
   schedule:
-    - cron: "17 22 * * *"
-    - cron: "17 0-14/2 * * *"
+    - cron: "17 22,23 * * *"
+    - cron: "17 0-15 * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: [config.yml]
+    paths:
+      - config.yml
+      - docs/data/kofia_raw.json
 
 permissions:
   contents: write
@@ -30,10 +32,9 @@ jobs:
 
       - run: pip install -r requirements.txt
 
-      - name: 수집
+      - name: 수집 + 알림
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SECRETS_JSON: ${{ toJSON(secrets) }}
           APP_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: python scraper/collect.py
 
@@ -41,11 +42,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/jobs.json
+          git add docs/data/
           if git diff --staged --quiet; then
             echo "변경 없음"
-          else
-            git commit -m "data: $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M') 수집"
-            git pull --rebase --autostash
-            git push
+            exit 0
           fi
+          git commit -m "data: $(TZ=Asia/Seoul date +'%Y-%m-%d %H:%M') 수집"
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep 5
+          done
+          exit 1
