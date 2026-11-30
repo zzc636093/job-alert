@@ -1,16 +1,18 @@
-"""채용 알리미 수집기.
+"""채용 알리미 수집기 (사람별 프로필 지원).
 
-금투협 · 사람인 · 잡코리아 · 잡플래닛에서 키워드 공고를 모아
-docs/data/jobs.json 에 저장하고, 새 공고는 텔레그램으로 알려준다.
+config.yml 의 profiles 마다 키워드가 따로 있고,
+결과는 docs/data/jobs-<프로필>.json 에 저장되며 ntfy 로 새 공고 알림을 보낸다.
 
     python scraper/collect.py            # 수집 + 알림
     python scraper/collect.py --dry-run  # 저장/알림 없이 결과만 출력
+
+금투협은 해외(GitHub 서버) 접속을 막아서, 윈도우 PC가 올린
+docs/data/kofia_raw.json 을 읽어 키워드로 걸러 쓴다 (sites.kofia: pc).
 """
 
 from __future__ import annotations
 
 import argparse
-import html as htmllib
 import json
 import os
 import re
@@ -28,8 +30,9 @@ from bs4 import BeautifulSoup, Tag
 
 KST = timezone(timedelta(hours=9))
 ROOT = Path(__file__).resolve().parent.parent
-DATA_FILE = ROOT / "docs" / "data" / "jobs.json"
+DATA_DIR = ROOT / "docs" / "data"
 CONFIG_FILE = ROOT / "config.yml"
+KOFIA_RAW = DATA_DIR / "kofia_raw.json"
 
 SITE_NAMES = {"kofia": "금투협", "saramin": "사람인", "jobkorea": "잡코리아", "jobplanet": "잡플래닛"}
 
@@ -58,6 +61,9 @@ class Job:
     @property
     def key(self) -> str:
         return f"{self.site}:{self.id}"
+
+
+JOB_FIELDS = set(Job.__dataclass_fields__)
 
 
 # ───────────────────────── helpers ─────────────────────────
@@ -238,28 +244,62 @@ def parse_jobplanet(payload: dict) -> tuple[list[Job], dict[str, str]]:
     return jobs, jk_ids
 
 
+
+
+# ───────────────────────── config ─────────────────────────
+
+@dataclass
+class Profile:
+    id: str
+    name: str
+    keywords: list[str]
+    exclude: list[str] = field(default_factory=list)
+    title_only: bool = True
+    notify: str = "off"          # digest(묶음) | each(하나씩) | off
+
+    @property
+    def data_file(self) -> Path:
+        return DATA_DIR / f"jobs-{self.id}.json"
+
+
+def load_config(path: Path = CONFIG_FILE) -> tuple[dict, list[Profile]]:
+    cfg = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    raw_profiles = cfg.get("profiles")
+    if not raw_profiles:  # 예전 형식(맨 위에 keywords) 호환
+        raw_profiles = {"me": {k: cfg.get(k) for k in ("keywords", "exclude", "title_only") if k in cfg}}
+    profiles = []
+    for pid, p in raw_profiles.items():
+        p = p or {}
+        kws = [str(k).strip() for k in p.get("keywords") or [] if str(k).strip()]
+        if not kws:
+            continue
+        notify = p.get("notify", "off")
+        notify = "off" if notify in (False, None) else str(notify)
+        profiles.append(Profile(
+            id=re.sub(r"[^a-z0-9_-]", "", str(pid).lower()) or "me",
+            name=str(p.get("name") or pid),
+            keywords=kws,
+            exclude=[str(x).strip() for x in p.get("exclude") or [] if str(x).strip()],
+            title_only=bool(p.get("title_only", True)),
+            notify=notify,
+        ))
+    return cfg, profiles
+
+
+def site_mode(cfg: dict, site: str) -> str:
+    v = (cfg.get("sites") or {}).get(site, True)
+    return "pc" if v == "pc" else ("on" if v is True else "off")
+
+
 # ───────────────────────── collectors ─────────────────────────
 
-def collect_kofia(cfg: dict) -> list[Job]:
-    jobs: list[Job] = []
-    for page in range(1, int(cfg.get("kofia_pages", 3)) + 1):
-        r = fetch(f"https://www.kofia.or.kr/brd/m_96/list.do?page={page}")
-        jobs += parse_kofia(r.text)
-        time.sleep(1)
-    keywords = cfg["keywords"]
-    out = []
-    for j in jobs:
-        hay = norm(j.title + j.company)
-        j.keywords = [k for k in keywords if norm(k) in hay]
-        if j.keywords or cfg.get("kofia_all"):
-            out.append(j)
-    return out
+_jp_to_jk: dict[str, str] = {}
 
 
-def per_keyword(fn: Callable[[str, int], list[Job]], cfg: dict) -> list[Job]:
+def per_keyword(fn: Callable[[str, int], list[Job]], keywords: list[str], pages: int) -> list[Job]:
     out: list[Job] = []
-    for kw in cfg["keywords"]:
-        for page in range(1, int(cfg.get("pages_per_keyword", 1)) + 1):
+    for kw in keywords:
+        for page in range(1, pages + 1):
             for j in fn(kw, page):
                 j.keywords = [kw]
                 out.append(j)
@@ -267,25 +307,23 @@ def per_keyword(fn: Callable[[str, int], list[Job]], cfg: dict) -> list[Job]:
     return out
 
 
-def collect_saramin(cfg: dict) -> list[Job]:
+def collect_saramin(keywords: list[str], pages: int) -> list[Job]:
     def one(kw: str, page: int) -> list[Job]:
         url = (f"https://www.saramin.co.kr/zf_user/search/recruit?searchword={quote(kw)}"
                f"&recruitSort=reg_dt&recruitPageCount=40&recruitPage={page}")
         return parse_saramin(fetch(url).text)
-    return per_keyword(one, cfg)
+    return per_keyword(one, keywords, pages)
 
 
-def collect_jobkorea(cfg: dict) -> list[Job]:
+def collect_jobkorea(keywords: list[str], pages: int) -> list[Job]:
     def one(kw: str, page: int) -> list[Job]:
-        url = f"https://www.jobkorea.co.kr/Search/?stext={quote(kw)}&tabType=recruit&Page_No={page}"
+        # ord=RegDtDesc : 등록일순(최신순). 소문자 ord 여야 적용됨
+        url = f"https://www.jobkorea.co.kr/Search/?stext={quote(kw)}&tabType=recruit&ord=RegDtDesc&Page_No={page}"
         return parse_jobkorea(fetch(url).text)
-    return per_keyword(one, cfg)
+    return per_keyword(one, keywords, pages)
 
 
-_jp_to_jk: dict[str, str] = {}
-
-
-def collect_jobplanet(cfg: dict) -> list[Job]:
+def collect_jobplanet(keywords: list[str], pages: int) -> list[Job]:
     def one(kw: str, page: int) -> list[Job]:
         r = fetch(
             "https://www.jobplanet.co.kr/api/v3/job/search",
@@ -295,67 +333,90 @@ def collect_jobplanet(cfg: dict) -> list[Job]:
         jobs, jk = parse_jobplanet(r.json())
         _jp_to_jk.update(jk)
         return jobs
-    return per_keyword(one, cfg)
+    return per_keyword(one, keywords, pages)
 
 
-COLLECTORS: dict[str, Callable[[dict], list[Job]]] = {
-    "kofia": collect_kofia,
-    "saramin": collect_saramin,
-    "jobkorea": collect_jobkorea,
-    "jobplanet": collect_jobplanet,
-}
+def collect_kofia_online(keywords: list[str], pages: int) -> list[Job]:
+    jobs: list[Job] = []
+    for page in range(1, pages + 1):
+        jobs += parse_kofia(fetch(f"https://www.kofia.or.kr/brd/m_96/list.do?page={page}").text)
+        time.sleep(1)
+    return tag_kofia(jobs, keywords)
+
+
+def tag_kofia(jobs: list[Job], keywords: list[str]) -> list[Job]:
+    """금투협은 검색 없이 목록 전체를 받으므로, 제목·회사명에 든 키워드를 붙인다."""
+    out = []
+    for j in jobs:
+        hay = norm(j.title + j.company)
+        j.keywords = [k for k in keywords if norm(k) in hay]
+        if j.keywords:
+            out.append(j)
+    return out
+
+
+def load_kofia_raw(keywords: list[str], now: datetime) -> tuple[list[Job], dict]:
+    """윈도우 PC가 올린 금투협 원본 목록을 읽는다."""
+    if not KOFIA_RAW.exists():
+        return [], {"ok": False, "count": 0, "error": "PC 수집기가 아직 금투협 목록을 올리지 않았어요"}
+    raw = json.loads(KOFIA_RAW.read_text(encoding="utf-8-sig"))
+    jobs = [Job(**{k: v for k, v in r.items() if k in JOB_FIELDS and k != "keywords"}) for r in raw.get("jobs") or []]
+    status = {"ok": True, "count": len(jobs), "updated": raw.get("updated", "")}
+    try:
+        age = now - datetime.fromisoformat(raw["updated"])
+        if age > timedelta(days=2):
+            status = {**status, "ok": False, "error": f"PC 수집기가 {age.days}일째 금투협을 못 올렸어요 (PC가 꺼져 있었나요?)"}
+    except (KeyError, ValueError):
+        pass
+    return tag_kofia(jobs, keywords), status
 
 
 # ───────────────────────── filtering / merging ─────────────────────────
 
-def filter_jobs(jobs: Iterable[Job], cfg: dict) -> list[Job]:
-    excludes = [norm(x) for x in cfg.get("exclude") or []]
-    title_only = bool(cfg.get("title_only"))
+def for_profile(jobs: Iterable[Job], p: Profile) -> list[Job]:
+    """전체 수집 결과 중 이 사람의 키워드·제외어·제목필터에 맞는 것만 (키워드도 이 사람 것만 남김)."""
+    excludes = [norm(x) for x in p.exclude]
+    mine = set(p.keywords)
     out = []
     for j in jobs:
+        kws = [k for k in j.keywords if k in mine]
+        if not kws:
+            continue
         t = norm(j.title)
         if any(x and x in t for x in excludes):
             continue
-        if title_only and j.site != "kofia" and not any(norm(k) in t for k in j.keywords):
+        if p.title_only and j.site != "kofia" and not any(norm(k) in t for k in kws):
             continue
-        out.append(j)
+        out.append(Job(**{**asdict(j), "keywords": kws}))
     return out
 
 
 def dedupe(jobs: list[Job], jp_to_jk: dict[str, str]) -> list[Job]:
     """같은 공고가 여러 키워드로 잡히면 키워드만 합치고,
     잡플래닛이 잡코리아 공고를 그대로 가져온 경우엔 잡코리아 쪽만 남긴다."""
-    jk_present = {j.id for j in jobs if j.site == "jobkorea"}
     merged: dict[str, Job] = {}
     for j in jobs:
-        if j.site == "jobplanet" and jp_to_jk.get(j.id) in jk_present:
-            target = next(x for x in jobs if x.site == "jobkorea" and x.id == jp_to_jk[j.id])
-            target.keywords = sorted(set(target.keywords) | set(j.keywords))
-            continue
         if j.key in merged:
             merged[j.key].keywords = sorted(set(merged[j.key].keywords) | set(j.keywords))
         else:
-            merged[j.key] = j
+            merged[j.key] = Job(**{**asdict(j), "keywords": list(j.keywords)})
+    for j in list(merged.values()):
+        if j.site == "jobplanet" and (target := merged.get(f"jobkorea:{jp_to_jk.get(j.id)}")):
+            target.keywords = sorted(set(target.keywords) | set(j.keywords))
+            del merged[j.key]
     return list(merged.values())
 
 
-JOB_FIELDS = set(Job.__dataclass_fields__)
-
-
-def refilter_existing(db: dict, cfg: dict) -> dict:
-    """설정(키워드·제외어·title_only·사이트 on/off)을 바꾸면 이미 저장된 공고에도 바로 적용."""
-    keywords = set(cfg["keywords"])
-    sites = cfg.get("sites") or {}
+def refilter_existing(db: dict, p: Profile, cfg: dict) -> dict:
+    """설정(키워드·제외어·제목필터·사이트 on/off)을 바꾸면 이미 저장된 공고에도 바로 적용."""
     kept = []
     for rec in db.get("jobs", []):
-        if not sites.get(rec["site"], True):
-            continue
-        rec["keywords"] = [k for k in rec.get("keywords", []) if k in keywords]
-        if not rec["keywords"]:
+        if site_mode(cfg, rec["site"]) == "off":
             continue
         job = Job(**{k: v for k, v in rec.items() if k in JOB_FIELDS})
-        if filter_jobs([job], cfg):
-            kept.append(rec)
+        ok = for_profile([job], p)
+        if ok:
+            kept.append({**rec, "keywords": ok[0].keywords})
     return {**db, "jobs": kept}
 
 
@@ -375,139 +436,137 @@ def merge(db: dict, found: list[Job], keep_days: int, now: datetime) -> tuple[di
             new.append(rec)
     cutoff = (now - timedelta(days=keep_days)).isoformat(timespec="seconds")
     jobs = [j for j in existing.values() if j["first_seen"] >= cutoff]
-    jobs.sort(key=lambda j: (j["first_seen"], j.get("posted", "")), reverse=True)
+    jobs.sort(key=lambda j: (j["first_seen"], j.get("posted", ""), j["id"]), reverse=True)
     return {**db, "updated": stamp, "jobs": jobs}, new
 
 
-# ───────────────────────── telegram ─────────────────────────
+# ───────────────────────── ntfy 알림 ─────────────────────────
 
-def send_telegram(text: str) -> None:
-    token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
-    if not token or not chat:
-        return
-    r = session.post(
-        f"https://api.telegram.org/bot{token}/sendMessage",
-        json={"chat_id": chat, "text": text, "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}},
-        timeout=20,
-    )
-    if not r.ok:
-        print(f"[telegram] 전송 실패 {r.status_code}: {r.text[:200]}", file=sys.stderr)
+def ntfy_topic(pid: str) -> str:
+    """GitHub Secrets 에 NTFY_TOPIC_<프로필ID대문자> 로 넣은 채널 이름 (예: NTFY_TOPIC_GF)."""
+    name = f"NTFY_TOPIC_{pid.upper()}"
+    if v := os.getenv(name):
+        return v.strip()
+    try:  # 워크플로가 모든 secrets 를 JSON 으로 넘겨줌
+        return str(json.loads(os.getenv("SECRETS_JSON") or "{}").get(name, "")).strip()
+    except json.JSONDecodeError:
+        return ""
 
 
-def notify(new: list[dict], first_run: bool) -> None:
-    if not new:
-        return
-    app_url = os.getenv("APP_URL", "")
-    footer = f'\n\n📱 <a href="{htmllib.escape(app_url)}">앱에서 전체 보기</a>' if app_url else ""
+def build_messages(new: list[dict], p: Profile, app_url: str, first_run: bool) -> list[dict]:
+    """ntfy 로 보낼 메시지 목록 (각각 {title, message, click, tags})."""
+    if not new or p.notify == "off":
+        return []
     if first_run:
-        send_telegram(f"✅ 채용 알리미 연결 완료!\n지금까지 공고 {len(new)}건을 모아뒀어요. 앞으로 새 공고만 알려드릴게요.{footer}")
-        return
-    chunk = 15
-    for i in range(0, len(new), chunk):
-        part = new[i:i + chunk]
-        lines = [f"🔔 <b>새 채용공고 {len(new)}건</b>" + (f" ({i // chunk + 1})" if len(new) > chunk else "")]
-        for j in part:
-            tags = " ".join("#" + k.replace(" ", "_") for k in j.get("keywords") or [])
-            extra = " · ".join(x for x in [htmllib.escape(j.get("deadline") or ""), htmllib.escape(tags)] if x)
-            lines.append(
-                f"\n<b>[{SITE_NAMES[j['site']]}]</b> {htmllib.escape(j['company'])}\n"
-                f'<a href="{htmllib.escape(j["url"])}">{htmllib.escape(j["title"])}</a>'
-                + (f"\n<i>{extra}</i>" if extra else "")
-            )
-        send_telegram("\n".join(lines) + (footer if i + chunk >= len(new) else ""))
-        time.sleep(1)
+        return [{"title": "채용 알리미 연결 완료 ✅", "tags": ["tada"], "click": app_url,
+                 "message": f"지금 올라와 있는 공고 {len(new)}건을 모아뒀어요.\n앞으로 새 공고가 뜨면 알려드릴게요."}]
+
+    def line(j: dict) -> str:
+        return f"[{SITE_NAMES[j['site']]}] {j['company']} — {j['title']}"
+
+    counts: dict[str, int] = {}
+    for j in new:
+        for k in j.get("keywords") or []:
+            counts[k] = counts.get(k, 0) + 1
+    by_kw = " · ".join(f"{k} {n}" for k, n in counts.items())
+
+    if p.notify == "each" and len(new) <= 10:
+        return [{
+            "title": f"[{SITE_NAMES[j['site']]}] {j['company']}",
+            "message": j["title"] + (f"\n{j['deadline']}" if j.get("deadline") else ""),
+            "click": j["url"], "tags": ["briefcase"],
+        } for j in new]
+
+    shown = new[:8]
+    body = "\n".join("• " + line(j) for j in shown)
+    if len(new) > len(shown):
+        body += f"\n…외 {len(new) - len(shown)}건"
+    return [{"title": f"새 채용공고 {len(new)}건 ({by_kw})", "message": body, "click": app_url, "tags": ["briefcase"]}]
+
+
+def send_ntfy(topic: str, msg: dict) -> None:
+    server = os.getenv("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
+    r = session.post(server, json={"topic": topic, **msg}, timeout=20)
+    if not r.ok:
+        print(f"[ntfy] 전송 실패 {r.status_code}: {r.text[:200]}", file=sys.stderr)
 
 
 # ───────────────────────── main ─────────────────────────
 
-SEARCH_FILE = ROOT / "docs" / "data" / "search.json"
-SEARCH_SITES = ("saramin", "jobkorea", "jobplanet")  # 금투협은 해외 접속 차단 → 앱에서 금투협 검색 링크로 연결
-
-
-def run_search(keyword: str, request_id: str, cfg: dict) -> int:
-    """앱의 '사이트에서 검색' 버튼 → 키워드 하나로 지금 올라와 있는 공고를 전부 모은다."""
-    now = datetime.now(KST)
-    scfg = {**cfg, "keywords": [keyword], "pages_per_keyword": int(cfg.get("search_pages", 5))}
+def collect_all(cfg: dict, keywords: list[str], now: datetime) -> tuple[list[Job], dict[str, dict]]:
+    pages = int(cfg.get("pages_per_keyword", 1))
     found: list[Job] = []
     status: dict[str, dict] = {}
-    for site in SEARCH_SITES:
-        if not (cfg.get("sites") or {}).get(site, True):
-            continue
-        try:
-            jobs = COLLECTORS[site](scfg)
-            found += jobs
-            status[site] = {"ok": True, "count": len(jobs)}
-        except Exception as e:
-            status[site] = {"ok": False, "count": 0, "error": str(e)[:300]}
-        print(f"[{site}] {status[site]}")
-    found = dedupe(found, _jp_to_jk)
-    stamp = now.isoformat(timespec="seconds")
-    found.sort(key=lambda j: j.posted, reverse=True)
-    out = {
-        "keyword": keyword,
-        "request_id": request_id,
-        "updated": stamp,
-        "sources": status,
-        "jobs": [asdict(j) | {"key": j.key, "first_seen": stamp} for j in found],
+    plan: dict[str, Callable[[], list[Job]]] = {
+        "saramin": lambda: collect_saramin(keywords, pages),
+        "jobkorea": lambda: collect_jobkorea(keywords, pages),
+        "jobplanet": lambda: collect_jobplanet(keywords, pages),
+        "kofia": lambda: collect_kofia_online(keywords, int(cfg.get("kofia_pages", 3))),
     }
-    SEARCH_FILE.parent.mkdir(parents=True, exist_ok=True)
-    SEARCH_FILE.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"'{keyword}' 검색 결과 {len(found)}건")
-    return 0
-
-
-def main() -> int:
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--dry-run", action="store_true", help="저장·알림 없이 결과만 출력")
-    ap.add_argument("--search", metavar="KEYWORD", help="키워드 하나로 즉석 검색 → docs/data/search.json")
-    ap.add_argument("--request-id", default="", help="앱이 결과를 알아보기 위한 요청 번호")
-    args = ap.parse_args()
-
-    cfg = yaml.safe_load(CONFIG_FILE.read_text(encoding="utf-8")) or {}
-    if args.search:
-        kw = args.search.strip()[:40]
-        return run_search(kw, args.request_id, cfg) if kw else 1
-
-    cfg["keywords"] = [str(k).strip() for k in cfg.get("keywords") or [] if str(k).strip()]
-    if not cfg["keywords"]:
-        print("config.yml 에 keywords 를 하나 이상 적어주세요.", file=sys.stderr)
-        return 1
-
-    now = datetime.now(KST)
-    found: list[Job] = []
-    status: dict[str, dict] = {}
-    for site, fn in COLLECTORS.items():
-        if not (cfg.get("sites") or {}).get(site, True):
+    for site, fn in plan.items():
+        mode = site_mode(cfg, site)
+        if mode == "off":
+            continue
+        if mode == "pc":  # 금투협: PC가 올린 파일 사용
+            jobs, status[site] = load_kofia_raw(keywords, now)
+            found += jobs
+            print(f"[{site}] PC 파일 {status[site]}")
             continue
         try:
-            jobs = fn(cfg)
+            jobs = fn()
             found += jobs
             status[site] = {"ok": True, "count": len(jobs)}
             print(f"[{site}] {len(jobs)}건")
         except Exception as e:  # 한 사이트가 막혀도 나머지는 계속
             status[site] = {"ok": False, "count": 0, "error": str(e)[:300]}
             print(f"[{site}] 실패: {e}", file=sys.stderr)
+    return found, status
 
-    found = dedupe(filter_jobs(found, cfg), _jp_to_jk)
 
-    if args.dry_run:
-        for j in found:
-            print(f"- [{SITE_NAMES[j.site]}] {j.company} | {j.title} | {j.posted} {j.deadline} | {j.url}")
-        print(f"총 {len(found)}건")
-        return 0
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true", help="저장·알림 없이 결과만 출력")
+    args = ap.parse_args()
 
-    db = json.loads(DATA_FILE.read_text(encoding="utf-8")) if DATA_FILE.exists() else {}
-    first_run = not db.get("jobs")
-    db = refilter_existing(db, cfg)
-    db, new = merge(db, found, int(cfg.get("keep_days", 60)), now)
-    db["sources"] = status
-    db["keywords"] = cfg["keywords"]
-    DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
-    DATA_FILE.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"새 공고 {len(new)}건 / 전체 {len(db['jobs'])}건")
+    cfg, profiles = load_config()
+    if not profiles:
+        print("config.yml 의 profiles 에 키워드를 하나 이상 적어주세요.", file=sys.stderr)
+        return 1
 
-    if cfg.get("notify", True):
-        notify(new, first_run)
+    now = datetime.now(KST)
+    all_keywords = list(dict.fromkeys(k for p in profiles for k in p.keywords))
+    found, status = collect_all(cfg, all_keywords, now)
+    found = dedupe(found, _jp_to_jk)
+    app_base = os.getenv("APP_URL", "")
+
+    for p in profiles:
+        mine = for_profile(found, p)
+        if args.dry_run:
+            print(f"\n=== {p.name} ({p.id}) : {len(mine)}건 ===")
+            for j in mine:
+                print(f"- [{SITE_NAMES[j.site]}] {j.company} | {j.title} | {j.posted} {j.deadline}")
+            continue
+
+        db: dict = {}
+        if p.data_file.exists():
+            db = json.loads(p.data_file.read_text(encoding="utf-8"))
+        elif p.id == "me" and (old := DATA_DIR / "jobs.json").exists():  # 예전 파일 이어받기
+            db = json.loads(old.read_text(encoding="utf-8"))
+        first_run = not db.get("jobs")
+        db = refilter_existing(db, p, cfg)
+        db, new = merge(db, mine, int(cfg.get("keep_days", 60)), now)
+        db |= {"profile": p.id, "name": p.name, "keywords": p.keywords, "sources": status}
+        p.data_file.parent.mkdir(parents=True, exist_ok=True)
+        p.data_file.write_text(json.dumps(db, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(f"[{p.id}] 새 공고 {len(new)}건 / 전체 {len(db['jobs'])}건")
+
+        topic = ntfy_topic(p.id)
+        if topic:
+            for msg in build_messages(new, p, f"{app_base}?p={p.id}" if app_base else "", first_run):
+                send_ntfy(topic, msg)
+                time.sleep(0.5)
+        elif p.notify != "off" and new:
+            print(f"[{p.id}] 알림 채널(NTFY_TOPIC_{p.id.upper()})이 설정되지 않아 알림을 건너뜀")
     return 0
 
 
