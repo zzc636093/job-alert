@@ -1,6 +1,3930 @@
 {
- "updated": null,
- "keywords": [],
- "sources": {},
- "jobs": []
+ "updated": "2026-11-30T13:41:57+09:00",
+ "keywords": [
+  "트레이더",
+  "운용역",
+  "채권",
+  "주식운용",
+  "자산운용"
+ ],
+ "sources": {
+  "kofia": {
+   "ok": false,
+   "count": 0,
+   "error": "https://www.kofia.or.kr/brd/m_96/list.do?page=1 요청 실패: HTTPSConnectionPool(host='www.kofia.or.kr', port=443): Max retries exceeded with url: /brd/m_96/list.do?page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.kofia.or.kr', port=443) at 0x7fc3c1027890>, 'Connection to www.kofia.or.kr t"
+  },
+  "saramin": {
+   "ok": true,
+   "count": 174
+  },
+  "jobkorea": {
+   "ok": true,
+   "count": 100
+  },
+  "jobplanet": {
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobplanet.co.kr/api/v3/job/search 요청 실패: 403 Client Error: Forbidden for url: https://www.jobplanet.co.kr/api/v3/job/search?q=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&page=1&page_size=20"
+  }
+ },
+ "jobs": [
+  {
+   "site": "saramin",
+   "id": "55705703",
+   "title": "(주)지원 롯데시네마 포항 슈퍼바이저 채용공고",
+   "company": "(주) 지원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705703",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경북 포항시 북구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역",
+    "주식운용"
+   ],
+   "key": "saramin:55705703",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705675",
+   "title": "(주)지원 메가박스 프리미엄 만경관 슈퍼바이저 채용공고",
+   "company": "(주)지원엠케이",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705675",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "대구 중구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역",
+    "주식운용"
+   ],
+   "key": "saramin:55705675",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705659",
+   "title": "(주)지원 롯데시네마 시화 슈퍼바이저 채용공고",
+   "company": "(주)지원엠케이",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705659",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경기 시흥시 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역",
+    "주식운용"
+   ],
+   "key": "saramin:55705659",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705572",
+   "title": "(주)지원 메가박스 의정부민락 슈퍼바이저 채용공고",
+   "company": "(주) 지원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705572",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경기 의정부시 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역",
+    "주식운용"
+   ],
+   "key": "saramin:55705572",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705553",
+   "title": "(주)지원 경영지원팀 신입사원 채용공고",
+   "company": "(주) 지원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705553",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "대구 중구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역",
+    "주식운용"
+   ],
+   "key": "saramin:55705553",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705460",
+   "title": "[성형외과/피부과] 동성로 헤이븐의원 CS 인바운드 상담사 채용",
+   "company": "헤이븐의원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705460",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "대구 중구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55705460",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705453",
+   "title": "대구 동성로 헤이븐의원 상담 실장 추가 채용",
+   "company": "헤이븐의원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705453",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "대구 중구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55705453",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705448",
+   "title": "[성형외과/피부과] 헤이븐의원 피부관리사 추가채용",
+   "company": "헤이븐의원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705448",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "대구 중구 · 경력무관 · 학력무관 · 정규직·계약직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55705448",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705442",
+   "title": "[성형외과/피부과] 동성로 헤이븐의원 코디네이터 추가 모집",
+   "company": "헤이븐의원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705442",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "대구 중구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55705442",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705439",
+   "title": "[성형외과/피부과]헤이븐의원 간호팀, 간호조무사 추가채용 공고",
+   "company": "헤이븐의원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705439",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "대구 중구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55705439",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704329",
+   "title": "삼성화재 연금가입자 고객관리 금융권 신입 컨설턴트 모집",
+   "company": "삼성화재해상보험(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704329",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/04(금)",
+   "meta": "서울 중구 · 경력무관 · 학력무관 · 위촉직",
+   "keywords": [
+    "운용역",
+    "자산운용"
+   ],
+   "key": "saramin:55704329",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703990",
+   "title": "2026년 4분기 분야별 공개채용",
+   "company": "극동건설(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703990",
+   "posted": "2026-11-30",
+   "deadline": "진행예정",
+   "meta": "전국 · 신입·경력 · 초대졸↑ · 정규직·계약직",
+   "keywords": [
+    "운용역",
+    "자산운용",
+    "채권"
+   ],
+   "key": "saramin:55703990",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703263",
+   "title": "품질생산직-3차원측정/상주원/주조검사원",
+   "company": "(주)엔엘티",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703263",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/06(일)",
+   "meta": "충남 서산시 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55703263",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703208",
+   "title": "[운영부문] 자금 담당자",
+   "company": "(주)니어스랩",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703208",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/29(화)",
+   "meta": "서울 송파구 · 경력3년↑ · 고졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55703208",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703157",
+   "title": "[유명 자산운용사] 주식운용본부 - 상장 메자닌 운용역",
+   "company": "(주)유니코써치",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703157",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/15(화)",
+   "meta": "서울 영등포구 · 경력 4~11년 · 대졸↑ · 정규직",
+   "keywords": [
+    "운용역",
+    "자산운용",
+    "주식운용"
+   ],
+   "key": "saramin:55703157",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702802",
+   "title": "[니코비앤씨] 생산팀 생산기계운용 신입/경력 채용",
+   "company": "(주)니코비앤씨",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702802",
+   "posted": "2026-11-30",
+   "deadline": "진행예정",
+   "meta": "경기 용인시 처인구 · 경력무관 · 학력무관 · 계약직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702802",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702767",
+   "title": "[니코비앤씨] 생산팀 포장설비기사 채용",
+   "company": "(주)니코비앤씨",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702767",
+   "posted": "2026-11-30",
+   "deadline": "진행예정",
+   "meta": "경기 용인시 처인구 · 경력무관 · 학력무관 · 정규직·계약직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702767",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702722",
+   "title": "[연봉 3,900만 이상] 피부관리사 간호조무사 모집",
+   "company": "이승우의원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702722",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702722",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702649",
+   "title": "[강남역/주5일] 두드림성형외과 해외팀 태국 담당자 모집",
+   "company": "(주)와이에스엘파트너스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702649",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력1년↑ · 학력무관 · 정규직·계약직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702649",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702638",
+   "title": "[강남역/주5일] 두드림성형외과 해외사업부 몽골 담당자 모집",
+   "company": "(주)와이에스엘파트너스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702638",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력1년↑ · 학력무관 · 정규직·계약직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702638",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702628",
+   "title": "[강남역/주5일]두드림성형외과 CS팀 담당자 모집 (O/B경력 우대)",
+   "company": "(주)와이에스엘파트너스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702628",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력1년↑ · 학력무관 · 정규직·계약직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702628",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702604",
+   "title": "[로봇기업] 로보틱스 필드 엔지니어 모집 (인턴/신입/경력)",
+   "company": "(주)테솔로",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702604",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경기 광명시 · 신입·경력 · 대졸↑ · 정규직·인턴직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702604",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702577",
+   "title": "[강남역/주5일] 두피관리 코디네이터 모집",
+   "company": "두드림성형외과",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702577",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702577",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702575",
+   "title": "[엘에스씨푸드] 재무그룹장 채용",
+   "company": "(주)엘에스씨푸드",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702575",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 노원구 · 경력15년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702575",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702565",
+   "title": "[강남역/주5일] 병원과 같이 성장하는 모발이식 수술팀 모집",
+   "company": "두드림성형외과",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702565",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력무관 · 학력무관 · 정규직·계약직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702565",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702558",
+   "title": "[강남역/월~금/인센티브] CS 담당자 채용 (O/B경력자 우대)",
+   "company": "두드림성형외과",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702558",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력1년↑ · 고졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702558",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702551",
+   "title": "[강남역/주5일/인센티브별도] 모발이식 상담실장 모집",
+   "company": "두드림성형외과",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702551",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력 · 학력무관 · 정규직·계약직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702551",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702407",
+   "title": "전자재료 공정개발 담당자 모집",
+   "company": "(주)켐옵틱스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702407",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/13(일)",
+   "meta": "대전 유성구 · 경력무관 · 대졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55702407",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701919",
+   "title": "2026년 하반기 콘텐츠 제작을 위한 강사님을 모십니다.",
+   "company": "(주)한국교육평가원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701919",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 금천구 · 경력무관 · 학력무관 · 프리랜서",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55701919",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701474",
+   "title": "한화생명금융서비스 지점/손보플라자 총무 경력 (안산 고잔동)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701474",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경기 안산시 단원구 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "운용역",
+    "자산운용"
+   ],
+   "key": "saramin:55701474",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701401",
+   "title": "한화생명금융서비스 지점/손보플라자 총무 경력 채용 (일산동구)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701401",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경기 고양시 일산동구 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "운용역",
+    "자산운용"
+   ],
+   "key": "saramin:55701401",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701390",
+   "title": "한화생명금융서비스 지점/손보플라자 총무 경력 채용 (동작구)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701390",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "서울 동작구 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "운용역",
+    "자산운용"
+   ],
+   "key": "saramin:55701390",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701267",
+   "title": "[오로스테크놀로지]Field Application Engineer 채용",
+   "company": "(주)오로스테크놀로지",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701267",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "경기 화성시 · 경력 3~7년 · 대졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55701267",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701169",
+   "title": "(주)삼광 MCT, 가공기술 OP(경력) 채용 모집",
+   "company": "(주)삼광",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701169",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/13(일)",
+   "meta": "경북 경산시 · 경력3년↑ · 학력무관 · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55701169",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705636",
+   "title": "기술신용평가(TCB) 기술평가자 채용",
+   "company": "서울평가정보(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705636",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 종로구 · 경력무관 · 대졸↑ · 정규직·계약직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55705636",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705606",
+   "title": "삼신화학공업㈜ 재무회계팀 경력 채용 공고",
+   "company": "삼신화학공업㈜",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705606",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "경기 안산시 단원구 · 경력5년↑ · 초대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55705606",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705402",
+   "title": "[신라모노그램 강릉] 호텔&레지던스 통합인재 채용",
+   "company": "신라에이치엠(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705402",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/29(화)",
+   "meta": "강원 강릉시 · 신입·경력 · 초대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55705402",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55705331",
+   "title": "(주)하이파킹 본사 팀내 서무행정직",
+   "company": "(주)에인스피플",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55705331",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/15(화)",
+   "meta": "서울 서대문구 · 경력무관 · 고졸↑ · 계약직 · 3,000 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55705331",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704783",
+   "title": "[정규직]주류/음료/식품 영업 경력직 채용(성수/처우협의)",
+   "company": "(주)키스템프그룹",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704783",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/15(화)",
+   "meta": "서울 광진구 · 경력5년↑ · 고졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55704783",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704752",
+   "title": "영업관리 사원모집",
+   "company": "(주)코하마",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704752",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/25(금)",
+   "meta": "경기 수원시 권선구 · 경력3년↑ · 초대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55704752",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704505",
+   "title": "[인천] 산업용 가스 영업팀 신입 & 경력직 직원 모집",
+   "company": "대덕가스(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704505",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/17(목)",
+   "meta": "인천 남동구 · 신입·경력 · 초대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55704505",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704225",
+   "title": "[기술영업] 국내 거래처 영업 경력사원 모집",
+   "company": "(주)웅빈",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704225",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/07(월)",
+   "meta": "경기 파주시 · 경력1년↑ · 초대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55704225",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704116",
+   "title": "[정규직/강남] 재무회계 경력직 채용",
+   "company": "(주)사람인에이치에스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704116",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "서울 강남구 · 경력 2~6년 · 대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55704116",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703950",
+   "title": "인사총무팀 / 회계팀 직원 채용",
+   "company": "극동건설(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703950",
+   "posted": "2026-11-30",
+   "deadline": "진행예정",
+   "meta": "서울 마포구 · 신입·경력 · 대졸↑ · 정규직·계약직",
+   "keywords": [
+    "자산운용",
+    "채권"
+   ],
+   "key": "saramin:55703950",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703871",
+   "title": "[대기업/LG계열사/마곡나루역/연3,116] 수출물류 업무지원 채용",
+   "company": "코네트리",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703871",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/15(화)",
+   "meta": "서울 강서구 · 경력무관 · 초대졸↑ · 파견직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55703871",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703869",
+   "title": "NSR 영업팀 팀장급 채용",
+   "company": "(주)엔에스알",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703869",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 구로구 · 경력 5~15년 · 초대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55703869",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703815",
+   "title": "이커머스팀/스킨케어/온라인MD/이커머스 총판 운영 담당",
+   "company": "에이드코리아컴퍼니(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703815",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/28(월)",
+   "meta": "서울 송파구 · 경력3년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55703815",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703639",
+   "title": "[KH필룩스] 회계 담당 경력직 채용",
+   "company": "케이에이치필룩스(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703639",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/14(월)",
+   "meta": "서울 강남구 · 경력 3~10년 · 초대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55703639",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703405",
+   "title": "재무기획팀 IR 및 공시 담당자 채용",
+   "company": "(주)영광YKMC",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703405",
+   "posted": "2026-11-30",
+   "deadline": "~ 01/29(금)",
+   "meta": "충남 아산시 · 경력4년↑ · 대졸↑ · 정규직·계약직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55703405",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703287",
+   "title": "[레거시 반도체 장비 솔루션 상장사] 회계담당 Junior",
+   "company": "(주)비에이블컨설팅그룹",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703287",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/15(화)",
+   "meta": "경기 용인시 처인구 · 경력 2~5년 · 대졸↑ · 정규직",
+   "keywords": [
+    "자산운용",
+    "채권"
+   ],
+   "key": "saramin:55703287",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703189",
+   "title": "고려신용정보(주) 대전권역지점 채권 추심 관리사 모집",
+   "company": "고려신용정보(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703189",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "대전 동구 · 경력무관 · 학력무관 · 위촉직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55703189",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703182",
+   "title": "세화회계법인 NPL(부실채권) 평가 담당자 경력 채용",
+   "company": "세화회계법인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703182",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력 1~10년 · 대졸↑ · 계약직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55703182",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703073",
+   "title": "[레거시 반도체 장비 솔루션 상장사]자금담당 Senior",
+   "company": "(주)비에이블컨설팅그룹",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703073",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/15(화)",
+   "meta": "경기 용인시 처인구 · 경력 10~15년 · 초대졸↑ · 정규직",
+   "keywords": [
+    "자산운용",
+    "채권"
+   ],
+   "key": "saramin:55703073",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703039",
+   "title": "채권관리·회수 담당자 (채권추심/금융사무)",
+   "company": "(주)고위드",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703039",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력 5~10년 · 학력무관 · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55703039",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702943",
+   "title": "한국스마트팜(주) 경리담당자 경력 채용 공고",
+   "company": "한국스마트팜(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702943",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "경북 안동시 · 경력3년↑ · 학력무관 · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55702943",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702909",
+   "title": "[NICE신용정보] 전북은행 상담사 채용 모집",
+   "company": "나이스신용정보(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702909",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "전북 전주시 덕진구 · 경력무관 · 고졸↑ · 계약직 · 260 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55702909",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702805",
+   "title": "대한금융신문 광고 영업 관리 및 경영 지원 업무 [정규직]채용",
+   "company": "(주)일간금융",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702805",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 영등포구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55702805",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702745",
+   "title": "전산자료 입력, 사무보조, 총무 및 일반사무원 모집",
+   "company": "한국에셋채권대부(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702745",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 마포구 · 경력무관 · 초대졸↑ · 정규직 · 250 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55702745",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702668",
+   "title": "동산양산 회계 및 영업 관리 채용 공고",
+   "company": "동산양산",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702668",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 송파구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55702668",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702656",
+   "title": "[니코메디칼] 해외영업 주임/대리급 채용",
+   "company": "(주)니코메디칼",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702656",
+   "posted": "2026-11-30",
+   "deadline": "진행예정",
+   "meta": "경기 성남시 분당구 · 경력 2~8년 · 학력무관 · 정규직·계약직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55702656",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702631",
+   "title": "[종합상사] 철강 해외영업 및 사업개발(대리-차장급)",
+   "company": "(주)베스트에치알 (Best HR)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702631",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/15(화)",
+   "meta": "서울 마포구 · 경력 5~12년 · 대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55702631",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702503",
+   "title": "한국가와사키로보틱스(주) 영업관리 사무직 채용",
+   "company": "한국가와사키로보틱스(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702503",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "경기 시흥시 · 경력 1~5년 · 초대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55702503",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702059",
+   "title": "[구성역/중견] 솔루엠 본사 사무직(리테일, 영업지원)채용",
+   "company": "아이비커리어(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702059",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/15(화)",
+   "meta": "경기 용인시 기흥구 · 경력 · 학력무관 · 파견직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55702059",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701996",
+   "title": "[연예기획사] 재무 대리과장급 채용",
+   "company": "(주)맨토스파워",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701996",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/15(화)",
+   "meta": "서울 마포구 · 경력 5~8년 · 대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55701996",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701959",
+   "title": "(주)인터엠 국내사업실 영업사원 채용 모집",
+   "company": "(주)인터엠",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701959",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 도봉구 · 경력무관 · 대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55701959",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701566",
+   "title": "[이도회계법인] 경영지원부 경력직 채용",
+   "company": "이도회계법인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701566",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력 3~5년 · 초대졸↑ · 정규직 · 4,000 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55701566",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701407",
+   "title": "wewant 경영지원팀 채용 (5년이상)",
+   "company": "주식회사위원트(WEWANT)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701407",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 성북구 · 경력5년↑ · 고졸↑ · 정규직·계약직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55701407",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701114",
+   "title": "[영업 관리] 식품 영업관리 및 거래처관리 정규직 채용 공고",
+   "company": "(주)미르스타",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701114",
+   "posted": "2026-11-30",
+   "deadline": "~ 01/29(금)",
+   "meta": "경기 과천시 · 경력무관 · 고졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55701114",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701044",
+   "title": "자동차부품(시트) HMC 세일즈 [외국계 / 부장급]",
+   "company": "탑커리어인사이트",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701044",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/21(월)",
+   "meta": "서울 금천구 · 경력 15~20년 · 대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55701044",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701011",
+   "title": "(주)리컴퍼니 경영지원/인사/총무/법무 가능 과장급 이상 모집",
+   "company": "(주)리컴퍼니",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701011",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강동구 · 경력7년↑ · 고졸↑ · 정규직·계약직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55701011",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55700867",
+   "title": "추심 및 영업 인재 모집/정착 지원/고려신용정보 일산",
+   "company": "고려신용정보(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700867",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/06(일)",
+   "meta": "경기 고양시 일산동구 · 경력무관 · 학력무관 · 위촉직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55700867",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55700767",
+   "title": "채권(미수금) 인원충원으로 인한 직원 모집",
+   "company": "대동코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700767",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "전북 전주시 덕진구 · 경력무관 · 학력무관 · 정규직 · 3,000 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55700767",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55700633",
+   "title": "[씨케이앤비 ]경영본부/경영팀장 채용 공고",
+   "company": "(주)씨케이앤비",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700633",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 성동구 · 경력 9~15년 · 대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55700633",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704779",
+   "title": "씨엠인싸이트 주식회사[자동화 기계 제조/조립] 직원 모집공고",
+   "company": "씨엠인싸이트(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704779",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "경기 평택시 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55704779",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704744",
+   "title": "넥스체인지(주) 부문별 채용(기획시장부문, IT부문)",
+   "company": "넥스체인지(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704744",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 영등포구 · 신입·경력 · 학력무관 · 정규직",
+   "keywords": [
+    "자산운용",
+    "주식운용"
+   ],
+   "key": "saramin:55704744",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704631",
+   "title": "기술연구소 설계직 신입/경력 사원 채용",
+   "company": "에프디씨 주식회사 (FDC)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704631",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "경남 김해시 · 경력무관 · 고졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55704631",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701445",
+   "title": "[주식회사 덕상] 디자인팀 및 시공팀 경력/신입 채용",
+   "company": "(주)덕상",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701445",
+   "posted": "2026-11-30",
+   "deadline": "~ 01/29(금)",
+   "meta": "전북 전주시 완산구 · 신입·경력 · 대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55701445",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701127",
+   "title": "(주)플렉시고 2026년 임직원 상시채용(설비개발팀)",
+   "company": "(주)플렉시고",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701127",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "충남 천안시 동남구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55701127",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55692854",
+   "title": "[에이텍/판교] 재경팀 경력사원 모집",
+   "company": "(주)에이텍",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692854",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/13(일)",
+   "meta": "경기 성남시 분당구 · 경력 · 대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55692854",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704673",
+   "title": "[지쿠] 관악캠프 Camp Lead",
+   "company": "(주)지바이크",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704673",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "경기 시흥시 · 경력5년↑ · 학력무관 · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55704673",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704624",
+   "title": "[지쿠] 대구2캠프 Camp Lead",
+   "company": "(주)지바이크",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704624",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "대구 북구 · 경력5년↑ · 학력무관 · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55704624",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55704170",
+   "title": "하나은행 마포구청지점 영업점 텔러 채용",
+   "company": "에이스휴먼파워(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55704170",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/15(화)",
+   "meta": "서울 마포구 · 경력무관 · 학력무관 · 계약직 · 15,000 원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55704170",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703480",
+   "title": "(주)씨앤에스자산관리 본사 기술관리팀 기계담당자 채용",
+   "company": "(주)씨앤에스자산관리",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703480",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 종로구 · 경력5년↑ · 초대졸↑ · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55703480",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703445",
+   "title": "본로이 사업기획실장 경력 채용 공고입니다",
+   "company": "본로이",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703445",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강서구 · 경력5년↑ · 학력무관 · 계약직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55703445",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55703218",
+   "title": "(주)알파벳자산운용 부동산 대체투자부문 기획·전략 경력 채용",
+   "company": "(주)알파벳자산운용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55703218",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력1년↑ · 초대졸↑ · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55703218",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55702076",
+   "title": "[HDC랩스]FM사업본부 영업/소방시설관리/현장책임자/자산 채용",
+   "company": "에이치디씨랩스(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55702076",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/13(일)",
+   "meta": "서울 서초구 · 경력1년↑ · 초대졸↑ · 정규직·계약직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55702076",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701936",
+   "title": "[한솔요리교육그룹 본사] 회계팀(과장,차장급) 공개모집",
+   "company": "(주)한솔요리학원",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701936",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 중구 · 경력5년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701936",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701709",
+   "title": "주식회사이오홀딩스 주식/증권 인바운드/TM영업사원 모집",
+   "company": "주식회사이오홀딩스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701709",
+   "posted": "2026-11-30",
+   "deadline": "~ 12/02(수)",
+   "meta": "전북 전주시 완산구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701709",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701588",
+   "title": "한화생명금융서비스 소속 손보/자동차업무 경력 채용(충주)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701588",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "충북 충주시 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701588",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701573",
+   "title": "한화생명금융서비스 소속 손보/자동차업무 경력 채용(울산 달동)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701573",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "울산 남구 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701573",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701559",
+   "title": "한화생명금융서비스 소속 손보/자동차업무 경력(울산 신정동)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701559",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "울산 남구 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701559",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701501",
+   "title": "한화생명금융서비스 소속 손보/자동차업무 경력 채용 (안동)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701501",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경북 안동시 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701501",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701488",
+   "title": "한화생명금융서비스 소속 손보/자동차업무 경력 채용 (진주)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701488",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경남 진주시 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701488",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701436",
+   "title": "[한화생명금융서비스 소속] 지점 보험총무 경력 채용(충남 천안)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701436",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "충남 천안시 동남구 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701436",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701413",
+   "title": "한화생명금융서비스 손보 및 자동차업무 경력 채용 (홍성)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701413",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "충남 홍성군 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701413",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701357",
+   "title": "[한화생명금융서비스 소속] 지점 보험총무 경력 채용(권선구)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701357",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경기 수원시 권선구 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701357",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701298",
+   "title": "한화생명금융서비스 손보 및 자동차업무 경력 채용 (용인)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701298",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경기 용인시 기흥구 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701298",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701236",
+   "title": "한화생명금융서비스 손보 및 자동차업무 경력 채용(안산 선부동)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701236",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경기 안산시 단원구 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701236",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55701198",
+   "title": "한화생명금융서비스 소속 손보/자동차업무 경력 채용(송파)",
+   "company": "(주)우송에이치알컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55701198",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "서울 송파구 · 경력 · 고졸↑ · 계약직 · 4,285 만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55701198",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55700640",
+   "title": "(주)비티엑스 경영지원(회계) 사원 모집",
+   "company": "(주)비티엑스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700640",
+   "posted": "2026-11-30",
+   "deadline": "채용시",
+   "meta": "경남 김해시 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55700640",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55700247",
+   "title": "부동산 자산관리(PM'er) 및 경리 정규직 채용",
+   "company": "드웰러스자산관리",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700247",
+   "posted": "2026-11-30",
+   "deadline": "~ 01/29(금)",
+   "meta": "경기 안양시 동안구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55700247",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55700093",
+   "title": "강남 위치 투자개발회사 총무 1-3년차, 4개 계열사 보유",
+   "company": "한스컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700093",
+   "posted": "2026-11-29",
+   "deadline": "~ 12/14(월)",
+   "meta": "서울 강남구 · 경력 1~3년 · 대졸↑ · 정규직 · 3,500 만원",
+   "keywords": [
+    "운용역",
+    "자산운용"
+   ],
+   "key": "saramin:55700093",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55700092",
+   "title": "강남 위치 투자개발회사 자금 대리급, 4개 계열사 보유",
+   "company": "한스컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700092",
+   "posted": "2026-11-29",
+   "deadline": "~ 12/14(월)",
+   "meta": "서울 강남구 · 경력 2~5년 · 대졸↑ · 정규직 · 3,998 만원",
+   "keywords": [
+    "운용역",
+    "자산운용"
+   ],
+   "key": "saramin:55700092",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55700038",
+   "title": "주식 / 펀드 증권운용본부장 10-20년 채용 [여의도 자산운용사]",
+   "company": "(주)코리아휴먼리소시스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700038",
+   "posted": "2026-11-29",
+   "deadline": "~ 12/08(화)",
+   "meta": "서울 영등포구 · 경력 10~20년 · 대졸↑ · 계약직",
+   "keywords": [
+    "운용역",
+    "자산운용",
+    "주식운용"
+   ],
+   "key": "saramin:55700038",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55699956",
+   "title": "[CNC.MCT가공수동.자동화][통근운행.시급인상]-잔업특근많음",
+   "company": "주식회사천영파트너스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699956",
+   "posted": "2026-11-29",
+   "deadline": "~ 12/29(화)",
+   "meta": "경북 칠곡군 · 경력무관 · 학력무관 · 정규직 · 10,320 원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55699956",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55699752",
+   "title": "강남 위치, 대기업 계열 벤처투자사 반도체투자심사역 과장급",
+   "company": "한스컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699752",
+   "posted": "2026-11-29",
+   "deadline": "~ 12/14(월)",
+   "meta": "서울 서초구 · 경력 8~10년 · 석사↑ · 정규직 · 14,998 만원",
+   "keywords": [
+    "운용역",
+    "자산운용"
+   ],
+   "key": "saramin:55699752",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55699504",
+   "title": "신기술금융사 VC 투자심사역(핵심운용역,대펀)",
+   "company": "(주)프로써치코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699504",
+   "posted": "2026-11-29",
+   "deadline": "채용시",
+   "meta": "서울 강남구 · 경력 12~17년 · 대졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55699504",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55699826",
+   "title": "주식회사911구급대에서 천안 응급구조사 모집합니다",
+   "company": "주식회사911구급대",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699826",
+   "posted": "2026-11-29",
+   "deadline": "~ 12/29(화)",
+   "meta": "충남 천안시 서북구 · 경력무관 · 학력무관 · 정규직·계약직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55699826",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55699770",
+   "title": "대형저축은행 투자금융부 팀원(계장급)",
+   "company": "커리어커넥트(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699770",
+   "posted": "2026-11-29",
+   "deadline": "~ 12/14(월)",
+   "meta": "서울 용산구 · 경력 2~4년 · 대졸↑ · 정규직",
+   "keywords": [
+    "자산운용",
+    "주식운용"
+   ],
+   "key": "saramin:55699770",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55700018",
+   "title": "건설중견기업 건설개발본부장 임원급(굿커리어)",
+   "company": "굿커리어",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700018",
+   "posted": "2026-11-29",
+   "deadline": "~ 12/14(월)",
+   "meta": "서울 강남구 · 경력19년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55700018",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55699570",
+   "title": "(유명 여성 패션 중견 기업) 자금담당 (과장급)",
+   "company": "(주)커리어하이컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699570",
+   "posted": "2026-11-29",
+   "deadline": "~ 12/14(월)",
+   "meta": "서울 서초구 · 경력 8~11년 · 대졸↑ · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55699570",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55699508",
+   "title": "Top-tier금융사 전략기획실장(이사~전무급)",
+   "company": "(주)프로써치코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699508",
+   "posted": "2026-11-29",
+   "deadline": "채용시",
+   "meta": "서울 강남구 · 경력15년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55699508",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55698042",
+   "title": "증권 IT Specialist 채용",
+   "company": "헌터파트너스(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55698042",
+   "posted": "2026-11-28",
+   "deadline": "채용시",
+   "meta": "서울 강남구 · 경력4년↑ · 대졸↑ · 계약직",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55698042",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55697583",
+   "title": "국내외 주식·펀드 운용 및 투자조직을 이끄는 증권운용본부장",
+   "company": "코리아써치",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55697583",
+   "posted": "2026-11-28",
+   "deadline": "~ 12/12(토)",
+   "meta": "서울 양천구 · 경력9년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55697583",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55694281",
+   "title": "AI 서비스 서버 인프라 및 DB 운영 엔지니어",
+   "company": "예진(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55694281",
+   "posted": "2026-11-27",
+   "deadline": "오늘마감",
+   "meta": "서울 송파구 · 경력3년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55694281",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55694272",
+   "title": "[기업부설연구소]기술행정 및 R&D 인증, 바우처 사업관리 전담",
+   "company": "예진(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55694272",
+   "posted": "2026-11-27",
+   "deadline": "오늘마감",
+   "meta": "서울 송파구 · 경력3년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55694272",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55694110",
+   "title": "[경력]경영지원실 재무회계팀",
+   "company": "예진(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55694110",
+   "posted": "2026-11-27",
+   "deadline": "오늘마감",
+   "meta": "서울 송파구 · 경력3년↑ · 대졸↑ · 정규직 · 3,000 만원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55694110",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55693454",
+   "title": "[빅메이드]광고대행사 경영지원팀 회계·세무·재무 담당자 채용",
+   "company": "빅메이드",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693454",
+   "posted": "2026-11-27",
+   "deadline": "~ 01/26(화)",
+   "meta": "부산 동구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55693454",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55692070",
+   "title": "[시설관리팀] 빌딩 시설관리 및 유지보수 직원 채용",
+   "company": "(주)대고에셋",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55692070",
+   "posted": "2026-11-27",
+   "deadline": "~ 12/04(금)",
+   "meta": "경기 안양시 동안구 · 경력무관 · 고졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55692070",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55691845",
+   "title": "[서울거래] 비상장주식 거래소-글로벌 전략 담당(신입/경력)",
+   "company": "서울거래(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55691845",
+   "posted": "2026-11-27",
+   "deadline": "채용시",
+   "meta": "서울 영등포구 · 신입·경력 · 대졸↑ · 정규직·계약직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55691845",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55691839",
+   "title": "2026 상반기 건축 공사관리 정규직 채용공고",
+   "company": "(주)신영스틸 SRC 사업부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55691839",
+   "posted": "2026-11-27",
+   "deadline": "채용시",
+   "meta": "서울 송파구 · 경력 5~10년 · 초대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55691839",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55691664",
+   "title": "주식회사 마르쉬에서 재무·회계 경력직 채용합니다.",
+   "company": "(주)마르쉬",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55691664",
+   "posted": "2026-11-27",
+   "deadline": "~ 12/27(일)",
+   "meta": "서울 성동구 · 경력 3~5년 · 초대졸↑ · 정규직 · 4,500 만원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55691664",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55688183",
+   "title": "[펄사게이밍] 2026 하계 추가충원-해외영업 / 경영회계 / 디자인",
+   "company": "(주)에이플러스엑스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55688183",
+   "posted": "2026-11-27",
+   "deadline": "~ 12/27(일)",
+   "meta": "경기 용인시 기흥구 · 경력 2~15년 · 초대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55688183",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55688041",
+   "title": "디자이너 모집(국가유산 안내판, 공공시설물, 조형물 등)",
+   "company": "(주)고담",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55688041",
+   "posted": "2026-11-27",
+   "deadline": "~ 01/26(화)",
+   "meta": "경기 파주시 · 경력무관 · 고졸↑ · 정규직·계약직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55688041",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55687715",
+   "title": "인공위성기업 [루미르] 자세제어 엔지니어(ADCS/GNC)채용",
+   "company": "루미르(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687715",
+   "posted": "2026-11-27",
+   "deadline": "상시채용",
+   "meta": "경기 용인시 수지구 · 경력무관 · 대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55687715",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55687608",
+   "title": "인공위성기업 [루미르] 소프트웨어 개발자 채용",
+   "company": "루미르(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687608",
+   "posted": "2026-11-27",
+   "deadline": "상시채용",
+   "meta": "경기 용인시 수지구 · 경력무관 · 대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55687608",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55687556",
+   "title": "인공위성기업 [루미르] 기구 및 구조 설계 엔지니어 채용",
+   "company": "루미르(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687556",
+   "posted": "2026-11-27",
+   "deadline": "상시채용",
+   "meta": "경기 용인시 수지구 · 경력 5~20년 · 대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55687556",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55687550",
+   "title": "인공위성기업 [루미르] 위성 탑재 S/W 및 EGSE 개발자 채용",
+   "company": "루미르(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687550",
+   "posted": "2026-11-27",
+   "deadline": "상시채용",
+   "meta": "경기 용인시 수지구 · 경력무관 · 대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55687550",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55686334",
+   "title": "생산직 구인 공고",
+   "company": "(주)모코",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686334",
+   "posted": "2026-11-27",
+   "deadline": "~ 12/27(일)",
+   "meta": "경북 성주군 · 경력무관 · 학력무관 · 정규직 · 12,000 원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55686334",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55686179",
+   "title": "[해봄] 태양광 발전소 인허가/구조설계 담당자 채용",
+   "company": "(주)해봄",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686179",
+   "posted": "2026-11-27",
+   "deadline": "~ 12/27(일)",
+   "meta": "부산 해운대구 · 경력무관 · 초대졸↑ · 계약직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55686179",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55685903",
+   "title": "리버스톤자산운용(주)에서 펀드 운용지원을 모시고 있어요",
+   "company": "리버스톤자산운용(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55685903",
+   "posted": "2026-11-27",
+   "deadline": "~ 12/27(일)",
+   "meta": "서울 강남구 · 경력1년↑ · 고졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55685903",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55677072",
+   "title": "IT Help 채용 공고[정규직/광화문 소재 외국계/영어회화필수]",
+   "company": "(주) 케인앤클루컨설팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55677072",
+   "posted": "2026-11-26",
+   "deadline": "채용시",
+   "meta": "서울 종로구 · 경력 2~5년 · 초대졸↑ · 정규직",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55677072",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55675348",
+   "title": "(주)WNM 커피 생두 B2B 영업 담당자 채용",
+   "company": "주식회사 더블유앤앰",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675348",
+   "posted": "2026-11-26",
+   "deadline": "~ 12/26(토)",
+   "meta": "경기 용인시 처인구 · 경력1년↑ · 학력무관 · 정규직",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55675348",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55685616",
+   "title": "주식회사 씨티씨 사출금형 생산 경력자 채용 공고",
+   "company": "주식회사 씨티씨",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55685616",
+   "posted": "2026-11-26",
+   "deadline": "~ 12/02(수)",
+   "meta": "대구 북구 · 경력 10~15년 · 초대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55685616",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55682841",
+   "title": "강남 논현 한샘 리하우스 디자이너(RD) 채용 (과장급)",
+   "company": "주식회사모쿠",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55682841",
+   "posted": "2026-11-26",
+   "deadline": "~ 12/26(토)",
+   "meta": "서울 강남구 · 경력3년↑ · 학력무관 · 정규직 · 255 만원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55682841",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55681492",
+   "title": "[국내 사모펀드 자산운영사] 주식 및 펀드 운용 총괄본부장",
+   "company": "(주)리앤파트너",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55681492",
+   "posted": "2026-11-26",
+   "deadline": "~ 12/11(금)",
+   "meta": "서울 서초구 · 경력10년↑ · 대졸↑ · 계약직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55681492",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55678046",
+   "title": "[리스크관리팀]위험관리 담당자",
+   "company": "네이버페이비상장(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55678046",
+   "posted": "2026-11-26",
+   "deadline": "상시채용",
+   "meta": "서울 서초구 · 경력 3~6년 · 학력무관 · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55678046",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55676321",
+   "title": "[풍림무약] 재경팀 채용(경력 7년 이상)",
+   "company": "풍림무약",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55676321",
+   "posted": "2026-11-26",
+   "deadline": "채용시",
+   "meta": "서울 중구 · 경력7년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55676321",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55675253",
+   "title": "문화기획·역량강화 분야 경력·신입 직원 채용",
+   "company": "(주)이음웍스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55675253",
+   "posted": "2026-11-26",
+   "deadline": "채용시",
+   "meta": "경남 사천시 · 경력무관 · 초대졸↑ · 정규직 · 3,600 만원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55675253",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55667061",
+   "title": "[글로벌 해운그룹] Dry Cargo 차터링 해외영업",
+   "company": "(주)피플케어코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55667061",
+   "posted": "2026-11-25",
+   "deadline": "채용시",
+   "meta": "서울 중구 · 신입·경력 · 대졸↑ · 정규직",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55667061",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55642016",
+   "title": "철강제품 해외영업보조/관리 모집",
+   "company": "(주)제이에스와이코퍼레이션",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55642016",
+   "posted": "2026-11-25",
+   "deadline": "~ 12/23(수)",
+   "meta": "서울 강남구 · 신입·경력 · 대졸↑ · 정규직",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55642016",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55671984",
+   "title": "온샷주식회사 유튜브 기획/제작 PD를 찾고 있어요",
+   "company": "온샷주식회사(ONSHOTCo.,Ltd.)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55671984",
+   "posted": "2026-11-25",
+   "deadline": "~ 12/25(금)",
+   "meta": "경기 고양시 덕양구 · 경력3년↑ · 학력무관 · 계약직",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "saramin:55671984",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55530190",
+   "title": "곡물 무역 Trader 채용 (해외 곡물 구매 · 판매)",
+   "company": "신송산업(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55530190",
+   "posted": "2026-11-23",
+   "deadline": "오늘마감",
+   "meta": "서울 영등포구 · 신입 · 대졸↑ · 정규직 · 4,500 만원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55530190",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55608295",
+   "title": "비트코인·주식 트레이더 크리에이터 채용 공고",
+   "company": "(주) 엘케이프로덕션",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608295",
+   "posted": "2026-11-18",
+   "deadline": "~ 12/18(금)",
+   "meta": "경기 고양시 덕양구 · 경력무관 · 학력무관 · 프리랜서",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55608295",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55605660",
+   "title": "개발팀장 (Tech Lead, AI-first)",
+   "company": "(주)프로보티브",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55605660",
+   "posted": "2026-11-18",
+   "deadline": "채용시",
+   "meta": "서울 영등포구 · 경력 4~15년 · 학력무관 · 정규직",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55605660",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55531996",
+   "title": "여의도 증권사 IT 업무 (일본계 대형 기업/경력협의)",
+   "company": "(주)헬로서치",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55531996",
+   "posted": "2026-11-17",
+   "deadline": "채용시",
+   "meta": "서울 영등포구 · 경력1년↑ · 대졸↑ · 계약직",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55531996",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55503241",
+   "title": "재택가능 주식 유튜브 진행자·애널리스트 모집 경력무관",
+   "company": "썬샤인 데이터 마케팅",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55503241",
+   "posted": "2026-11-13",
+   "deadline": "~ 12/06(일)",
+   "meta": "서울 강남구 · 경력무관 · 학력무관 · 프리랜서",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55503241",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55546044",
+   "title": "Bunker Trader Trainee 채용 (신입 및 경력)",
+   "company": "프라텔리코술리치코리아유한회사",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55546044",
+   "posted": "2026-11-11",
+   "deadline": "채용시",
+   "meta": "서울 중구 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55546044",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55540735",
+   "title": "주식 트레이더 공채 영입 (경력무관)",
+   "company": "(주)미소앤클라우드",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55540735",
+   "posted": "2026-11-11",
+   "deadline": "~ 12/11(금)",
+   "meta": "경기 성남시 분당구 · 경력무관 · 초대졸↑ · 정규직·계약직 · 4,000 만원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55540735",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55353082",
+   "title": "(주)피크 영업관리 & 업무지원 담당 모집",
+   "company": "(주)피크",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55353082",
+   "posted": "2026-10-21",
+   "deadline": "채용시",
+   "meta": "경기 고양시 덕양구 · 경력무관 · 초대졸↑ · 정규직",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55353082",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55228771",
+   "title": "[반도체 중고장비] 해외영업·기술영업 경력 채용(대리~부장급)",
+   "company": "(주)브릿지오버",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55228771",
+   "posted": "2026-10-07",
+   "deadline": "~ 12/06(일)",
+   "meta": "경기 화성시 만세구 · 경력 3~20년 · 학력무관 · 정규직",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "saramin:55228771",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50388392",
+   "title": "㈜신세계푸드 베이커리 생산 연봉직 채용(신입/경력)",
+   "company": "신세계푸드신세계그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388392",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50388392",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50415464",
+   "title": "코인 선물리딩 트레이더 (재택X)",
+   "company": "해담",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50415464",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강서구 · 포털·컨텐츠·커뮤니티, 애널리스트 · 월급 300만원~",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50415464",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50312868",
+   "title": "주식 / 해외선물 / 전문 트레이더 (재택근무 가능)",
+   "company": "한국리치",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50312868",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 포털·컨텐츠·커뮤니티, 애널리스트 · 즉시 지원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50312868",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50390252",
+   "title": "비트코인·주식 트레이더 크리에이터 모집",
+   "company": "(주) 엘케이프로덕션",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50390252",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 고양시 · 광고·홍보·전시, 크리에이터 · 연봉 2,600만원~",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50390252",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50352144",
+   "title": "비트코인 선물 프랍 트레이더 모집",
+   "company": "㈜다트원에이티",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50352144",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 용산구 · 컨설팅·연구·조사, 펀드매니저 · 즉시 지원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50352144",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50312822",
+   "title": "주식/해외선물/전문 트레이더 (재택근무 가능)",
+   "company": "㈜슈퍼컴퍼니",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50312822",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 포털·컨텐츠·커뮤니티, 애널리스트 · 즉시 지원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50312822",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50134663",
+   "title": "메타트레이더(MT4/MT5) 레퍼럴 영업 팀원 / 팀단위 환영 (강남 센터)",
+   "company": "㈜슈퍼컴퍼니",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50134663",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 포털·컨텐츠·커뮤니티, 인바운드상담원 · 즉시 지원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50134663",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50136244",
+   "title": "메타트레이더 (MT4/MT5) 레퍼럴 영업 팀원 / 팀단위 환영 (강남 센터)",
+   "company": "한국리치",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50136244",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 포털·컨텐츠·커뮤니티, 인바운드상담원 · 즉시 지원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50136244",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50134735",
+   "title": "메타트레이더(MT4/MT5) 레퍼럴 영업 팀원 / 팀단위 환영 (가산 센터)",
+   "company": "㈜슈퍼컴퍼니",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50134735",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 금천구 · 포털·컨텐츠·커뮤니티, 인바운드상담원 · 즉시 지원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50134735",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50136341",
+   "title": "메타트레이더 (MT4/MT5) 레퍼럴 영업 팀원 / 팀단위 환영 (가산 센터)",
+   "company": "한국리치",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50136341",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 금천구 · 포털·컨텐츠·커뮤니티, 인바운드상담원 · 즉시 지원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50136341",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50127503",
+   "title": "메타트레이더(MT4/MT5) 레퍼럴 영업 팀장 / 팀단위 환영 (강남 센터)",
+   "company": "㈜슈퍼컴퍼니",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50127503",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 포털·컨텐츠·커뮤니티, 인바운드상담원 · 즉시 지원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50127503",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50136106",
+   "title": "메타트레이더 (MT4/MT5) 레퍼럴 영업 팀장 / 팀단위 환영 (강남 센터)",
+   "company": "한국리치",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50136106",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 포털·컨텐츠·커뮤니티, 인바운드상담원 · 즉시 지원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50136106",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50127602",
+   "title": "메타트레이더(MT4/MT5) 레퍼럴 영업 팀장 / 팀단위 환영 (가산 센터)",
+   "company": "㈜슈퍼컴퍼니",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50127602",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 금천구 · 포털·컨텐츠·커뮤니티, 인바운드상담원 · 즉시 지원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50127602",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50136156",
+   "title": "메타트레이더 (MT4/MT5) 레퍼럴 영업 팀장 / 팀단위 환영 (가산 센터)",
+   "company": "한국리치",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50136156",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 금천구 · 포털·컨텐츠·커뮤니티, 인바운드상담원 · 즉시 지원",
+   "keywords": [
+    "트레이더"
+   ],
+   "key": "jobkorea:50136156",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50397511",
+   "title": "(주)퍼시픽캐피탈 투자운용역 경력 채용 공고",
+   "company": "㈜퍼시픽캐피탈",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50397511",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 캐피탈·대출, 펀드매니저 · 즉시 지원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50397511",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50398937",
+   "title": "투자운용본부 운용역(펀드매니저) 신입, 경력직 채용",
+   "company": "에이엠에스자산운용㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50398937",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 은행·금융, 펀드매니저 · 즉시 지원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50398937",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50440091",
+   "title": "MG새마을금고자산관리회사 채용 공고",
+   "company": "새마을금고자산관리회사",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50440091",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 중구 · 은행·금융, 경영·비즈니스기획, 웹기획, 경영지원 · 연봉 ~4,000만원",
+   "keywords": [
+    "운용역",
+    "채권"
+   ],
+   "key": "jobkorea:50440091",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50341812",
+   "title": "[SK계열사] 전용회선 개통지원 & 구내통신 운용관리 직무 채용",
+   "company": "㈜유엔에이엔지니어링",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50341812",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 중구 · 네트워크·통신서비스, 네트워크엔지니어, 통신엔지니어 · 즉시 지원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50341812",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50419073",
+   "title": "㈜엠엑스로보틱스 PLC제어 개발 및 시운전 담당자 채용의 건",
+   "company": "㈜엠엑스로보틱스",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50419073",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 중구 · 기계·기계설비, 전기·전자엔지니어 · 즉시 지원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50419073",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50439088",
+   "title": "종근당 수시채용",
+   "company": "종근당",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50439088",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서대문구 외 2 · 제약·보건·바이오, 경영·비즈니스기획, 마케팅기획, PL·PM·PO · 신입·경력1년↑",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50439088",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50091350",
+   "title": "신기술금융팀 투자심사역 채용",
+   "company": "㈜블루코너캐피탈",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50091350",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 캐피탈·대출, 심사 · 즉시 지원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50091350",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50325979",
+   "title": "퀀텀투자자문(주) 국내/해외 주식 투자자문, 자문역 모집",
+   "company": "퀀텀투자자문㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50325979",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강서구 · 은행·금융, 펀드매니저 · 즉시 지원",
+   "keywords": [
+    "운용역",
+    "주식운용"
+   ],
+   "key": "jobkorea:50325979",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50433460",
+   "title": "[그린컴퓨터아트학원 신도림] 생성형 AI 활용 및 분야별 전문강사 모집",
+   "company": "지아이티아카데미신도림역",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50433460",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 구로구 · 학원·어학원·교육원, 웹디자이너, 편집디자이너, 영상편집자 · 즉시 지원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50433460",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50088422",
+   "title": "(주)우진플라임 스크류바렐팀 채용공고",
+   "company": "㈜우진플라임",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50088422",
+   "posted": "",
+   "deadline": "",
+   "meta": "충북 보은군 · 기계·기계설비, 생산직종사자 · 즉시 지원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50088422",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50311699",
+   "title": "[여의도/KBS 본사] 제작기술국 기술보조(조명) 채용/신입가능",
+   "company": "㈜유니에스",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50311699",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 방송·케이블·프로덕션, PD·감독, 영상편집자, 스태프 · 월급 210~250만원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50311699",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50354540",
+   "title": "[시청역/광화문역] 서울파이낸스센터 관제과장 모집(특급선임 가능자)-㈜삼구아이앤씨",
+   "company": "㈜삼구아이앤씨",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50354540",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 중구 · 시설관리·보안·경비, 시설관리자, 안전관리자, 소방설비 · 즉시 지원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50354540",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50446547",
+   "title": "㈜토니모리 글로벌 이커머스 팀장/파트장 채용",
+   "company": "㈜토니모리",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50446547",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서초구 · 생활화학·화장품, 퍼포먼스마케터, 온라인마케터, MD · 즉시 지원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50446547",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50431357",
+   "title": "설비 보전 기능직 모집 (설비 운용 관리/개선)",
+   "company": "㈜레이언스",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50431357",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 외 4 · 반도체·디스플레이·광학, 설비엔지니어, 생산직종사자 · 즉시 지원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50431357",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50416731",
+   "title": "성수동 신축사옥 보안대원 모집(교대근무자)-㈜삼구아이앤씨",
+   "company": "㈜삼구아이앤씨",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50416731",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 성동구 · 콜센터·아웃소싱·기타, 경호·경비 · 월급 ~270만원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50416731",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50439325",
+   "title": "[광화문역 8분] 케이트윈타워 서무 대리 모집 - (주)삼구아이앤씨",
+   "company": "㈜삼구아이앤씨",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50439325",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 종로구 · 콜센터·아웃소싱·기타, 사무담당자, 보건관리자 · 월급 310만원~",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50439325",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50255833",
+   "title": "[시청역/광화문역] 서울파이낸스센터 기계기사 모집-㈜삼구아이앤씨",
+   "company": "㈜삼구아이앤씨",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50255833",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 중구 · 콜센터·아웃소싱·기타, 설비엔지니어, 필드엔지니어, 시설관리자 · 월급 ~250만원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50255833",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50230919",
+   "title": "[시청역/광화문역] 서울파이낸스센터 야간 주차관리 모집",
+   "company": "㈜삼구아이앤씨",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50230919",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 중구 · 콜센터·아웃소싱·기타, 주차·주유원 · 월급 ~220만원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50230919",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50389442",
+   "title": "[하이버스(주)] 디스플레이 연구본부 응용기술팀 팀장(수석) 채용",
+   "company": "하이버스㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50389442",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 구로구 · 전기·전자·제어, 시스템엔지니어, 소프트웨어개발자, 하드웨어개발자 · 즉시 지원",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50389442",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50381488",
+   "title": "[광화문역 8분] 서울 종로구 소재 프라임 오피스 기계 주임 모집 (주)삼구",
+   "company": "㈜삼구아이앤씨",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50381488",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 종로구 · 콜센터·아웃소싱·기타, 사무담당자, 사무보조, 설치·수리기사 · 월급 280만원~",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "jobkorea:50381488",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50441356",
+   "title": "연체채권 관리 및 회수 업무 담당자 모집(BK 채권관리팀-수원)",
+   "company": "전북은행",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50441356",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 평택시 · 은행·금융, 금융사무 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50441356",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50174009",
+   "title": "고려신용정보(주) 채권추심 관리사/ 채권영업 관리사 특별 모집(마감 예정)",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50174009",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 외 3 · 캐피탈·대출, 금융영업, 영업관리, 금융사무 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50174009",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50431460",
+   "title": "고려신용정보(주) 진주지점 채권영업/추심 관리사 모집(정착금 지원)",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50431460",
+   "posted": "",
+   "deadline": "",
+   "meta": "경남 진주시 · 캐피탈·대출, 서비스영업, 영업관리, 금융사무 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50431460",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50418594",
+   "title": "고려신용정보 (평택) 중부지점 - 미수채권 영업 / 채권추심 담당모집",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50418594",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 평택시 외 5 · 캐피탈·대출, 금융영업, 금융사무, 은행원·텔러 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50418594",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50407538",
+   "title": "고려신용정보(주) 광주권역지점 채권추심관리사 모집",
+   "company": "고려신용정보㈜ 광주권역지점",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50407538",
+   "posted": "",
+   "deadline": "",
+   "meta": "전남광주 동구 · 캐피탈·대출, 금융사무 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50407538",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50388347",
+   "title": "[헥토파이낸셜] 결제 채권 관리 담당자",
+   "company": "㈜헥토파이낸셜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50388347",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 솔루션·SI·CRM·ERP, 경영·비즈니스기획, 금융사무 · 경력15년↑",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50388347",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50327091",
+   "title": "[하나캐피탈] 자산관리팀 (채권 회수직/ 경기) 채용 공고",
+   "company": "하나캐피탈㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50327091",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 수원시 · 캐피탈·대출, 금융사무, 심사 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50327091",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50424933",
+   "title": "고려신용정보(주) 채권영업관리사 (경력무관)",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50424933",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 양천구 · 증권·보험·카드, 금융영업, 법인영업, 영업관리 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50424933",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50446175",
+   "title": "[견우푸드] 영업 (신입/경력) 정규직 채용",
+   "company": "㈜견우푸드",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50446175",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 광주시 · 식품가공, 제품영업, 법인영업 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50446175",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50123078",
+   "title": "에스엠신용정보 [부산지사] 채권추심 및 채권영업 담당 모집",
+   "company": "에스엠신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50123078",
+   "posted": "",
+   "deadline": "",
+   "meta": "부산 중구 · 캐피탈·대출, 금융영업, 영업관리, 금융사무 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50123078",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50375719",
+   "title": "고려신용정보(주)전남지점 채권추심/수임영업 채권관리사 모집",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50375719",
+   "posted": "",
+   "deadline": "",
+   "meta": "전남광주 순천시 · 은행·금융, 심사 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50375719",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50130913",
+   "title": "고려신용정보 제주지점 채권추심/수임영업 채권관리사 모집",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50130913",
+   "posted": "",
+   "deadline": "",
+   "meta": "제주 제주시 · 은행·금융, 금융영업, 금융사무 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50130913",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50273359",
+   "title": "고려신용정보(주) 금융자산부문 금융지원팀 행정(채권 관련) 정규직",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50273359",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서초구 · 캐피탈·대출, 경영지원, 금융사무, 심사 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50273359",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50276197",
+   "title": "고려신용정보(주) 금융자산부문 채권지원매니저 계약직",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50276197",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서초구 · 캐피탈·대출, 금융사무, 심사 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50276197",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50299886",
+   "title": "위임직 채권관리사 모집[카카오뱅크채권]",
+   "company": "미래신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50299886",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 캐피탈·대출, 금융사무 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50299886",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50412004",
+   "title": "채권추심(관리) 및 법무(사무) 담당자 채용",
+   "company": "㈜아이엔비자산관리대부",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50412004",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 안양시 · 캐피탈·대출, 금융사무 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50412004",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50276178",
+   "title": "고려신용정보(주) 금융자산부문 채권지원파트장 계약직",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50276178",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서초구 · 캐피탈·대출, 금융사무, 심사 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50276178",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50099263",
+   "title": "[롯데카드/채권추심] 롯데카드 분당 Collection지점 채용",
+   "company": "에이스휴먼파워㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50099263",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 성남시 · 증권·보험·카드, 아웃바운드상담원, 금융사무 · 월급 250~460만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50099263",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50101588",
+   "title": "[캐피탈/채권추심/높은인센] 현대캐피탈 인천Collecion지점",
+   "company": "에이스휴먼파워㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50101588",
+   "posted": "",
+   "deadline": "",
+   "meta": "인천 부평구 · 캐피탈·대출, 인바운드상담원, 아웃바운드상담원, 금융사무 · 월급 280~1,000만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50101588",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50386937",
+   "title": "주식운용부문 주식리서치본부 인턴사원 채용공고",
+   "company": "엔에이치아문디자산운용농협그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50386937",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용",
+    "주식운용"
+   ],
+   "key": "jobkorea:50386937",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50154787",
+   "title": "[민트투자자문] 중국주식 운용 부문 정규직원 채용공고",
+   "company": "민트투자자문㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50154787",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 은행·금융, 펀드매니저 · 즉시 지원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50154787",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50420636",
+   "title": "주식운용부문 주식리서치팀 경력직원(전문계약직) 채용공고",
+   "company": "엔에이치아문디자산운용농협그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50420636",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50420636",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50437971",
+   "title": "경력직 채용-RSP운용팀 (LDI 주식 운용)",
+   "company": "한화자산운용한화그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50437971",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50437971",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50259865",
+   "title": "[ATE] S/W Engineer (장비 제어 S/W 개발) 신입 채용",
+   "company": "티비에스테스트테크놀러지스 주식유한회사(영업소)",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50259865",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 용인시 · 반도체·디스플레이·광학, 소프트웨어개발자, 반도체엔지니어 · 연봉 3,600만원~",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50259865",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50205754",
+   "title": "[에이텍/판교] 각 부문 신입/경력사원 모집",
+   "company": "㈜에이텍",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50205754",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 성남시 외 2 · 기계·기계설비, 경영·비즈니스기획, 마케팅기획, PL·PM·PO · 즉시 지원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50205754",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50348951",
+   "title": "국내주식 법인영업 담당자(신입/계약직)",
+   "company": "넥스트증권㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50348951",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 은행·금융, 금융영업, 법인영업, 금융사무 · 신입",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50348951",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50274507",
+   "title": "[스마일게이트] [자금] 자금운용 담당",
+   "company": "주식회사스마일게이트",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50274507",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 성남시 · 게임·애니메이션, 재무담당자, 심사 · 경력7년↑",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50274507",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50416793",
+   "title": "경력직 채용-펀드회계팀",
+   "company": "한화자산운용한화그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50416793",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50416793",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50357084",
+   "title": "Finance Manager (Treasury)",
+   "company": "넥스트증권㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50357084",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 은행·금융, 경영·비즈니스기획, 재무담당자 · 경력",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50357084",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50248626",
+   "title": "[DB Inc.] 그룹사(DB생명보험) ITO SAP FAM/FI 개발 및 운영 인력 채용",
+   "company": "㈜디비아이엔씨DB그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50248626",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50248626",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50280206",
+   "title": "색조화장품 화성공장 생산기술(설비OP) 담당 채용",
+   "company": "㈜코디",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50280206",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 화성시 · 생활화학·화장품, 기계엔지니어, 설비엔지니어, 화학엔지니어 · 즉시 지원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50280206",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50161264",
+   "title": "[DB Inc.] 그룹관계사(DB손해보험) 네트워크 운영자 채용",
+   "company": "㈜디비아이엔씨DB그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50161264",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50161264",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50382968",
+   "title": "[(주)지오영] 김포2물류센터 SCM 신입직원 모집",
+   "company": "㈜지오영",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50382968",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 김포시 · 제약·보건·바이오, 물류관리자, 자재관리자, 유통관리자 · 즉시 지원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50382968",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50297067",
+   "title": "(주)마크로젠 IR/공시 담당자 채용",
+   "company": "㈜마크로젠",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50297067",
+   "posted": "",
+   "deadline": "",
+   "meta": "인천 연수구 · 제약·보건·바이오, 경영·비즈니스기획, IR·공시 · 즉시 지원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50297067",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50405277",
+   "title": "[여의도/구독자 300만 채널] 이브로드캐스팅 Live PD 채용",
+   "company": "㈜엠제이플렉스",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50405277",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 외 5 · 서치펌·헤드헌팅, PD·감독, 영상편집자, 콘텐츠에디터 · 즉시 지원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50405277",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50400557",
+   "title": "[NICE피앤아이] 2026년 4분기 공개채용(신입/경력)",
+   "company": "나이스피앤아이㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50400557",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 은행·금융, 컨설턴트 · 경력무관",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50400557",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50437272",
+   "title": "각 부문별 상시채용(자금)",
+   "company": "엘에스엠앤엠LS그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50437272",
+   "posted": "",
+   "deadline": "상시채용",
+   "meta": "",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50437272",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50211459",
+   "title": "㈜아모텍 2026년 하반기 신입/경력 수시채용",
+   "company": "㈜아모텍",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50211459",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서초구 외 6 · 건축·설비·환경, 인테리어·자재, 디자인·CAD, 경영·비즈니스기획 · 즉시 지원",
+   "keywords": [
+    "주식운용"
+   ],
+   "key": "jobkorea:50211459",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50422194",
+   "title": "자산운용사 운용지원경력직 채용",
+   "company": "리버스톤자산운용㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50422194",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 은행·금융, 펀드매니저 · 즉시 지원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50422194",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50429484",
+   "title": "[JEI 재능그룹] 재능홀딩스 자산운용팀(경력) 인재모집",
+   "company": "㈜재능교육",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429484",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 종로구 · 학습지·방문교육, 건축기사, 전기기사, 시설관리자 · 즉시 지원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50429484",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50433681",
+   "title": "[종로/신입가능/대기업] 미래에셋자산운용 사무지원 채용",
+   "company": "㈜키스템프",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50433681",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 종로구 외 2 · 은행·금융, 총무, 사무보조, 경리 · 즉시 지원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50433681",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50433139",
+   "title": "[종각/3개월/휴학/졸업예정]미래에셋자산운용 사무직 채용",
+   "company": "㈜아이피시",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50433139",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 종로구 · 증권·보험·카드, 경영지원, 사무담당자, 비서 · 월급 ~210만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50433139",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50429239",
+   "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) - IR",
+   "company": "삼성생명보험㈜삼성그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429239",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50429239",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50339850",
+   "title": "[케이펙스자산운용] 투자운용본부 펀드운용 및 투자 담당자(대리급) 채용",
+   "company": "㈜케이펙스자산운용",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50339850",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 은행·금융, 펀드매니저 · 즉시 지원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50339850",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50396518",
+   "title": "[종로/신입가능/대기업/스펙UP] `미래에셋자산운용` 사무지원 채용",
+   "company": "㈜키스템프",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50396518",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 종로구 외 2 · 은행·금융, 총무, 사무보조, 경리 · 즉시 지원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50396518",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50429201",
+   "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) - 언더라이팅",
+   "company": "삼성생명보험㈜삼성그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429201",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50429201",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50429218",
+   "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) - 계리결산",
+   "company": "삼성생명보험㈜삼성그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429218",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50429218",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50429171",
+   "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) - 헷지매니저",
+   "company": "삼성생명보험㈜삼성그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429171",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50429171",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50449257",
+   "title": "얼터너티브자산운용 운용지원팀 채용",
+   "company": "㈜얼터너티브자산운용",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50449257",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 은행·금융, 사무보조, 비서, 금융사무 · 연봉 5,000만원~",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50449257",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50433705",
+   "title": "얼터너티브자산운용 오퍼레이션 채용",
+   "company": "㈜얼터너티브자산운용",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50433705",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 은행·금융, 총무, 비서, 아웃바운드상담원 · 즉시 지원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50433705",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50363433",
+   "title": "[케이탑리츠] 자산운용본부 신입사원 모집",
+   "company": "㈜케이탑자기관리부동산투자회사",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50363433",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 부동산·중개·임대, 서비스영업, 건축가, 공인중개사 · 즉시 지원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50363433",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50449254",
+   "title": "얼터너티브자산운용 업무지원팀 채용",
+   "company": "㈜얼터너티브자산운용",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50449254",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 은행·금융, 총무, 비서, 아웃바운드상담원 · 연봉 4,500만원~",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50449254",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50429271",
+   "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) - 침투테스트 수행(모의해킹)",
+   "company": "삼성생명보험㈜삼성그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429271",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50429271",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50429186",
+   "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) - 법인영업(퇴직연금)",
+   "company": "삼성생명보험㈜삼성그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429186",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50429186",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50429065",
+   "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) - 디지털플랫폼 개발 및 운영",
+   "company": "삼성생명보험㈜삼성그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429065",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50429065",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50429254",
+   "title": "경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO) - 디지털포렌식 및 침해분석",
+   "company": "삼성생명보험㈜삼성그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50429254",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50429254",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50449255",
+   "title": "얼터너티브자산운용 딜코디네이터 연구원 채용",
+   "company": "㈜얼터너티브자산운용",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50449255",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 은행·금융, 총무, 비서, 아웃바운드상담원 · 연봉 4,500~7,000만원",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "jobkorea:50449255",
+   "first_seen": "2026-11-30T13:41:57+09:00",
+   "last_seen": "2026-11-30T13:41:57+09:00"
+  }
+ ]
 }
