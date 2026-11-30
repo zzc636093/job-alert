@@ -15,13 +15,15 @@
 <style>
   :root {
     --navy: #14213d; --navy-2: #1f3366; --bg: #f4f5f8; --card: #fff; --ink: #161a23;
-    --sub: #5d6575; --line: #e5e7ee; --new: #e4572e; --star: #f2a900;
+    --sub: #5d6575; --line: #e5e7ee; --new: #e4572e; --star: #f2a900; --ok: #0f9d6e;
     --kofia: #1f3366; --saramin: #2c6bed; --jobkorea: #0f9d6e; --jobplanet: #00a3c4;
   }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
   html, body { margin: 0; background: var(--bg); color: var(--ink);
     font-family: "Pretendard Variable", Pretendard, -apple-system, system-ui, sans-serif; }
-  button { font: inherit; color: inherit; border: 0; background: none; cursor: pointer; }
+  button, input, textarea { font: inherit; color: inherit; }
+  button { border: 0; background: none; cursor: pointer; }
+  [hidden] { display: none !important; }
 
   header { position: sticky; top: 0; z-index: 10; background: var(--navy); color: #fff;
     padding: calc(env(safe-area-inset-top) + 14px) 16px 12px; }
@@ -33,26 +35,31 @@
   .refresh.spin { animation: spin .8s linear infinite; }
   @keyframes spin { to { transform: rotate(360deg); } }
 
-  .search { margin-top: 12px; position: relative; }
-  .search input { width: 100%; height: 40px; border-radius: 11px; border: 0; padding: 0 12px 0 36px;
-    font: inherit; font-size: 15px; background: rgba(255,255,255,.95); color: var(--ink); outline: none; }
+  .search { margin-top: 12px; position: relative; display: flex; gap: 6px; }
+  .search input { flex: 1; min-width: 0; height: 40px; border-radius: 11px; border: 0; padding: 0 12px 0 36px;
+    font-size: 15px; background: rgba(255,255,255,.95); color: var(--ink); outline: none; }
   .search::before { content: "⌕"; position: absolute; left: 12px; top: 8px; font-size: 19px; color: #8a90a0; }
+  .search .go { flex: none; height: 40px; padding: 0 14px; border-radius: 11px; background: #fff; color: var(--navy); font-weight: 700; }
+  .search .go:disabled { opacity: .5; }
 
   .tabs { display: flex; gap: 4px; margin-top: 12px; background: rgba(255,255,255,.1); padding: 3px; border-radius: 11px; }
-  .tabs button { flex: 1; height: 32px; border-radius: 9px; font-size: 14px; font-weight: 600; opacity: .75; }
+  .tabs button { flex: 1; height: 32px; border-radius: 9px; font-size: 13.5px; font-weight: 600; opacity: .75; white-space: nowrap; }
   .tabs button.on { background: #fff; color: var(--navy); opacity: 1; }
   .tabs .count { font-size: 11px; font-weight: 700; margin-left: 3px; }
 
   .filters { padding: 10px 12px 4px; display: flex; flex-direction: column; gap: 8px; }
-  .row { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 0 4px; }
+  .row { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 0 4px; align-items: center; }
   .row::-webkit-scrollbar { display: none; }
   .chip { flex: none; height: 30px; padding: 0 12px; border-radius: 15px; background: #fff;
-    border: 1px solid var(--line); font-size: 13px; font-weight: 600; color: var(--sub); white-space: nowrap; }
+    border: 1px solid var(--line); font-size: 13px; font-weight: 600; color: var(--sub); white-space: nowrap;
+    display: inline-flex; align-items: center; text-decoration: none; }
   .chip.on { background: var(--navy); border-color: var(--navy); color: #fff; }
-  .chip .n { font-weight: 500; opacity: .7; margin-left: 2px; }
+  .chip .n { font-weight: 500; opacity: .7; margin-left: 3px; }
+  .chip.link { color: var(--navy-2); }
 
-  .warn { margin: 8px 16px 0; padding: 9px 12px; border-radius: 10px; background: #fff4e5;
-    color: #8a4b00; font-size: 12.5px; line-height: 1.45; }
+  .warn, .info { margin: 8px 16px 0; padding: 9px 12px; border-radius: 10px; font-size: 12.5px; line-height: 1.5; }
+  .warn { background: #fff4e5; color: #8a4b00; }
+  .info { background: #eaf0fb; color: var(--navy-2); }
 
   main { padding: 6px 12px calc(env(safe-area-inset-bottom) + 24px); }
   .day { font-size: 12.5px; font-weight: 700; color: var(--sub); margin: 14px 6px 6px; }
@@ -60,12 +67,13 @@
     border: 1px solid var(--line); display: block; color: inherit; text-decoration: none; position: relative; }
   .card.isnew { border-color: #f6c7b8; box-shadow: 0 0 0 1px #f6c7b8 inset; }
   .card .head { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; padding-right: 64px; }
-  .badge { font-size: 11px; font-weight: 700; color: #fff; padding: 2px 7px; border-radius: 6px; }
+  .badge { font-size: 11px; font-weight: 700; color: #fff; padding: 2px 7px; border-radius: 6px; flex: none; }
   .badge.kofia { background: var(--kofia); } .badge.saramin { background: var(--saramin); }
   .badge.jobkorea { background: var(--jobkorea); } .badge.jobplanet { background: var(--jobplanet); }
   .newtag { font-size: 11px; font-weight: 800; color: var(--new); }
   .company { font-size: 13px; color: var(--sub); font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .title { font-size: 15.5px; font-weight: 700; line-height: 1.38; letter-spacing: -.2px; margin: 0 0 6px; word-break: keep-all; }
+  .title mark { background: #fff1a8; color: inherit; border-radius: 3px; padding: 0 1px; }
   .meta { font-size: 12.5px; color: var(--sub); line-height: 1.45; }
   .foot { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 8px; font-size: 12px; color: var(--sub); }
   .kw { background: #eef1f8; color: var(--navy-2); font-weight: 600; padding: 2px 7px; border-radius: 6px; }
@@ -73,12 +81,27 @@
   .acts { position: absolute; right: 6px; top: 6px; display: flex; }
   .acts button { width: 34px; height: 34px; font-size: 18px; color: #b3b8c4; border-radius: 9px; }
   .acts button.on { color: var(--star); }
-  .empty { text-align: center; color: var(--sub); padding: 60px 20px; font-size: 14px; line-height: 1.6; }
+  .empty { text-align: center; color: var(--sub); padding: 50px 20px; font-size: 14px; line-height: 1.6; }
   .more { display: block; width: 100%; height: 44px; margin-top: 4px; border-radius: 12px; background: #fff;
     border: 1px solid var(--line); font-weight: 600; color: var(--navy); }
+
+  .panel { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 12px 0; font-size: 14px; line-height: 1.6; }
+  .panel h3 { margin: 0 0 6px; font-size: 16px; }
+  .panel ol { padding-left: 20px; margin: 8px 0; color: var(--sub); font-size: 13px; }
+  .panel textarea { width: 100%; height: 70px; border: 1px solid var(--line); border-radius: 10px; padding: 10px; font-size: 13px; resize: none; }
+  .btn { height: 42px; padding: 0 16px; border-radius: 11px; background: var(--navy); color: #fff; font-weight: 700; }
+  .btn.ghost { background: #eef1f8; color: var(--navy); }
+  .progress { display: flex; align-items: center; gap: 12px; }
+  .dot { width: 18px; height: 18px; border-radius: 50%; border: 3px solid #d6dbe6; border-top-color: var(--navy); animation: spin .9s linear infinite; flex: none; }
+  .bar { height: 6px; background: #eef1f8; border-radius: 3px; overflow: hidden; margin-top: 10px; }
+  .bar i { display: block; height: 100%; background: var(--navy); transition: width 1s linear; }
+  .toggle { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--sub); font-weight: 600; flex: none; padding: 0 4px; }
+  .toggle input { width: 18px; height: 18px; accent-color: var(--navy); }
+  .settings-link { display: block; text-align: center; margin: 16px auto 0; font-size: 12px; color: var(--sub); text-decoration: underline; }
+
   .toast { position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom) + 20px); transform: translateX(-50%);
     background: rgba(20,33,61,.94); color: #fff; padding: 10px 16px; border-radius: 12px; font-size: 13px;
-    opacity: 0; transition: opacity .2s; pointer-events: none; }
+    opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 20; white-space: nowrap; }
   .toast.show { opacity: 1; }
   .toast button { color: #9ec1ff; font-weight: 700; margin-left: 10px; pointer-events: auto; }
 </style>
@@ -92,11 +115,15 @@
     </div>
     <button class="refresh" id="refresh" aria-label="새로고침">↻</button>
   </div>
-  <div class="search"><input id="q" type="search" placeholder="회사명·제목 검색" autocomplete="off"></div>
+  <form class="search" id="searchForm">
+    <input id="q" type="search" placeholder="받은 공고에서 찾기" autocomplete="off" enterkeyhint="search">
+    <button class="go" id="go" type="submit" hidden>검색</button>
+  </form>
   <div class="tabs" id="tabs">
     <button data-tab="new" class="on">새 공고<span class="count" id="c-new"></span></button>
     <button data-tab="all">전체<span class="count" id="c-all"></span></button>
     <button data-tab="saved">저장함<span class="count" id="c-saved"></span></button>
+    <button data-tab="search">🔎 검색</button>
   </div>
 </header>
 
@@ -112,23 +139,39 @@
 const SITES = { kofia: "금투협", saramin: "사람인", jobkorea: "잡코리아", jobplanet: "잡플래닛" };
 const PAGE = 60;
 
-// 브라우저 저장소: 기기별 개인 상태(저장함/숨김/마지막 확인 시각). 막혀 있어도 앱은 동작.
+// 저장소 주소 = 이 페이지 주소에서 자동으로 알아냄 (zzc636093.github.io/job-alert → zzc636093/job-alert)
+const OWNER = location.hostname.endsWith(".github.io") ? location.hostname.split(".")[0] : "";
+const REPO = location.pathname.split("/").filter(Boolean)[0] || "";
+const API = `https://api.github.com/repos/${OWNER}/${REPO}`;
+
+// 각 사이트 검색 페이지 (직접 열어보기용)
+const SITE_SEARCH = {
+  kofia: (q) => `https://www.kofia.or.kr/brd/m_96/list.do?srchTp=0&srchWord=${encodeURIComponent(q)}`,
+  saramin: (q) => `https://www.saramin.co.kr/zf_user/search/recruit?searchword=${encodeURIComponent(q)}&recruitSort=reg_dt`,
+  jobkorea: (q) => `https://www.jobkorea.co.kr/Search/?stext=${encodeURIComponent(q)}&tabType=recruit`,
+  jobplanet: (q) => `https://www.jobplanet.co.kr/job/search?q=${encodeURIComponent(q)}`,
+};
+
+// 브라우저 저장소: 기기별 개인 상태(저장함/숨김/마지막 확인 시각/검색 열쇠). 막혀 있어도 앱은 동작.
 const store = {
   get(k, d) { try { const v = localStorage.getItem("ja:" + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("ja:" + k, JSON.stringify(v)); } catch {} },
+  set(k, v) { try { v == null ? localStorage.removeItem("ja:" + k) : localStorage.setItem("ja:" + k, JSON.stringify(v)); } catch {} },
 };
 
 const state = {
   data: null, tab: "new", site: "all", kw: "all", q: "", limit: PAGE,
   saved: new Set(store.get("saved", [])),
   hidden: new Set(store.get("hidden", [])),
-  // '새 공고' 기준: 직전 방문 시각 (처음이면 최근 3일)
   since: store.get("lastVisit", new Date(Date.now() - 3 * 864e5).toISOString()),
+  savedJobs: store.get("savedJobs", {}),           // 검색 결과에서 저장한 공고 본문
+  token: store.get("token", ""),
+  search: { result: null, running: false, started: 0, keyword: "", error: "", titleOnly: true, showSetup: false },
 };
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const ts = (iso) => new Date(iso).getTime();
+const norm = (s) => String(s ?? "").replace(/\s+/g, "").toLowerCase();
 
 function relTime(iso) {
   const m = Math.round((Date.now() - ts(iso)) / 6e4);
@@ -137,19 +180,28 @@ function relTime(iso) {
   if (m < 1440) return `${Math.round(m / 60)}시간 전`;
   return `${Math.round(m / 1440)}일 전`;
 }
+const kdate = (x) => x.toLocaleDateString("ko-KR", { timeZone: "Asia/Seoul" });
 function dayLabel(iso) {
-  const d = new Date(iso), t = new Date();
-  const k = (x) => x.toLocaleDateString("ko-KR", { timeZone: "Asia/Seoul" });
-  if (k(d) === k(t)) return "오늘 발견";
-  if (k(d) === k(new Date(Date.now() - 864e5))) return "어제 발견";
+  const d = new Date(iso);
+  if (kdate(d) === kdate(new Date())) return "오늘 발견";
+  if (kdate(d) === kdate(new Date(Date.now() - 864e5))) return "어제 발견";
   return d.toLocaleDateString("ko-KR", { timeZone: "Asia/Seoul", month: "long", day: "numeric", weekday: "short" }) + " 발견";
 }
+function postedLabel(p) {
+  if (!p) return "등록일 정보 없음";
+  const d = new Date(p + "T00:00:00+09:00");
+  if (kdate(d) === kdate(new Date())) return "오늘 등록";
+  if (kdate(d) === kdate(new Date(Date.now() - 864e5))) return "어제 등록";
+  return d.toLocaleDateString("ko-KR", { timeZone: "Asia/Seoul", month: "long", day: "numeric", weekday: "short" }) + " 등록";
+}
+
+// ───────── 데이터 불러오기 ─────────
+const getPages = (f) => fetch(`data/${f}?t=${Date.now()}`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 
 async function load(manual = false) {
   $("#refresh").classList.add("spin");
   try {
-    const get = (f) => fetch(`data/${f}?t=${Date.now()}`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
-    const [main, kofia] = await Promise.all([get("jobs.json"), get("kofia.json")]);
+    const [main, kofia, search] = await Promise.all([getPages("jobs.json"), getPages("kofia.json"), getPages("search.json")]);
     if (!main && !kofia) throw new Error("no data");
     const d = main ?? { jobs: [], sources: {} };
     // 금투협은 윈도우 PC가 따로 수집해서 kofia.json 으로 올림 → 여기서 합침
@@ -158,9 +210,11 @@ async function load(manual = false) {
       d.jobs = [...d.jobs, ...(kofia.jobs ?? []).filter((j) => !keys.has(j.key))]
         .sort((a, b) => ts(b.first_seen) - ts(a.first_seen));
       d.sources = { ...(d.sources ?? {}), kofia: kofia.source ?? { ok: true } };
-      d.kofiaUpdated = kofia.updated;
     }
     state.data = d;
+    if (search && !state.search.running && (!state.search.result || ts(search.updated) > ts(state.search.result.updated))) {
+      state.search.result = search;
+    }
     if (manual) toast("최신 목록을 불러왔어요");
   } catch (e) {
     if (!state.data) state.data = { jobs: [] };
@@ -171,20 +225,27 @@ async function load(manual = false) {
   }
 }
 
-function isNew(j) { return ts(j.first_seen) > ts(state.since); }
+// ───────── 목록(새 공고/전체/저장함) ─────────
+const isNew = (j) => ts(j.first_seen) > ts(state.since);
+const base = () => (state.data?.jobs ?? []).filter((j) => !state.hidden.has(j.key));
 
-function base() {
-  return (state.data?.jobs ?? []).filter((j) => !state.hidden.has(j.key));
+function savedList() {
+  const byKey = new Map(base().map((j) => [j.key, j]));
+  for (const [k, j] of Object.entries(state.savedJobs)) if (!byKey.has(k)) byKey.set(k, j);
+  return [...byKey.values()].filter((j) => state.saved.has(j.key) && !state.hidden.has(j.key));
 }
 
-function filtered() {
-  const q = state.q.trim().toLowerCase();
-  return base().filter((j) => {
-    if (state.tab === "new" && !isNew(j)) return false;
-    if (state.tab === "saved" && !state.saved.has(j.key)) return false;
+function scopeList() {
+  if (state.tab === "saved") return savedList();
+  return base().filter((j) => state.tab !== "new" || isNew(j));
+}
+
+function filtered(list) {
+  const q = norm(state.q);
+  return list.filter((j) => {
     if (state.site !== "all" && j.site !== state.site) return false;
     if (state.kw !== "all" && !(j.keywords ?? []).includes(state.kw)) return false;
-    if (q && !`${j.title} ${j.company} ${j.meta}`.toLowerCase().includes(q)) return false;
+    if (q && !norm(`${j.title} ${j.company} ${j.meta}`).includes(q)) return false;
     return true;
   });
 }
@@ -195,30 +256,53 @@ function chips(el, items, current, key) {
   ).join("");
 }
 
-function render() {
-  const d = state.data ?? { jobs: [] };
-  $("#updated").textContent = d.updated ? `마지막 수집 ${relTime(d.updated)}` : "아직 수집 전이에요";
+function highlight(text, word) {
+  const t = esc(text);
+  if (!word) return t;
+  const w = esc(word).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return t.replace(new RegExp(w, "gi"), (m) => `<mark>${m}</mark>`);
+}
 
-  // 수집 실패한 사이트 안내
+function card(j, { showNew = true, mark = "" } = {}) {
+  const saved = state.saved.has(j.key);
+  const fresh = showNew && isNew(j);
+  return `
+    <a class="card ${fresh ? "isnew" : ""}" href="${esc(j.url)}" target="_blank" rel="noopener">
+      <div class="head">
+        <span class="badge ${j.site}">${SITES[j.site]}</span>
+        ${fresh ? '<span class="newtag">NEW</span>' : ""}
+        <span class="company">${esc(j.company)}</span>
+      </div>
+      <p class="title">${highlight(j.title, mark)}</p>
+      ${j.meta ? `<div class="meta">${esc(j.meta)}</div>` : ""}
+      <div class="foot">
+        ${(j.keywords ?? []).map((k) => `<span class="kw">#${esc(k)}</span>`).join("")}
+        ${j.deadline ? `<span class="dl">${esc(j.deadline)}</span>` : ""}
+        ${j.posted ? `<span>등록 ${esc(j.posted.slice(5).replace("-", "/"))}</span>` : ""}
+      </div>
+      <div class="acts">
+        <button data-save="${esc(j.key)}" class="${saved ? "on" : ""}" aria-label="저장">${saved ? "★" : "☆"}</button>
+        <button data-hide="${esc(j.key)}" aria-label="숨기기">✕</button>
+      </div>
+    </a>`;
+}
+
+function renderList() {
+  const d = state.data ?? { jobs: [] };
   const bad = Object.entries(d.sources ?? {}).filter(([, s]) => !s.ok).map(([k]) => SITES[k]);
   $("#warn").innerHTML = bad.length ? `<div class="warn">⚠️ ${bad.join(", ")} 수집이 이번에 실패했어요. 다음 수집 때 다시 시도합니다.</div>` : "";
 
-  const all = base();
-  $("#c-new").textContent = all.filter(isNew).length || "";
-  $("#c-all").textContent = all.length || "";
-  $("#c-saved").textContent = all.filter((j) => state.saved.has(j.key)).length || "";
-  document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === state.tab));
-
-  const scope = all.filter((j) => state.tab !== "new" || isNew(j)).filter((j) => state.tab !== "saved" || state.saved.has(j.key));
+  const scope = scopeList();
   const siteCount = (s) => scope.filter((j) => j.site === s).length;
-  chips($("#sites"), [["all", "전체 사이트", null], ...Object.entries(SITES).map(([k, v]) => [k, v, siteCount(k)])], state.site, "site");
-  const kws = [...new Set([...(d.keywords ?? []), ...all.flatMap((j) => j.keywords ?? [])])];
+  chips($("#sites"), [["all", "전체 사이트", null], ...Object.entries(SITES).map(([k, v]) => [k, v, siteCount(k)]).filter(([, , n]) => n)], state.site, "site");
+  const kws = [...new Set([...(d.keywords ?? []), ...scope.flatMap((j) => j.keywords ?? [])])];
   const kwCount = (k) => scope.filter((j) => (j.keywords ?? []).includes(k)).length;
   chips($("#kws"), [["all", "전체 키워드", null], ...kws.map((k) => [k, "#" + k, kwCount(k)])], state.kw, "kw");
 
-  const list = filtered();
+  const list = filtered(scope);
   if (!list.length) {
-    const msg = state.tab === "new" ? "새로 올라온 공고가 없어요.<br>‘전체’ 탭에서 지난 공고를 볼 수 있어요."
+    const msg = state.q ? `받은 공고 중엔 ‘${esc(state.q)}’가 없어요.<br><br><button class="btn" data-searchsites>사이트에서 ‘${esc(state.q)}’ 새로 검색하기</button>`
+      : state.tab === "new" ? "새로 올라온 공고가 없어요.<br>‘전체’ 탭에서 지난 공고를 볼 수 있어요."
       : state.tab === "saved" ? "☆ 를 눌러 저장한 공고가 여기에 모여요."
       : d.updated ? "조건에 맞는 공고가 없어요." : "첫 수집이 끝나면 여기에 공고가 표시돼요.";
     $("#list").innerHTML = `<div class="empty">${msg}</div>`;
@@ -227,31 +311,189 @@ function render() {
 
   let html = "", lastDay = "";
   for (const j of list.slice(0, state.limit)) {
-    const day = dayLabel(j.first_seen);
-    if (day !== lastDay) { html += `<div class="day">${day}</div>`; lastDay = day; }
-    const saved = state.saved.has(j.key);
-    html += `
-      <a class="card ${isNew(j) ? "isnew" : ""}" href="${esc(j.url)}" target="_blank" rel="noopener">
-        <div class="head">
-          <span class="badge ${j.site}">${SITES[j.site]}</span>
-          ${isNew(j) ? '<span class="newtag">NEW</span>' : ""}
-          <span class="company">${esc(j.company)}</span>
-        </div>
-        <p class="title">${esc(j.title)}</p>
-        ${j.meta ? `<div class="meta">${esc(j.meta)}</div>` : ""}
-        <div class="foot">
-          ${(j.keywords ?? []).map((k) => `<span class="kw">#${esc(k)}</span>`).join("")}
-          ${j.deadline ? `<span class="dl">${esc(j.deadline)}</span>` : ""}
-          ${j.posted ? `<span>등록 ${esc(j.posted.slice(5).replace("-", "/"))}</span>` : ""}
-        </div>
-        <div class="acts">
-          <button data-save="${esc(j.key)}" class="${saved ? "on" : ""}" aria-label="저장">${saved ? "★" : "☆"}</button>
-          <button data-hide="${esc(j.key)}" aria-label="숨기기">✕</button>
-        </div>
-      </a>`;
+    if (state.tab !== "saved") {
+      const day = dayLabel(j.first_seen);
+      if (day !== lastDay) { html += `<div class="day">${day}</div>`; lastDay = day; }
+    }
+    html += card(j, { mark: state.q });
   }
   if (list.length > state.limit) html += `<button class="more" id="more">더 보기 (${list.length - state.limit}건)</button>`;
+  if (state.q) html += `<div class="empty" style="padding:24px 0"><button class="btn ghost" data-searchsites>사이트에서 ‘${esc(state.q)}’ 새로 검색하기</button></div>`;
   $("#list").innerHTML = html;
+}
+
+// ───────── 즉석 검색 (GitHub Actions 실행) ─────────
+function setupPanel() {
+  return `
+    <div class="panel">
+      <h3>🔑 즉석 검색 켜기 (처음 한 번)</h3>
+      아무 키워드나 넣으면 사람인·잡코리아에서 <b>지금 올라와 있는 공고를 전부</b> 모아 보여줘요.
+      이 폰에서 내 GitHub의 검색 작업을 실행할 수 있게 <b>열쇠(토큰)</b>를 한 번 넣어주세요.
+      <ol>
+        <li>GitHub → 프로필 사진 → Settings → Developer settings</li>
+        <li>Personal access tokens → Fine-grained tokens → Generate new token</li>
+        <li>Repository access: <b>Only select repositories → ${esc(REPO || "job-alert")}</b></li>
+        <li>Permissions: <b>Actions → Read and write</b>, <b>Contents → Read-only</b></li>
+        <li>Generate token → 복사해서 아래에 붙여넣기</li>
+      </ol>
+      <textarea id="tokenInput" placeholder="github_pat_로 시작하는 열쇠를 붙여넣으세요" autocapitalize="off" autocomplete="off" spellcheck="false"></textarea>
+      <div style="display:flex;gap:8px;margin-top:10px">
+        <button class="btn" id="saveToken">저장</button>
+        ${state.token ? '<button class="btn ghost" id="cancelSetup">취소</button>' : ""}
+      </div>
+      <p style="font-size:12px;color:var(--sub);margin:10px 0 0">열쇠는 이 폰 안에만 저장되고 다른 곳으로 보내지 않아요.</p>
+    </div>`;
+}
+
+function renderSearch() {
+  const s = state.search;
+  $("#warn").innerHTML = "";
+  if (!state.token || s.showSetup) {
+    $("#sites").innerHTML = ""; $("#kws").innerHTML = "";
+    $("#list").innerHTML = setupPanel();
+    return;
+  }
+
+  if (s.running) {
+    $("#sites").innerHTML = ""; $("#kws").innerHTML = "";
+    const sec = Math.round((Date.now() - s.started) / 1000);
+    const pct = Math.min(95, Math.round(sec / 90 * 100));
+    $("#list").innerHTML = `
+      <div class="panel">
+        <div class="progress"><span class="dot"></span><div><b>‘${esc(s.keyword)}’ 검색 중…</b><br>
+        <span style="color:var(--sub);font-size:13px">사람인·잡코리아를 모으는 중이에요. 보통 1~2분 걸려요 (${sec}초)</span></div></div>
+        <div class="bar"><i style="width:${pct}%"></i></div>
+      </div>
+      <div class="info">기다리는 동안 금투협은 바로 볼 수 있어요 →
+        <a href="${SITE_SEARCH.kofia(s.keyword)}" target="_blank" rel="noopener"><b>금투협에서 ‘${esc(s.keyword)}’ 보기 ↗</b></a></div>`;
+    return;
+  }
+
+  const r = s.result;
+  if (s.error) $("#warn").innerHTML = `<div class="warn">⚠️ ${esc(s.error)}</div>`;
+  if (!r) {
+    $("#sites").innerHTML = ""; $("#kws").innerHTML = "";
+    $("#list").innerHTML = `<div class="empty">위 검색창에 키워드를 넣고 <b>검색</b>을 누르세요.<br>예) 마케팅, 리스크관리, 퀀트</div>
+      <a href="#" class="settings-link" id="resetToken">검색 열쇠(토큰) 다시 넣기</a>`;
+    return;
+  }
+
+  const kw = r.keyword;
+  const all = r.jobs.filter((j) => !state.hidden.has(j.key));
+  const scope = s.titleOnly ? all.filter((j) => norm(j.title).includes(norm(kw))) : all;
+  const siteCount = (k) => scope.filter((j) => j.site === k).length;
+  chips($("#sites"), [["all", "전체", null], ...["saramin", "jobkorea", "jobplanet"].map((k) => [k, SITES[k], siteCount(k)]).filter(([, , n]) => n)], state.site, "site");
+  $("#kws").innerHTML = `
+    <label class="toggle"><input type="checkbox" id="titleOnly" ${s.titleOnly ? "checked" : ""}> 제목에 ‘${esc(kw)}’ 있는 것만</label>
+    <a class="chip link" href="${SITE_SEARCH.kofia(kw)}" target="_blank" rel="noopener">금투협 ↗</a>
+    <a class="chip link" href="${SITE_SEARCH.saramin(kw)}" target="_blank" rel="noopener">사람인 ↗</a>
+    <a class="chip link" href="${SITE_SEARCH.jobkorea(kw)}" target="_blank" rel="noopener">잡코리아 ↗</a>`;
+
+  const failed = Object.entries(r.sources ?? {}).filter(([, v]) => !v.ok).map(([k]) => SITES[k]);
+  const list = scope.filter((j) => state.site === "all" || j.site === state.site);
+  let html = `<div class="info">‘<b>${esc(kw)}</b>’ 검색 결과 <b>${list.length}</b>건 · ${relTime(r.updated)} 기준
+    ${failed.length ? `<br>⚠️ ${failed.join(", ")}는 이번에 가져오지 못했어요` : ""}
+    <br>금투협 공고는 위 <b>금투협 ↗</b> 버튼으로 바로 볼 수 있어요</div>`;
+  if (!list.length) {
+    html += `<div class="empty">조건에 맞는 공고가 없어요.${s.titleOnly ? "<br>‘제목에 있는 것만’을 꺼보세요." : ""}</div>`;
+  } else {
+    let lastDay = "";
+    for (const j of list.slice(0, state.limit)) {
+      const day = postedLabel(j.posted);
+      if (day !== lastDay) { html += `<div class="day">${day}</div>`; lastDay = day; }
+      html += card(j, { showNew: false, mark: kw });
+    }
+    if (list.length > state.limit) html += `<button class="more" id="more">더 보기 (${list.length - state.limit}건)</button>`;
+  }
+  html += `<a href="#" class="settings-link" id="resetToken">검색 열쇠(토큰) 다시 넣기</a>`;
+  $("#list").innerHTML = html;
+}
+
+async function gh(path, opts = {}) {
+  const res = await fetch(`${API}${path}`, {
+    ...opts,
+    cache: "no-store",
+    headers: {
+      Authorization: `Bearer ${state.token}`,
+      Accept: opts.raw ? "application/vnd.github.raw+json" : "application/vnd.github+json",
+      "X-GitHub-Api-Version": "2022-11-28",
+      ...(opts.body ? { "Content-Type": "application/json" } : {}),
+    },
+  });
+  return res;
+}
+
+let pollTimer = null;
+async function startSearch(keyword) {
+  keyword = keyword.trim().slice(0, 40);
+  if (!keyword) return;
+  const s = state.search;
+  if (!state.token) { state.tab = "search"; render(); return; }
+  s.keyword = keyword; s.error = ""; s.running = true; s.started = Date.now();
+  state.site = "all"; state.limit = PAGE; state.tab = "search";
+  render();
+
+  const requestId = `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+  let res;
+  try {
+    res = await gh(`/actions/workflows/search.yml/dispatches`, {
+      method: "POST",
+      body: JSON.stringify({ ref: "main", inputs: { keyword, request_id: requestId } }),
+    });
+  } catch { res = null; }
+  if (!res || !res.ok) {
+    s.running = false;
+    s.error = !res ? "인터넷 연결을 확인해 주세요."
+      : res.status === 401 ? "검색 열쇠(토큰)가 틀렸거나 만료됐어요. 아래 ‘다시 넣기’를 눌러주세요."
+      : res.status === 403 ? "열쇠 권한이 부족해요. 토큰의 Actions 권한을 ‘Read and write’로 해주세요."
+      : res.status === 404 ? "검색 작업(search.yml)을 찾지 못했어요. 저장소에 파일이 올라갔는지, 토큰이 job-alert 저장소용인지 확인해 주세요."
+      : `검색 요청 실패 (${res.status})`;
+    render();
+    return;
+  }
+
+  clearInterval(pollTimer);
+  // 진행 시간 표시를 1초마다 갱신
+  const clock = setInterval(() => {
+    if (!s.running) return clearInterval(clock);
+    if (state.tab === "search") render();
+  }, 1000);
+  const tick = async () => {
+    if (!s.running) return clearInterval(pollTimer);
+    if (Date.now() - s.started > 5 * 60e3) {
+      s.running = false; s.error = "5분이 지나도 결과가 안 와요. GitHub Actions 탭에서 ‘즉석 검색’ 실행 결과를 확인해 주세요.";
+      clearInterval(pollTimer); render(); return;
+    }
+    try {
+      const r = await gh(`/contents/docs/data/search.json?ref=main&t=${Date.now()}`, { raw: true });
+      if (r.ok) {
+        const data = await r.json();
+        if (data.request_id === requestId) {
+          s.result = data; s.running = false; clearInterval(pollTimer);
+          toast(`‘${keyword}’ 검색 완료!`);
+        }
+      }
+    } catch {}
+    if (state.tab === "search") render();
+  };
+  pollTimer = setInterval(tick, 5000);
+}
+
+// ───────── 공통 ─────────
+function render() {
+  const d = state.data ?? { jobs: [] };
+  $("#updated").textContent = d.updated ? `마지막 수집 ${relTime(d.updated)}` : "아직 수집 전이에요";
+  const all = base();
+  $("#c-new").textContent = all.filter(isNew).length || "";
+  $("#c-all").textContent = all.length || "";
+  $("#c-saved").textContent = savedList().length || "";
+  document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === state.tab));
+
+  const searching = state.tab === "search";
+  $("#q").placeholder = searching ? "사이트에서 검색할 키워드 (예: 마케팅)" : "받은 공고에서 찾기";
+  $("#go").hidden = !searching;
+  $("#go").disabled = state.search.running;
+  searching ? renderSearch() : renderList();
 }
 
 let toastTimer;
@@ -264,10 +506,21 @@ function toast(msg, undo) {
   toastTimer = setTimeout(() => t.classList.remove("show"), 3000);
 }
 
+function allKnownJobs() {
+  return [...(state.data?.jobs ?? []), ...(state.search.result?.jobs ?? []), ...Object.values(state.savedJobs)];
+}
+
 // ── 이벤트 ──
 $("#tabs").addEventListener("click", (e) => {
   const b = e.target.closest("button"); if (!b) return;
-  state.tab = b.dataset.tab; state.limit = PAGE; render(); scrollTo({ top: 0 });
+  const prev = state.tab;
+  state.tab = b.dataset.tab; state.site = "all"; state.kw = "all"; state.limit = PAGE;
+  // 검색 탭 ↔ 목록 탭 전환 시 검색창 용도가 다르므로 비움 (검색 탭은 마지막 키워드 표시)
+  if ((prev === "search") !== (state.tab === "search")) {
+    state.q = "";
+    $("#q").value = state.tab === "search" ? (state.search.result?.keyword ?? "") : "";
+  }
+  render(); scrollTo({ top: 0 });
 });
 $("#sites").addEventListener("click", (e) => {
   const b = e.target.closest("[data-site]"); if (!b) return;
@@ -277,18 +530,52 @@ $("#kws").addEventListener("click", (e) => {
   const b = e.target.closest("[data-kw]"); if (!b) return;
   state.kw = b.dataset.kw; state.limit = PAGE; render();
 });
-$("#q").addEventListener("input", (e) => { state.q = e.target.value; state.limit = PAGE; render(); });
+$("#kws").addEventListener("change", (e) => {
+  if (e.target.id === "titleOnly") { state.search.titleOnly = e.target.checked; render(); }
+});
+$("#q").addEventListener("input", (e) => {
+  if (state.tab === "search") return;
+  state.q = e.target.value; state.limit = PAGE; render();
+});
+$("#searchForm").addEventListener("submit", (e) => {
+  e.preventDefault();
+  $("#q").blur();
+  if (state.tab === "search") startSearch($("#q").value);
+});
 $("#refresh").addEventListener("click", () => load(true));
+
 $("#list").addEventListener("click", (e) => {
-  const s = e.target.closest("[data-save]"), h = e.target.closest("[data-hide]"), m = e.target.closest("#more");
-  if (m) { state.limit += PAGE; render(); return; }
+  const t = e.target;
+  if (t.closest("#more")) { state.limit += PAGE; render(); return; }
+  if (t.closest("[data-searchsites]")) {
+    const q = state.q; state.q = ""; $("#q").value = q;
+    startSearch(q); return;
+  }
+  if (t.closest("#saveToken")) {
+    const v = $("#tokenInput").value.trim();
+    if (!/^(github_pat_|ghp_)/.test(v)) { toast("github_pat_로 시작하는 열쇠를 붙여넣어 주세요"); return; }
+    state.token = v; store.set("token", v); state.search.showSetup = false; state.search.error = "";
+    toast("저장했어요! 이제 검색해 보세요"); render(); $("#q").focus(); return;
+  }
+  if (t.closest("#cancelSetup")) { state.search.showSetup = false; render(); return; }
+  if (t.closest("#resetToken")) { e.preventDefault(); state.search.showSetup = true; render(); return; }
+
+  const s = t.closest("[data-save]"), h = t.closest("[data-hide]");
   if (!s && !h) return;
   e.preventDefault();
   if (s) {
     const k = s.dataset.save;
-    state.saved.has(k) ? state.saved.delete(k) : state.saved.add(k);
-    store.set("saved", [...state.saved]);
-    toast(state.saved.has(k) ? "저장함에 담았어요" : "저장을 해제했어요");
+    if (state.saved.has(k)) {
+      state.saved.delete(k); delete state.savedJobs[k];
+      toast("저장을 해제했어요");
+    } else {
+      state.saved.add(k);
+      // 검색 결과는 나중에 사라질 수 있으니 공고 내용도 같이 보관
+      const j = allKnownJobs().find((x) => x.key === k);
+      if (j) state.savedJobs[k] = j;
+      toast("저장함에 담았어요");
+    }
+    store.set("saved", [...state.saved]); store.set("savedJobs", state.savedJobs);
   } else {
     const k = h.dataset.hide;
     state.hidden.add(k); store.set("hidden", [...state.hidden]);
