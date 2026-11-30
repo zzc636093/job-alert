@@ -339,6 +339,26 @@ def dedupe(jobs: list[Job], jp_to_jk: dict[str, str]) -> list[Job]:
     return list(merged.values())
 
 
+JOB_FIELDS = set(Job.__dataclass_fields__)
+
+
+def refilter_existing(db: dict, cfg: dict) -> dict:
+    """설정(키워드·제외어·title_only·사이트 on/off)을 바꾸면 이미 저장된 공고에도 바로 적용."""
+    keywords = set(cfg["keywords"])
+    sites = cfg.get("sites") or {}
+    kept = []
+    for rec in db.get("jobs", []):
+        if not sites.get(rec["site"], True):
+            continue
+        rec["keywords"] = [k for k in rec.get("keywords", []) if k in keywords]
+        if not rec["keywords"]:
+            continue
+        job = Job(**{k: v for k, v in rec.items() if k in JOB_FIELDS})
+        if filter_jobs([job], cfg):
+            kept.append(rec)
+    return {**db, "jobs": kept}
+
+
 def merge(db: dict, found: list[Job], keep_days: int, now: datetime) -> tuple[dict, list[dict]]:
     stamp = now.isoformat(timespec="seconds")
     existing: dict[str, dict] = {j["key"]: j for j in db.get("jobs", [])}
@@ -400,12 +420,54 @@ def notify(new: list[dict], first_run: bool) -> None:
 
 # ───────────────────────── main ─────────────────────────
 
+SEARCH_FILE = ROOT / "docs" / "data" / "search.json"
+SEARCH_SITES = ("saramin", "jobkorea", "jobplanet")  # 금투협은 해외 접속 차단 → 앱에서 금투협 검색 링크로 연결
+
+
+def run_search(keyword: str, request_id: str, cfg: dict) -> int:
+    """앱의 '사이트에서 검색' 버튼 → 키워드 하나로 지금 올라와 있는 공고를 전부 모은다."""
+    now = datetime.now(KST)
+    scfg = {**cfg, "keywords": [keyword], "pages_per_keyword": int(cfg.get("search_pages", 5))}
+    found: list[Job] = []
+    status: dict[str, dict] = {}
+    for site in SEARCH_SITES:
+        if not (cfg.get("sites") or {}).get(site, True):
+            continue
+        try:
+            jobs = COLLECTORS[site](scfg)
+            found += jobs
+            status[site] = {"ok": True, "count": len(jobs)}
+        except Exception as e:
+            status[site] = {"ok": False, "count": 0, "error": str(e)[:300]}
+        print(f"[{site}] {status[site]}")
+    found = dedupe(found, _jp_to_jk)
+    stamp = now.isoformat(timespec="seconds")
+    found.sort(key=lambda j: j.posted, reverse=True)
+    out = {
+        "keyword": keyword,
+        "request_id": request_id,
+        "updated": stamp,
+        "sources": status,
+        "jobs": [asdict(j) | {"key": j.key, "first_seen": stamp} for j in found],
+    }
+    SEARCH_FILE.parent.mkdir(parents=True, exist_ok=True)
+    SEARCH_FILE.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"'{keyword}' 검색 결과 {len(found)}건")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="저장·알림 없이 결과만 출력")
+    ap.add_argument("--search", metavar="KEYWORD", help="키워드 하나로 즉석 검색 → docs/data/search.json")
+    ap.add_argument("--request-id", default="", help="앱이 결과를 알아보기 위한 요청 번호")
     args = ap.parse_args()
 
     cfg = yaml.safe_load(CONFIG_FILE.read_text(encoding="utf-8")) or {}
+    if args.search:
+        kw = args.search.strip()[:40]
+        return run_search(kw, args.request_id, cfg) if kw else 1
+
     cfg["keywords"] = [str(k).strip() for k in cfg.get("keywords") or [] if str(k).strip()]
     if not cfg["keywords"]:
         print("config.yml 에 keywords 를 하나 이상 적어주세요.", file=sys.stderr)
@@ -436,6 +498,7 @@ def main() -> int:
 
     db = json.loads(DATA_FILE.read_text(encoding="utf-8")) if DATA_FILE.exists() else {}
     first_run = not db.get("jobs")
+    db = refilter_existing(db, cfg)
     db, new = merge(db, found, int(cfg.get("keep_days", 60)), now)
     db["sources"] = status
     db["keywords"] = cfg["keywords"]
