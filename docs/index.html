@@ -148,9 +148,19 @@ function dayLabel(iso) {
 async function load(manual = false) {
   $("#refresh").classList.add("spin");
   try {
-    const res = await fetch(`data/jobs.json?t=${Date.now()}`, { cache: "no-store" });
-    if (!res.ok) throw new Error(res.status);
-    state.data = await res.json();
+    const get = (f) => fetch(`data/${f}?t=${Date.now()}`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const [main, kofia] = await Promise.all([get("jobs.json"), get("kofia.json")]);
+    if (!main && !kofia) throw new Error("no data");
+    const d = main ?? { jobs: [], sources: {} };
+    // 금투협은 윈도우 PC가 따로 수집해서 kofia.json 으로 올림 → 여기서 합침
+    if (kofia) {
+      const keys = new Set(d.jobs.map((j) => j.key));
+      d.jobs = [...d.jobs, ...(kofia.jobs ?? []).filter((j) => !keys.has(j.key))]
+        .sort((a, b) => ts(b.first_seen) - ts(a.first_seen));
+      d.sources = { ...(d.sources ?? {}), kofia: kofia.source ?? { ok: true } };
+      d.kofiaUpdated = kofia.updated;
+    }
+    state.data = d;
     if (manual) toast("최신 목록을 불러왔어요");
   } catch (e) {
     if (!state.data) state.data = { jobs: [] };
