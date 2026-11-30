@@ -258,6 +258,7 @@ class Profile:
     notify: str = "off"          # digest(묶음) | each(하나씩) | off
     company_keywords: list[str] = field(default_factory=list)   # 1차: 회사 이름 필터 (비우면 안 거름)
     company_exclude: list[str] = field(default_factory=list)    # 회사 이름에 있으면 버림 (예: 생명과학)
+    search_terms: list[str] = field(default_factory=list)       # 사이트 검색에만 쓰는 추가 검색어 (예: "카드 마케팅")
 
     @property
     def data_file(self) -> Path:
@@ -286,6 +287,7 @@ def load_config(path: Path = CONFIG_FILE) -> tuple[dict, list[Profile]]:
             notify=notify,
             company_keywords=[str(x).strip() for x in p.get("company_keywords") or [] if str(x).strip()],
             company_exclude=[str(x).strip() for x in p.get("company_exclude") or [] if str(x).strip()],
+            search_terms=[str(x).strip() for x in p.get("search_terms") or [] if str(x).strip()],
         ))
     return cfg, profiles
 
@@ -405,6 +407,10 @@ def for_profile(jobs: Iterable[Job], p: Profile) -> list[Job]:
         if not company_ok(j, p):
             continue
         kws = [k for k in j.keywords if k in mine]
+        # 추가 검색어(예: '카드 마케팅')로 찾은 공고는 제목에 든 내 키워드로 태그
+        if set(j.keywords) & set(p.search_terms):
+            t0 = norm(j.title)
+            kws += [k for k in p.keywords if norm(k) in t0 and k not in kws]
         if not kws:
             continue
         t = norm(j.title)
@@ -562,7 +568,7 @@ def main() -> int:
         return 1
 
     now = datetime.now(KST)
-    all_keywords = list(dict.fromkeys(k for p in profiles for k in p.keywords))
+    all_keywords = list(dict.fromkeys(k for p in profiles for k in [*p.keywords, *p.search_terms]))
     found, status = collect_all(cfg, all_keywords, now)
     found = dedupe(found, _jp_to_jk)
     app_base = os.getenv("APP_URL", "")
