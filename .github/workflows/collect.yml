@@ -2,8 +2,8 @@ name: 채용공고 수집
 
 on:
   schedule:
-    - cron: "17 22,23 * * *"
-    - cron: "17 0-15 * * *"
+    - cron: "17,47 22,23 * * *"
+    - cron: "17,47 0-15 * * *"
   workflow_dispatch: {}
   push:
     branches: [main]
