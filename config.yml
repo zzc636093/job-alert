@@ -18,6 +18,10 @@ exclude:
   - 메타트레이더
   - 크리에이터
   - 리딩
+  - 트레이더스
+  - 이마트
+  - 보험설계
+  - 텔레마케팅
 
 # true면 '제목'에 키워드가 있는 공고만 남김 (본문만 걸린 공고는 버림)
 title_only: true
@@ -27,7 +31,7 @@ sites:
   kofia: false      # 금융투자협회 채용안내
   saramin: true    # 사람인
   jobkorea: true   # 잡코리아
-  jobplanet: true  # 잡플래닛
+  jobplanet: false  # 잡플래닛
 
 # 금투협 게시판은 금융사 공고만 올라오므로,
 # true로 바꾸면 키워드와 상관없이 금투협 공고는 전부 받음
