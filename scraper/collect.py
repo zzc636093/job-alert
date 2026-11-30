@@ -256,6 +256,8 @@ class Profile:
     exclude: list[str] = field(default_factory=list)
     title_only: bool = True
     notify: str = "off"          # digest(묶음) | each(하나씩) | off
+    company_keywords: list[str] = field(default_factory=list)   # 1차: 회사 이름 필터 (비우면 안 거름)
+    company_exclude: list[str] = field(default_factory=list)    # 회사 이름에 있으면 버림 (예: 생명과학)
 
     @property
     def data_file(self) -> Path:
@@ -282,6 +284,8 @@ def load_config(path: Path = CONFIG_FILE) -> tuple[dict, list[Profile]]:
             exclude=[str(x).strip() for x in p.get("exclude") or [] if str(x).strip()],
             title_only=bool(p.get("title_only", True)),
             notify=notify,
+            company_keywords=[str(x).strip() for x in p.get("company_keywords") or [] if str(x).strip()],
+            company_exclude=[str(x).strip() for x in p.get("company_exclude") or [] if str(x).strip()],
         ))
     return cfg, profiles
 
@@ -373,20 +377,44 @@ def load_kofia_raw(keywords: list[str], now: datetime) -> tuple[list[Job], dict]
 
 # ───────────────────────── filtering / merging ─────────────────────────
 
+_BRACKETS = re.compile(r"[\[(【<]([^\])】>]{1,30})[\])】>]")
+
+
+def company_text(j: Job) -> str:
+    """회사 이름 + 제목 괄호 속 이름. 헤드헌터가 올린 '[OO자산운용] 마케팅' 같은 공고도 잡기 위함."""
+    return norm(j.company + " " + " ".join(_BRACKETS.findall(j.title)))
+
+
+def company_ok(j: Job, p: Profile) -> bool:
+    """1차 필터: 회사가 원하는 업종(예: 금융권)인지. 금투협은 전부 금융사라 통과."""
+    if j.site == "kofia" or not p.company_keywords:
+        return True
+    hay = company_text(j)
+    if any(norm(x) in hay for x in p.company_exclude):
+        return False
+    return any(norm(k) in hay for k in p.company_keywords)
+
+
 def for_profile(jobs: Iterable[Job], p: Profile) -> list[Job]:
-    """전체 수집 결과 중 이 사람의 키워드·제외어·제목필터에 맞는 것만 (키워드도 이 사람 것만 남김)."""
+    """전체 수집 결과 중 이 사람의 조건에 맞는 것만 (키워드도 이 사람 것만 남김).
+    순서: ① 회사 이름(업종) → ② 키워드 → ③ 제외어 → ④ 제목에 키워드."""
     excludes = [norm(x) for x in p.exclude]
     mine = set(p.keywords)
     out = []
     for j in jobs:
+        if not company_ok(j, p):
+            continue
         kws = [k for k in j.keywords if k in mine]
         if not kws:
             continue
         t = norm(j.title)
         if any(x and x in t for x in excludes):
             continue
-        if p.title_only and j.site != "kofia" and not any(norm(k) in t for k in kws):
-            continue
+        if p.title_only and j.site != "kofia":
+            in_title = [k for k in kws if norm(k) in t]
+            if not in_title:
+                continue
+            kws = in_title  # 태그도 제목에 실제로 들어간 키워드만
         out.append(Job(**{**asdict(j), "keywords": kws}))
     return out
 
