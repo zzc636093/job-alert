@@ -24,7 +24,7 @@ title_only: true
 
 # 수집할 사이트
 sites:
-  kofia: true      # 금융투자협회 채용안내
+  kofia: false      # 금융투자협회 채용안내
   saramin: true    # 사람인
   jobkorea: true   # 잡코리아
   jobplanet: true  # 잡플래닛
