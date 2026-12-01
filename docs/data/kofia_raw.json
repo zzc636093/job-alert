@@ -1,6 +1,46 @@
 {
-    "updated":  "2026-12-01T14:08:33+09:00",
+    "updated":  "2026-12-01T16:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43364",
+                     "title":  "[신한투자증권] 슈퍼SOL추진단 경력직 채용",
+                     "company":  "신한투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43364",
+                     "posted":  "2026-12-01"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43363",
+                     "title":  "[에프엘자산운용] 경력직 채용(대리~부장급)",
+                     "company":  "에프엘자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43363",
+                     "posted":  "2026-12-01"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43362",
+                     "title":  "[NH선물] 부문별 직원 채용공고(기관영업, 리테일영업, 해외영업, 글로벌상품영업)",
+                     "company":  "NH선물",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43362",
+                     "posted":  "2026-12-01"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43361",
+                     "title":  "[앱솔루트자산운용] 경영지원, 운용지원 경력직 채용공고(~12/7)",
+                     "company":  "앱솔루트자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43361",
+                     "posted":  "2026-12-01"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43360",
+                     "title":  "[씨스퀘어자산운용] 자산운용파트 인턴사원 채용공고",
+                     "company":  "씨스퀘어자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43360",
+                     "posted":  "2026-12-01"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43359",
@@ -200,46 +240,6 @@
                      "company":  "페블즈자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43335",
                      "posted":  "2026-11-30"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43334",
-                     "title":  "[한양증권] 구조화금융본부 구조화금융부 신입직원 채용 공고",
-                     "company":  "한양증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43334",
-                     "posted":  "2026-11-30"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43333",
-                     "title":  "[KCGI자산운용] 상품전략팀 경력직(과장-부장) 채용 공고",
-                     "company":  "케이씨지아이자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43333",
-                     "posted":  "2026-11-30"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43332",
-                     "title":  "[엠플러스자산운용] 위험관리실 단기 계약직 채용",
-                     "company":  "엠플러스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43332",
-                     "posted":  "2026-11-27"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43331",
-                     "title":  "[에셋플러스자산운용] 2026년도 하반기 마케팅 직무 경력직원 채용 (*추가접수)",
-                     "company":  "에셋플러스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43331",
-                     "posted":  "2026-11-27"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43330",
-                     "title":  "[하나자산운용] 리테일마케팅 경력직 채용 (과장~부장급)",
-                     "company":  "하나자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43330",
-                     "posted":  "2026-11-27"
                  }
              ]
 }
