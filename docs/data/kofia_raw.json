@@ -1,6 +1,46 @@
 {
-    "updated":  "2026-12-01T12:08:33+09:00",
+    "updated":  "2026-12-01T14:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43359",
+                     "title":  "[마스턴투자운용] 경력사원 수시채용 (CM본부 / 팀장급, ~12/13)",
+                     "company":  "마스턴투자운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43359",
+                     "posted":  "2026-12-01"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43358",
+                     "title":  "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴 채용 공고(~12/7)",
+                     "company":  "유진자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43358",
+                     "posted":  "2026-12-01"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43357",
+                     "title":  "[유진자산운용] 대체투자운용본부 부동산투자2팀 경력직원 채용 공고(~12/18)",
+                     "company":  "유진자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43357",
+                     "posted":  "2026-12-01"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43356",
+                     "title":  "[KB자산운용] 인프라운용본부 경력 채용 (~12/14, 기간연장)",
+                     "company":  "케이비자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43356",
+                     "posted":  "2026-12-01"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43355",
+                     "title":  "[유진투자증권] 인사팀 단기계약직(아르바이트) 채용 공고",
+                     "company":  "유진투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43355",
+                     "posted":  "2026-12-01"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43354",
@@ -199,46 +239,6 @@
                      "title":  "[하나자산운용] 리테일마케팅 경력직 채용 (과장~부장급)",
                      "company":  "하나자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43330",
-                     "posted":  "2026-11-27"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43329",
-                     "title":  "[카디안자산운용] 채권운용본부 채권운용팀 - 채권 펀드매니저 채용 (차/부장급)(~11/29(일))",
-                     "company":  "카디안자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43329",
-                     "posted":  "2026-11-27"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43328",
-                     "title":  "VulnOps 담당자(시니어)",
-                     "company":  "카카오페이증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43328",
-                     "posted":  "2026-11-27"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43327",
-                     "title":  "보안 리스크·취약점 관리 담당자(시니어)",
-                     "company":  "카카오페이증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43327",
-                     "posted":  "2026-11-27"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43326",
-                     "title":  "클라우드 보안 담당자(시니어)",
-                     "company":  "카카오페이증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43326",
-                     "posted":  "2026-11-27"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43325",
-                     "title":  "[에프앤가이드] 각 부문 채용 공고",
-                     "company":  "에프앤가이드",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43325",
                      "posted":  "2026-11-27"
                  }
              ]
