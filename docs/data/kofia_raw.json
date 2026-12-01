@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-11-30T22:08:32+09:00",
+    "updated":  "2026-12-01T10:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43352",
+                     "title":  "[한양증권] 재무회계부 직원 채용 공고(주임~과장)",
+                     "company":  "한양증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43352",
+                     "posted":  "2026-12-01"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43351",
+                     "title":  "[코리아에셋투자증권] 내부회계관리팀 인턴사원 모집",
+                     "company":  "코리아에셋투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43351",
+                     "posted":  "2026-12-01"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43350",
+                     "title":  "[현대인베스트먼트자산운용] 액티브운용팀 대리-과장급 채용 (~12/13)",
+                     "company":  "현대인베스트먼트자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43350",
+                     "posted":  "2026-12-01"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43349",
@@ -215,30 +239,6 @@
                      "title":  "[현대자산운용] 글로벌에셋운용팀 채용",
                      "company":  "현대자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43323",
-                     "posted":  "2026-11-27"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43322",
-                     "title":  "[삼성자산운용] 고객마케팅부문 데이터 분석 경력 채용 안내 (~12/6)",
-                     "company":  "삼성자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43322",
-                     "posted":  "2026-11-27"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43321",
-                     "title":  "[삼성자산운용] 고객마케팅부문 마케팅 기획 경력 채용 안내 (~12/6)",
-                     "company":  "삼성자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43321",
-                     "posted":  "2026-11-27"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43320",
-                     "title":  "[씨앗자산운용] 마케팅본부 채용연계형 인턴 모집 (~12/6)",
-                     "company":  "씨앗자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43320",
                      "posted":  "2026-11-27"
                  }
              ]
