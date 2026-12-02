@@ -1,6 +1,70 @@
 {
-    "updated":  "2026-12-02T16:08:32+09:00",
+    "updated":  "2026-12-02T18:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43389",
+                     "title":  "[키움증권] S\u0026T Market부문 FX팀(시스템 개발) 경력직 채용 (~ 12/18)",
+                     "company":  "키움증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43389",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43388",
+                     "title":  "[토스증권] Customer Protection Manager (FDS/금융사기대응)",
+                     "company":  "토스증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43388",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43387",
+                     "title":  "[토스증권] Customer Protection Manager (민원)",
+                     "company":  "토스증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43387",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43386",
+                     "title":  "[토스증권] Customer Protection Manager (사전협의/투자광고)",
+                     "company":  "토스증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43386",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43385",
+                     "title":  "[기간연장][한국투자신탁운용] 해외투자전략부 경력직원 채용공고(~12/13)",
+                     "company":  "한국투자신탁운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43385",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43384",
+                     "title":  "[삼성자산운용] AI Agent 엔지니어 경력직 채용 안내 (~12/13)",
+                     "company":  "삼성자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43384",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43383",
+                     "title":  "[NH-Amundi자산운용] 마케팅부문 상품전략본부 상품전략팀 경력직원 채용공고",
+                     "company":  "엔에이치아문디자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43383",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43382",
+                     "title":  "[키움투자자산운용] 경영전략본부 경영관리팀 및 Operations팀 팀원 모집(신입,경력)",
+                     "company":  "키움투자자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43382",
+                     "posted":  "2026-12-02"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43381",
@@ -175,70 +239,6 @@
                      "title":  "[씨스퀘어자산운용] 자산운용파트 인턴사원 채용공고",
                      "company":  "씨스퀘어자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43360",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43359",
-                     "title":  "[마스턴투자운용] 경력사원 수시채용 (CM본부 / 팀장급, ~12/13)",
-                     "company":  "마스턴투자운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43359",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43358",
-                     "title":  "[유진자산운용] 대체투자운용본부 부동산투자2팀 인턴 채용 공고(~12/7)",
-                     "company":  "유진자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43358",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43357",
-                     "title":  "[유진자산운용] 대체투자운용본부 부동산투자2팀 경력직원 채용 공고(~12/18)",
-                     "company":  "유진자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43357",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43356",
-                     "title":  "[KB자산운용] 인프라운용본부 경력 채용 (~12/14, 기간연장)",
-                     "company":  "케이비자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43356",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43355",
-                     "title":  "[유진투자증권] 인사팀 단기계약직(아르바이트) 채용 공고",
-                     "company":  "유진투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43355",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43354",
-                     "title":  "[토마토투자자문] 자산운용본부 주식운용팀 경력(10년~) 채용",
-                     "company":  "토마토투자자문",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43354",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43353",
-                     "title":  "[에이치알자산운용] AX 엔지니어 채용 공고",
-                     "company":  "에이치알자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43353",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43352",
-                     "title":  "[한양증권] 재무회계부 직원 채용 공고(주임~과장)",
-                     "company":  "한양증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43352",
                      "posted":  "2026-12-01"
                  }
              ]
