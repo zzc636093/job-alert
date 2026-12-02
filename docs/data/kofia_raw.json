@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-02T10:08:32+09:00",
+    "updated":  "2026-12-02T12:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43372",
+                     "title":  "[신한은행] 2026년 운전원 경력직 채용 공고",
+                     "company":  "신한은행",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43372",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43371",
+                     "title":  "[리치먼드자산운용] 부동산운용 전문인력 채용 공고",
+                     "company":  "리치먼드자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43371",
+                     "posted":  "2026-12-02"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43370",
@@ -223,22 +239,6 @@
                      "title":  "[와이드크릭] 경영관리실(경력) 채용공고 (~12/13)",
                      "company":  "와이드크릭자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43343",
-                     "posted":  "2026-11-30"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43342",
-                     "title":  "[하나증권] IT BRM실 경력직 인재 채용",
-                     "company":  "하나증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43342",
-                     "posted":  "2026-11-30"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43341",
-                     "title":  "[다올투자증권] 금융기관 트레이딩 신입 및 경력사원 채용",
-                     "company":  "다올투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43341",
                      "posted":  "2026-11-30"
                  }
              ]
