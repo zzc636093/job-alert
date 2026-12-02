@@ -1,6 +1,54 @@
 {
-    "updated":  "2026-12-02T14:08:32+09:00",
+    "updated":  "2026-12-02T16:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43381",
+                     "title":  "[교보자산운용] 연금WM 디지털마케팅 채용공고 (~12/15)",
+                     "company":  "교보자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43381",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43380",
+                     "title":  "[교보자산운용] 연금WM마케터(팀원) 채용공고 (~12/15)",
+                     "company":  "교보자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43380",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43379",
+                     "title":  "[부국증권 중동지점] 지점 영업 경력직 채용 공고",
+                     "company":  "부국증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43379",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43378",
+                     "title":  "[한화자산운용] 기관컨설팅2센터 경력직 채용 (~12/16)",
+                     "company":  "한화자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43378",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43377",
+                     "title":  "[코리아자산운용] 인프라금융본부 채용 공고(~12/24)",
+                     "company":  "코리아자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43377",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43376",
+                     "title":  "[코리아자산운용] 부동산 개발 및 실물 투자 본부 채용 공고(~12/24)",
+                     "company":  "코리아자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43376",
+                     "posted":  "2026-12-02"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43375",
@@ -36,7 +84,7 @@
                  {
                      "site":  "kofia",
                      "id":  "43371",
-                     "title":  "[리치먼드자산운용] 부동산운용 전문인력 채용 공고",
+                     "title":  "[리치먼드자산운용] 부동산운용 전문인력 채용 공고(수정)",
                      "company":  "리치먼드자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43371",
                      "posted":  "2026-12-02"
@@ -192,54 +240,6 @@
                      "company":  "한양증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43352",
                      "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43351",
-                     "title":  "[코리아에셋투자증권] 내부회계관리팀 인턴사원 모집",
-                     "company":  "코리아에셋투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43351",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43350",
-                     "title":  "[현대인베스트먼트자산운용] 액티브운용팀 대리-과장급 채용 (~12/13)",
-                     "company":  "현대인베스트먼트자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43350",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43349",
-                     "title":  "[레드포인트파트너스] 투자운용본부 경력직 채용",
-                     "company":  "레드포인트파트너스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43349",
-                     "posted":  "2026-11-30"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43348",
-                     "title":  "[HHR자산운용] 부동산 투자 부문 채용",
-                     "company":  "에이치에이치알자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43348",
-                     "posted":  "2026-11-30"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43347",
-                     "title":  "[삼성자산운용] 채권운용본부 글로벌크레딧전략 경력 채용 안내 (~12/13)",
-                     "company":  "삼성자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43347",
-                     "posted":  "2026-11-30"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43346",
-                     "title":  "[삼성자산운용] 채권운용본부 글로벌채권운용 경력 채용 안내 (~12/13)",
-                     "company":  "삼성자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43346",
-                     "posted":  "2026-11-30"
                  }
              ]
 }
