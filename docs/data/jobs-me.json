@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:08:45+09:00",
+ "updated": "2026-12-02T16:08:46+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -10,7 +10,7 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 627
+   "count": 658
   },
   "jobkorea": {
    "ok": true,
@@ -19,10 +19,218 @@
   "kofia": {
    "ok": true,
    "count": 30,
-   "updated": "2026-12-02T14:08:32+09:00"
+   "updated": "2026-12-02T16:08:32+09:00"
   }
  },
  "jobs": [
+  {
+   "site": "saramin",
+   "id": "55732756",
+   "title": "신기술금융사 VC 투자심사역(핵심운용역,대펀)",
+   "company": "(주)프로써치코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732756",
+   "posted": "2026-12-02",
+   "deadline": "채용시",
+   "meta": "서울 강남구 · 경력 12~17년 · 대졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55732756",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55732739",
+   "title": "유명자산운용사 부동산펀드운용(AM) 과차장급",
+   "company": "(주)프로써치코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732739",
+   "posted": "2026-12-02",
+   "deadline": "채용시",
+   "meta": "서울 강남구 · 경력 5~9년 · 대졸↑ · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55732739",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55732725",
+   "title": "신기술금융사 농식품모태펀드(수산계정) 운용역",
+   "company": "(주)프로써치코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732725",
+   "posted": "2026-12-02",
+   "deadline": "채용시",
+   "meta": "서울 강남구 · 경력 3~7년 · 대졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55732725",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55732471",
+   "title": "[공기업/서울]한국자산관리공사 채권 사무지원 업무 채용",
+   "company": "에이스휴먼파워(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732471",
+   "posted": "2026-12-02",
+   "deadline": "채용시",
+   "meta": "서울 강남구 · 경력무관 · 고졸↑ · 계약직·파견직 (정규직 전환가능) · 220 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55732471",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55732441",
+   "title": "전략·재무자문부문 NPL(대출채권)팀 경력직",
+   "company": "한영회계법인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732441",
+   "posted": "2026-12-02",
+   "deadline": "~ 12/10(목)",
+   "meta": "서울 영등포구 · 경력5년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55732441",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55732301",
+   "title": "[한국자산관리공사/강남] 새출발인수운영처 채권인수 사무원",
+   "company": "㈜그린맨파워",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732301",
+   "posted": "2026-12-02",
+   "deadline": "~ 12/10(목)",
+   "meta": "서울 강남구 · 경력무관 · 학력무관 · 파견직 · 2,640 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55732301",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43381",
+   "title": "[교보자산운용] 연금WM 디지털마케팅 채용공고 (~12/15)",
+   "company": "교보자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43381",
+   "posted": "2026-12-02",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43381",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43380",
+   "title": "[교보자산운용] 연금WM마케터(팀원) 채용공고 (~12/15)",
+   "company": "교보자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43380",
+   "posted": "2026-12-02",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43380",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43378",
+   "title": "[한화자산운용] 기관컨설팅2센터 경력직 채용 (~12/16)",
+   "company": "한화자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43378",
+   "posted": "2026-12-02",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43378",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43377",
+   "title": "[코리아자산운용] 인프라금융본부 채용 공고(~12/24)",
+   "company": "코리아자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43377",
+   "posted": "2026-12-02",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43377",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43376",
+   "title": "[코리아자산운용] 부동산 개발 및 실물 투자 본부 채용 공고(~12/24)",
+   "company": "코리아자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43376",
+   "posted": "2026-12-02",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43376",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50472356",
+   "title": "통신사 미납 채권 관리",
+   "company": "한국씨에스엠 유한주식회사",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472356",
+   "posted": "",
+   "deadline": "",
+   "meta": "부산 연제구 · 콜센터·아웃소싱·기타, 인바운드상담원 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50472356",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50471997",
+   "title": "전략·재무자문부문 NPL(대출채권)팀 경력직",
+   "company": "한영회계법인",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471997",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 회계·세무·법무, 금융사무 · 경력1년↑",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50471997",
+   "first_seen": "2026-12-02T16:08:46+09:00",
+   "last_seen": "2026-12-02T16:08:46+09:00"
+  },
   {
    "site": "kofia",
    "id": "43374",
@@ -37,7 +245,7 @@
    ],
    "key": "kofia:43374",
    "first_seen": "2026-12-02T14:08:45+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "jobkorea",
@@ -53,7 +261,7 @@
    ],
    "key": "jobkorea:50464042",
    "first_seen": "2026-12-02T14:08:45+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "saramin",
@@ -69,12 +277,12 @@
    ],
    "key": "saramin:55730240",
    "first_seen": "2026-12-02T12:08:47+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "kofia",
    "id": "43371",
-   "title": "[리치먼드자산운용] 부동산운용 전문인력 채용 공고",
+   "title": "[리치먼드자산운용] 부동산운용 전문인력 채용 공고(수정)",
    "company": "리치먼드자산운용",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43371",
    "posted": "2026-12-02",
@@ -85,7 +293,7 @@
    ],
    "key": "kofia:43371",
    "first_seen": "2026-12-02T12:08:47+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "jobkorea",
@@ -117,7 +325,7 @@
    ],
    "key": "jobkorea:50470175",
    "first_seen": "2026-12-02T11:32:05+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "jobkorea",
@@ -166,7 +374,7 @@
    ],
    "key": "kofia:43370",
    "first_seen": "2026-12-02T10:08:45+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "jobkorea",
@@ -246,7 +454,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "jobkorea",
@@ -406,7 +614,7 @@
    ],
    "key": "kofia:43365",
    "first_seen": "2026-12-01T18:08:50+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "kofia",
@@ -422,7 +630,7 @@
    ],
    "key": "kofia:43363",
    "first_seen": "2026-12-01T16:08:50+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "kofia",
@@ -438,7 +646,7 @@
    ],
    "key": "kofia:43361",
    "first_seen": "2026-12-01T16:08:50+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "kofia",
@@ -454,7 +662,7 @@
    ],
    "key": "kofia:43360",
    "first_seen": "2026-12-01T16:08:50+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "saramin",
@@ -582,7 +790,7 @@
    ],
    "key": "kofia:43358",
    "first_seen": "2026-12-01T14:08:48+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "kofia",
@@ -598,7 +806,7 @@
    ],
    "key": "kofia:43357",
    "first_seen": "2026-12-01T14:08:48+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "kofia",
@@ -614,7 +822,7 @@
    ],
    "key": "kofia:43356",
    "first_seen": "2026-12-01T14:08:48+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "saramin",
@@ -775,7 +983,7 @@
    ],
    "key": "kofia:43354",
    "first_seen": "2026-12-01T12:08:45+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "kofia",
@@ -791,7 +999,7 @@
    ],
    "key": "kofia:43353",
    "first_seen": "2026-12-01T12:08:45+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "jobkorea",
@@ -1838,7 +2046,7 @@
    ],
    "key": "saramin:55540735",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-12-02T14:08:45+09:00"
+   "last_seen": "2026-12-02T16:08:46+09:00"
   },
   {
    "site": "jobkorea",
