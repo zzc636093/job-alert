@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-02T12:08:32+09:00",
+    "updated":  "2026-12-02T14:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43375",
+                     "title":  "[넥스체인지] 시장감시·운영 (신입/경력) / IT영역 (경력)",
+                     "company":  "넥스트레이드",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43375",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43374",
+                     "title":  "[신한자산운용] 리스크관리2팀 채용 (대리~차장급)",
+                     "company":  "신한자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43374",
+                     "posted":  "2026-12-02"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43373",
+                     "title":  "[KB증권] IT기획부 보훈대상자 전용 채용(~12/13)",
+                     "company":  "KB증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43373",
+                     "posted":  "2026-12-02"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43372",
@@ -215,30 +239,6 @@
                      "title":  "[삼성자산운용] 채권운용본부 글로벌채권운용 경력 채용 안내 (~12/13)",
                      "company":  "삼성자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43346",
-                     "posted":  "2026-11-30"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43345",
-                     "title":  "[경영지원]시몬느자산운용 신입 채용공고",
-                     "company":  "시몬느자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43345",
-                     "posted":  "2026-11-30"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43344",
-                     "title":  "[와이드크릭] 운용지원팀(경력) 채용공고 (~12/13)",
-                     "company":  "와이드크릭자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43344",
-                     "posted":  "2026-11-30"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43343",
-                     "title":  "[와이드크릭] 경영관리실(경력) 채용공고 (~12/13)",
-                     "company":  "와이드크릭자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43343",
                      "posted":  "2026-11-30"
                  }
              ]
