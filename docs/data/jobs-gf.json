@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "site": "jobkorea",
+   "id": "50480814",
+   "title": "[파이온투자자문] 주식 유튜브 콘텐츠 제작자 모집",
+   "company": "㈜파이온투자자문",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50480814",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 증권·보험·카드, 콘텐츠마케터 · 즉시 지원",
+   "keywords": [
+    "콘텐츠"
+   ],
+   "key": "jobkorea:50480814",
+   "first_seen": "2026-12-03T16:38:54+09:00",
+   "last_seen": "2026-12-03T16:38:54+09:00"
+  },
+  {
    "site": "kofia",
    "id": "43393",
    "title": "[KB펀드파트너스] 경력직원 채용(마케팅)",
@@ -14,7 +30,7 @@
    ],
    "key": "kofia:43393",
    "first_seen": "2026-12-03T10:08:48+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "kofia",
@@ -30,7 +46,7 @@
    ],
    "key": "kofia:43390",
    "first_seen": "2026-12-03T10:08:48+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "kofia",
@@ -46,7 +62,7 @@
    ],
    "key": "kofia:43383",
    "first_seen": "2026-12-02T18:08:49+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "jobkorea",
@@ -62,7 +78,7 @@
    ],
    "key": "jobkorea:50473440",
    "first_seen": "2026-12-02T16:35:22+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "kofia",
@@ -78,7 +94,7 @@
    ],
    "key": "kofia:43381",
    "first_seen": "2026-12-02T16:08:46+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "kofia",
@@ -94,7 +110,7 @@
    ],
    "key": "kofia:43380",
    "first_seen": "2026-12-02T16:08:46+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "saramin",
@@ -126,7 +142,7 @@
    ],
    "key": "jobkorea:50471440",
    "first_seen": "2026-12-02T14:08:45+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "saramin",
@@ -209,7 +225,7 @@
    ],
    "key": "jobkorea:50461476",
    "first_seen": "2026-12-01T11:09:13+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "jobkorea",
@@ -337,7 +353,7 @@
    ],
    "key": "jobkorea:50457091",
    "first_seen": "2026-11-30T16:58:14+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "jobkorea",
@@ -353,7 +369,7 @@
    ],
    "key": "jobkorea:50456409",
    "first_seen": "2026-11-30T16:58:14+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "jobkorea",
@@ -369,7 +385,7 @@
    ],
    "key": "jobkorea:50446922",
    "first_seen": "2026-11-30T16:58:14+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "jobkorea",
@@ -401,7 +417,7 @@
    ],
    "key": "jobkorea:50442920",
    "first_seen": "2026-11-30T16:58:14+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T16:38:54+09:00"
   },
   {
    "site": "jobkorea",
@@ -548,7 +564,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-03T16:08:46+09:00",
+ "updated": "2026-12-03T16:38:54+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -559,8 +575,9 @@
  ],
  "sources": {
   "saramin": {
-   "ok": true,
-   "count": 656
+   "ok": false,
+   "count": 0,
+   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
   },
   "jobkorea": {
    "ok": true,
