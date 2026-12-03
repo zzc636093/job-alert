@@ -30,7 +30,7 @@
    ],
    "key": "kofia:43393",
    "first_seen": "2026-12-03T10:08:48+09:00",
-   "last_seen": "2026-12-03T16:38:54+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "kofia",
@@ -46,7 +46,7 @@
    ],
    "key": "kofia:43390",
    "first_seen": "2026-12-03T10:08:48+09:00",
-   "last_seen": "2026-12-03T16:38:54+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "kofia",
@@ -62,7 +62,7 @@
    ],
    "key": "kofia:43383",
    "first_seen": "2026-12-02T18:08:49+09:00",
-   "last_seen": "2026-12-03T16:38:54+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "jobkorea",
@@ -78,7 +78,7 @@
    ],
    "key": "jobkorea:50473440",
    "first_seen": "2026-12-02T16:35:22+09:00",
-   "last_seen": "2026-12-03T16:38:54+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "kofia",
@@ -94,7 +94,7 @@
    ],
    "key": "kofia:43381",
    "first_seen": "2026-12-02T16:08:46+09:00",
-   "last_seen": "2026-12-03T16:38:54+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "kofia",
@@ -110,7 +110,7 @@
    ],
    "key": "kofia:43380",
    "first_seen": "2026-12-02T16:08:46+09:00",
-   "last_seen": "2026-12-03T16:38:54+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "saramin",
@@ -142,7 +142,7 @@
    ],
    "key": "jobkorea:50471440",
    "first_seen": "2026-12-02T14:08:45+09:00",
-   "last_seen": "2026-12-03T16:38:54+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "saramin",
@@ -160,7 +160,7 @@
    ],
    "key": "saramin:55727350",
    "first_seen": "2026-12-02T13:47:44+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "saramin",
@@ -176,7 +176,7 @@
    ],
    "key": "saramin:55727320",
    "first_seen": "2026-12-02T13:47:44+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "saramin",
@@ -193,7 +193,7 @@
    ],
    "key": "saramin:55722324",
    "first_seen": "2026-12-01T18:58:13+09:00",
-   "last_seen": "2026-12-03T11:45:29+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "saramin",
@@ -225,7 +225,7 @@
    ],
    "key": "jobkorea:50461476",
    "first_seen": "2026-12-01T11:09:13+09:00",
-   "last_seen": "2026-12-03T16:38:54+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "jobkorea",
@@ -321,7 +321,7 @@
    ],
    "key": "saramin:55691140",
    "first_seen": "2026-11-30T16:58:14+09:00",
-   "last_seen": "2026-12-03T11:45:29+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "saramin",
@@ -353,7 +353,7 @@
    ],
    "key": "jobkorea:50457091",
    "first_seen": "2026-11-30T16:58:14+09:00",
-   "last_seen": "2026-12-03T16:38:54+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "jobkorea",
@@ -369,7 +369,7 @@
    ],
    "key": "jobkorea:50456409",
    "first_seen": "2026-11-30T16:58:14+09:00",
-   "last_seen": "2026-12-03T16:38:54+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "jobkorea",
@@ -385,7 +385,7 @@
    ],
    "key": "jobkorea:50446922",
    "first_seen": "2026-11-30T16:58:14+09:00",
-   "last_seen": "2026-12-03T16:38:54+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "jobkorea",
@@ -433,7 +433,7 @@
    ],
    "key": "jobkorea:50441896",
    "first_seen": "2026-11-30T16:58:14+09:00",
-   "last_seen": "2026-12-03T16:08:46+09:00"
+   "last_seen": "2026-12-03T18:08:51+09:00"
   },
   {
    "site": "jobkorea",
@@ -564,7 +564,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-03T16:38:54+09:00",
+ "updated": "2026-12-03T18:08:51+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -575,9 +575,8 @@
  ],
  "sources": {
   "saramin": {
-   "ok": false,
-   "count": 0,
-   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
+   "ok": true,
+   "count": 625
   },
   "jobkorea": {
    "ok": true,
@@ -586,7 +585,7 @@
   "kofia": {
    "ok": true,
    "count": 30,
-   "updated": "2026-12-03T16:08:33+09:00"
+   "updated": "2026-12-03T18:08:33+09:00"
   }
  }
 }
