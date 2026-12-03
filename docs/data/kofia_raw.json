@@ -1,6 +1,38 @@
 {
-    "updated":  "2026-12-03T10:08:33+09:00",
+    "updated":  "2026-12-03T14:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43397",
+                     "title":  "[신한자산운용] 주식투자운용본부 주식운용팀 채용(차장~부장급, 성장형 매니저)",
+                     "company":  "신한자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43397",
+                     "posted":  "2026-12-03"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43396",
+                     "title":  "[ARA Korea 자산운용] 투자본부 경력직 채용 (부장 ~ 이사급)",
+                     "company":  "에이알에이코리아자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43396",
+                     "posted":  "2026-12-03"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43395",
+                     "title":  "[키움증권] ICT부문 업무기획1팀 경력직 채용 (~12/18)",
+                     "company":  "키움증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43395",
+                     "posted":  "2026-12-03"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43394",
+                     "title":  "[키움증권] ICT부문 품질관리팀 경력직 채용 (~12/18)",
+                     "company":  "키움증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43394",
+                     "posted":  "2026-12-03"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43393",
@@ -208,38 +240,6 @@
                      "company":  "무궁화신탁",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43368",
                      "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43367",
-                     "title":  "[넥스트증권] 국내 주식 결제 및 권리 업무(신입/1년 계약직)*",
-                     "company":  "넥스트증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43367",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43366",
-                     "title":  "[넥스트증권] 해외주식 야간데스크 담당자 (신입/계약직)*",
-                     "company":  "넥스트증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43366",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43365",
-                     "title":  "[삼성자산운용] 상품전략담당 ETF상품개발팀 경력 채용 안내 (~12/13)",
-                     "company":  "삼성자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43365",
-                     "posted":  "2026-12-01"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43364",
-                     "title":  "[신한투자증권] 슈퍼SOL추진단 경력직 채용",
-                     "company":  "신한투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43364",
-                     "posted":  "2026-12-01"
                  }
              ]
 }
