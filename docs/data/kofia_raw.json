@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-03T14:08:33+09:00",
+    "updated":  "2026-12-03T16:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43400",
+                     "title":  "[B722자산운용] 운용지원·펀드회계 경력직 채용 공고",
+                     "company":  "비칠이이자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43400",
+                     "posted":  "2026-12-03"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43399",
+                     "title":  "[IBK자산운용(주)] 전주사무소 인턴사원(계약직) 채용공고",
+                     "company":  "아이비케이자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43399",
+                     "posted":  "2026-12-03"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43398",
+                     "title":  "[신한자산운용] 주식투자운용본부 주식운용팀 채용(차장~부장급, 가치형(배당형) 매니저)",
+                     "company":  "신한자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43398",
+                     "posted":  "2026-12-03"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43397",
@@ -215,30 +239,6 @@
                      "title":  "[리치먼드자산운용] 부동산운용 전문인력 채용 공고(수정)",
                      "company":  "리치먼드자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43371",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43370",
-                     "title":  "[페블즈자산운용] 대체펀드 운용역(대리/과장급) 채용 공고",
-                     "company":  "페블즈자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43370",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43369",
-                     "title":  "[KB증권] 신디케이션본부 단기계약직 채용공고(~12/7)",
-                     "company":  "KB증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43369",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43368",
-                     "title":  "[무궁화신탁] 신탁사업팀 계약직 채용 공고(~12/13)",
-                     "company":  "무궁화신탁",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43368",
                      "posted":  "2026-12-02"
                  }
              ]
