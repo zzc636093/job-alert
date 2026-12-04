@@ -1,6 +1,54 @@
 {
-    "updated":  "2026-12-03T18:08:33+09:00",
+    "updated":  "2026-12-04T10:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43408",
+                     "title":  "[신한자산운용] ETF상장팀 채용(사원~과장급)",
+                     "company":  "신한자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43408",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43407",
+                     "title":  "[아이엠증권] 각 부문별 신입(계약직) 채용",
+                     "company":  "아이엠증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43407",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43406",
+                     "title":  "[교보자산운용] ETF전략본부(팀장) 채용공고 (~12/20)",
+                     "company":  "교보자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43406",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43405",
+                     "title":  "[교보자산운용] ETF전략본부(팀원) 채용공고 (~12/20)",
+                     "company":  "교보자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43405",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43404",
+                     "title":  "[한국투자증권] MTS 서비스 기획·운영 경력직 채용",
+                     "company":  "한국투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43404",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43403",
+                     "title":  "[한국투자증권] 디지털 전략, 마케팅 경력직 채용",
+                     "company":  "한국투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43403",
+                     "posted":  "2026-12-04"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43402",
@@ -191,54 +239,6 @@
                      "title":  "[부국증권 중동지점] 지점 영업 경력직 채용 공고",
                      "company":  "부국증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43379",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43378",
-                     "title":  "[한화자산운용] 기관컨설팅2센터 경력직 채용 (~12/16)",
-                     "company":  "한화자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43378",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43377",
-                     "title":  "[코리아자산운용] 인프라금융본부 채용 공고(~12/24)",
-                     "company":  "코리아자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43377",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43376",
-                     "title":  "[코리아자산운용] 부동산 개발 및 실물 투자 본부 채용 공고(~12/24)",
-                     "company":  "코리아자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43376",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43375",
-                     "title":  "[넥스체인지] 시장감시·운영 (신입/경력) / IT영역 (경력)",
-                     "company":  "넥스트레이드",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43375",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43374",
-                     "title":  "[신한자산운용] 리스크관리2팀 채용 (대리~차장급)",
-                     "company":  "신한자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43374",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43373",
-                     "title":  "[KB증권] IT기획부 보훈대상자 전용 채용(~12/13)",
-                     "company":  "KB증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43373",
                      "posted":  "2026-12-02"
                  }
              ]
