@@ -1,6 +1,54 @@
 {
-    "updated":  "2026-12-04T16:08:32+09:00",
+    "updated":  "2026-12-04T18:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43429",
+                     "title":  "[교보자산운용] 글로벌투자팀 운용역 채용공고 (~11/18)",
+                     "company":  "교보자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43429",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43428",
+                     "title":  "[헤리티지자산운용] 사내변호사 경력직 채용",
+                     "company":  "헤리티지자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43428",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43427",
+                     "title":  "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
+                     "company":  "헤리티지자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43427",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43426",
+                     "title":  "[페블즈자산운용] 대체펀드 운용역(경력직) 채용 공고",
+                     "company":  "페블즈자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43426",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43425",
+                     "title":  "[한국투자신탁운용]ETF디지털마케팅부 경력직원 채용공고(~12/10)",
+                     "company":  "한국투자신탁운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43425",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43424",
+                     "title":  "[에픽투자일임] 운용지원 백오피스 채용 안내",
+                     "company":  "에픽투자일임",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43424",
+                     "posted":  "2026-12-04"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43423",
@@ -191,54 +239,6 @@
                      "title":  "[B722자산운용] 운용지원·펀드회계 경력직 채용 공고",
                      "company":  "비칠이이자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43400",
-                     "posted":  "2026-12-03"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43399",
-                     "title":  "[IBK자산운용(주)] 전주사무소 인턴사원(계약직) 채용공고",
-                     "company":  "아이비케이자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43399",
-                     "posted":  "2026-12-03"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43398",
-                     "title":  "[신한자산운용] 주식투자운용본부 주식운용팀 채용(차장~부장급, 가치형(배당형) 매니저)",
-                     "company":  "신한자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43398",
-                     "posted":  "2026-12-03"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43397",
-                     "title":  "[신한자산운용] 주식투자운용본부 주식운용팀 채용(차장~부장급, 성장형 매니저)",
-                     "company":  "신한자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43397",
-                     "posted":  "2026-12-03"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43396",
-                     "title":  "[ARA Korea 자산운용] 투자본부 경력직 채용 (부장 ~ 이사급)",
-                     "company":  "에이알에이코리아자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43396",
-                     "posted":  "2026-12-03"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43395",
-                     "title":  "[키움증권] ICT부문 업무기획1팀 경력직 채용 (~12/18)",
-                     "company":  "키움증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43395",
-                     "posted":  "2026-12-03"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43394",
-                     "title":  "[키움증권] ICT부문 품질관리팀 경력직 채용 (~12/18)",
-                     "company":  "키움증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43394",
                      "posted":  "2026-12-03"
                  }
              ]
