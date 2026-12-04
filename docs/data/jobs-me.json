@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:44:11+09:00",
+ "updated": "2026-12-04T16:08:45+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -10,19 +10,68 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 657
+   "count": 626
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
    "count": 30,
-   "updated": "2026-12-04T14:08:32+09:00"
+   "updated": "2026-12-04T16:08:32+09:00"
   }
  },
  "jobs": [
+  {
+   "site": "kofia",
+   "id": "43423",
+   "title": "[NH-Amundi자산운용] 대체투자부문 기업금융본부 해외 대체투자(기업금융 담당) 경력직원 채용공고",
+   "company": "엔에이치아문디자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43423",
+   "posted": "2026-12-04",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43423",
+   "first_seen": "2026-12-04T16:08:45+09:00",
+   "last_seen": "2026-12-04T16:08:45+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43422",
+   "title": "[에이치알자산운용] AX 엔지니어 채용 공고",
+   "company": "에이치알자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43422",
+   "posted": "2026-12-04",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43422",
+   "first_seen": "2026-12-04T16:08:45+09:00",
+   "last_seen": "2026-12-04T16:08:45+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43415",
+   "title": "[에이비피자산운용] 준법감시인 경력직 채용 (~채용 시까지)",
+   "company": "에이비피자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43415",
+   "posted": "2026-12-04",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43415",
+   "first_seen": "2026-12-04T16:08:45+09:00",
+   "last_seen": "2026-12-04T16:08:45+09:00"
+  },
   {
    "site": "saramin",
    "id": "55756768",
@@ -37,7 +86,7 @@
    ],
    "key": "saramin:55756768",
    "first_seen": "2026-12-04T15:44:11+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -53,7 +102,7 @@
    ],
    "key": "saramin:55756760",
    "first_seen": "2026-12-04T15:44:11+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -69,7 +118,7 @@
    ],
    "key": "saramin:55756752",
    "first_seen": "2026-12-04T15:44:11+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "jobkorea",
@@ -117,7 +166,7 @@
    ],
    "key": "kofia:43411",
    "first_seen": "2026-12-04T12:08:44+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -213,7 +262,7 @@
    ],
    "key": "saramin:55752690",
    "first_seen": "2026-12-04T10:16:21+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -405,7 +454,7 @@
    ],
    "key": "kofia:43408",
    "first_seen": "2026-12-04T10:16:21+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "kofia",
@@ -421,7 +470,7 @@
    ],
    "key": "kofia:43406",
    "first_seen": "2026-12-04T10:16:21+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "kofia",
@@ -437,7 +486,7 @@
    ],
    "key": "kofia:43405",
    "first_seen": "2026-12-04T10:16:21+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -469,7 +518,7 @@
    ],
    "key": "kofia:43402",
    "first_seen": "2026-12-03T18:08:51+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "kofia",
@@ -485,7 +534,7 @@
    ],
    "key": "kofia:43401",
    "first_seen": "2026-12-03T18:08:51+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -517,7 +566,7 @@
    ],
    "key": "kofia:43400",
    "first_seen": "2026-12-03T16:08:46+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "kofia",
@@ -533,7 +582,7 @@
    ],
    "key": "kofia:43399",
    "first_seen": "2026-12-03T16:08:46+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "kofia",
@@ -550,7 +599,7 @@
    ],
    "key": "kofia:43398",
    "first_seen": "2026-12-03T16:08:46+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "jobkorea",
@@ -631,7 +680,7 @@
    ],
    "key": "kofia:43397",
    "first_seen": "2026-12-03T14:08:53+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "kofia",
@@ -647,7 +696,7 @@
    ],
    "key": "kofia:43396",
    "first_seen": "2026-12-03T14:08:53+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -1608,7 +1657,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "jobkorea",
@@ -3022,7 +3071,7 @@
    ],
    "key": "saramin:55690369",
    "first_seen": "2026-11-30T13:51:28+09:00",
-   "last_seen": "2026-12-04T14:08:51+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -3038,7 +3087,7 @@
    ],
    "key": "saramin:55665117",
    "first_seen": "2026-11-30T13:51:28+09:00",
-   "last_seen": "2026-12-04T14:08:51+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -3054,7 +3103,7 @@
    ],
    "key": "saramin:55620197",
    "first_seen": "2026-11-30T13:51:28+09:00",
-   "last_seen": "2026-12-04T14:08:51+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -3070,7 +3119,7 @@
    ],
    "key": "saramin:55607090",
    "first_seen": "2026-11-30T13:51:28+09:00",
-   "last_seen": "2026-12-04T14:08:51+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -3136,7 +3185,7 @@
    ],
    "key": "saramin:55703157",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-12-04T14:08:51+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "saramin",
@@ -3200,7 +3249,7 @@
    ],
    "key": "saramin:55540735",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T16:08:45+09:00"
   },
   {
    "site": "jobkorea",
