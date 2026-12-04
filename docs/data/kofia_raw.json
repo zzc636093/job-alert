@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-04T12:08:33+09:00",
+    "updated":  "2026-12-04T14:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43413",
+                     "title":  "[우리자산신탁] 채용연계형 인턴 모집 (12/4~12/13)",
+                     "company":  "우리자산신탁",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43413",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43412",
+                     "title":  "[하나증권] AI전략실 경력직 인재 채용",
+                     "company":  "하나증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43412",
+                     "posted":  "2026-12-04"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43411",
@@ -20,7 +36,7 @@
                  {
                      "site":  "kofia",
                      "id":  "43409",
-                     "title":  "[DS투자증권] 리서치센터 투자전략팀 내부시스템 인프라 개발자 채용( ~12/13)",
+                     "title":  "[DS투자증권] 리서치센터 투자전략팀 내부시스템 인프라 개발자 채용( ~12/18)",
                      "company":  "DS투자증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43409",
                      "posted":  "2026-12-04"
@@ -223,22 +239,6 @@
                      "title":  "[삼성자산운용] AI Agent 엔지니어 경력직 채용 안내 (~12/13)",
                      "company":  "삼성자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43384",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43383",
-                     "title":  "[NH-Amundi자산운용] 마케팅부문 상품전략본부 상품전략팀 경력직원 채용공고",
-                     "company":  "엔에이치아문디자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43383",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43382",
-                     "title":  "[키움투자자산운용] 경영전략본부 경영관리팀 및 Operations팀 팀원 모집(신입,경력)",
-                     "company":  "키움투자자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43382",
                      "posted":  "2026-12-02"
                  }
              ]
