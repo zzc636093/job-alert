@@ -1,6 +1,72 @@
 {
  "jobs": [
   {
+   "site": "jobkorea",
+   "id": "50488264",
+   "title": "데이터마케팅부 경력직 채용 - 투자상품 콘텐츠 마케터",
+   "company": "신한투자증권",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488264",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 증권·보험·카드, 콘텐츠마케터 · 경력",
+   "keywords": [
+    "마케터",
+    "마케팅",
+    "콘텐츠"
+   ],
+   "key": "jobkorea:50488264",
+   "first_seen": "2026-12-04T17:15:55+09:00",
+   "last_seen": "2026-12-04T17:15:55+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50488249",
+   "title": "데이터마케팅부 경력직 채용 - 디지털 광고 운영",
+   "company": "신한투자증권",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488249",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 증권·보험·카드, 퍼포먼스마케터 · 경력",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "jobkorea:50488249",
+   "first_seen": "2026-12-04T17:15:55+09:00",
+   "last_seen": "2026-12-04T17:15:55+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50488227",
+   "title": "데이터마케팅부 경력직 채용",
+   "company": "신한투자증권",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488227",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 증권·보험·카드, 퍼포먼스마케터, 콘텐츠마케터 · 경력",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "jobkorea:50488227",
+   "first_seen": "2026-12-04T17:15:55+09:00",
+   "last_seen": "2026-12-04T17:15:55+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50487757",
+   "title": "보험대리점(GA) 본사 영업지원 및 마케팅 담당 채용",
+   "company": "㈜인포유금융서비스",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50487757",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 강남구 · 증권·보험·카드, 경영지원, 사무담당자, 영업지원 · 즉시 지원",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "jobkorea:50487757",
+   "first_seen": "2026-12-04T17:15:55+09:00",
+   "last_seen": "2026-12-04T17:15:55+09:00"
+  },
+  {
    "site": "kofia",
    "id": "43403",
    "title": "[한국투자증권] 디지털 전략, 마케팅 경력직 채용",
@@ -14,7 +80,7 @@
    ],
    "key": "kofia:43403",
    "first_seen": "2026-12-04T10:16:21+09:00",
-   "last_seen": "2026-12-04T16:08:45+09:00"
+   "last_seen": "2026-12-04T17:15:55+09:00"
   },
   {
    "site": "jobkorea",
@@ -94,7 +160,7 @@
    ],
    "key": "jobkorea:50473440",
    "first_seen": "2026-12-02T16:35:22+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T17:15:55+09:00"
   },
   {
    "site": "kofia",
@@ -158,7 +224,7 @@
    ],
    "key": "jobkorea:50471440",
    "first_seen": "2026-12-02T14:08:45+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T17:15:55+09:00"
   },
   {
    "site": "saramin",
@@ -176,7 +242,7 @@
    ],
    "key": "saramin:55727350",
    "first_seen": "2026-12-02T13:47:44+09:00",
-   "last_seen": "2026-12-04T16:08:45+09:00"
+   "last_seen": "2026-12-04T17:15:55+09:00"
   },
   {
    "site": "saramin",
@@ -192,7 +258,7 @@
    ],
    "key": "saramin:55727320",
    "first_seen": "2026-12-02T13:47:44+09:00",
-   "last_seen": "2026-12-04T16:08:45+09:00"
+   "last_seen": "2026-12-04T17:15:55+09:00"
   },
   {
    "site": "saramin",
@@ -241,7 +307,7 @@
    ],
    "key": "jobkorea:50461476",
    "first_seen": "2026-12-01T11:09:13+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T17:15:55+09:00"
   },
   {
    "site": "jobkorea",
@@ -385,7 +451,7 @@
    ],
    "key": "jobkorea:50456409",
    "first_seen": "2026-11-30T16:58:14+09:00",
-   "last_seen": "2026-12-04T15:44:11+09:00"
+   "last_seen": "2026-12-04T17:15:55+09:00"
   },
   {
    "site": "jobkorea",
@@ -580,7 +646,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-04T16:08:45+09:00",
+ "updated": "2026-12-04T17:15:55+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -592,12 +658,11 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 626
+   "count": 657
   },
   "jobkorea": {
-   "ok": false,
-   "count": 0,
-   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
+   "ok": true,
+   "count": 340
   },
   "kofia": {
    "ok": true,
