@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-04T10:08:33+09:00",
+    "updated":  "2026-12-04T12:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43411",
+                     "title":  "[KB자산운용] 부동산운용본부 경력 채용 (~12/15)",
+                     "company":  "케이비자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43411",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43410",
+                     "title":  "[하나펀드서비스]직무별(주문관리,기관사업) 경력직 채용(~12/10)",
+                     "company":  "하나펀드서비스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43410",
+                     "posted":  "2026-12-04"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43409",
+                     "title":  "[DS투자증권] 리서치센터 투자전략팀 내부시스템 인프라 개발자 채용( ~12/13)",
+                     "company":  "DS투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43409",
+                     "posted":  "2026-12-04"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43408",
@@ -215,30 +239,6 @@
                      "title":  "[키움투자자산운용] 경영전략본부 경영관리팀 및 Operations팀 팀원 모집(신입,경력)",
                      "company":  "키움투자자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43382",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43381",
-                     "title":  "[교보자산운용] 연금WM 디지털마케팅 채용공고 (~12/15)",
-                     "company":  "교보자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43381",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43380",
-                     "title":  "[교보자산운용] 연금WM마케터(팀원) 채용공고 (~12/15)",
-                     "company":  "교보자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43380",
-                     "posted":  "2026-12-02"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43379",
-                     "title":  "[부국증권 중동지점] 지점 영업 경력직 채용 공고",
-                     "company":  "부국증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43379",
                      "posted":  "2026-12-02"
                  }
              ]
