@@ -1,6 +1,46 @@
 {
-    "updated":  "2026-12-07T08:08:33+09:00",
+    "updated":  "2026-12-07T10:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43434",
+                     "title":  "[우리투자증권] IT본부 신시스템추진부 경력직 채용",
+                     "company":  "우리투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43434",
+                     "posted":  "2026-12-07"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43433",
+                     "title":  "[우리투자증권] 정보보호부 경력직 채용",
+                     "company":  "우리투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43433",
+                     "posted":  "2026-12-07"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43432",
+                     "title":  "[코리아에셋투자증권] IB본부 신입사원 모집",
+                     "company":  "코리아에셋투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43432",
+                     "posted":  "2026-12-07"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43431",
+                     "title":  "[리딩자산운용] 체험형 인턴 채용(3개월)",
+                     "company":  "리딩자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43431",
+                     "posted":  "2026-12-07"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43430",
+                     "title":  "[IBK자산운용(주)] 마케팅본부 신입/경력직 채용공고",
+                     "company":  "아이비케이자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43430",
+                     "posted":  "2026-12-07"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43429",
@@ -200,46 +240,6 @@
                      "company":  "교보자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43405",
                      "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43404",
-                     "title":  "[한국투자증권] MTS 서비스 기획·운영 경력직 채용",
-                     "company":  "한국투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43404",
-                     "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43403",
-                     "title":  "[한국투자증권] 디지털 전략, 마케팅 경력직 채용",
-                     "company":  "한국투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43403",
-                     "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43402",
-                     "title":  "[현대자산운용] 부동산부문 부동산개발본부 경력 직원 채용 (대리~과장급)",
-                     "company":  "현대자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43402",
-                     "posted":  "2026-12-03"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43401",
-                     "title":  "[앱솔루트자산운용] 경영지원 사원급 채용공고(~12/6)",
-                     "company":  "앱솔루트자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43401",
-                     "posted":  "2026-12-03"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43400",
-                     "title":  "[B722자산운용] 운용지원·펀드회계 경력직 채용 공고",
-                     "company":  "비칠이이자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43400",
-                     "posted":  "2026-12-03"
                  }
              ]
 }
