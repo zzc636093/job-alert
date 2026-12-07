@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-07T18:08:34+09:00",
+    "updated":  "2026-12-07T20:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43447",
+                     "title":  "[삼성자산운용] 리스크관리본부 리스크관리팀 경력 채용 안내 (~12/20)",
+                     "company":  "삼성자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43447",
+                     "posted":  "2026-12-07"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43446",
+                     "title":  "[삼성자산운용] ETF컨설팅본부 ETF투자솔루션팀 경력 채용 안내 (~12/20)",
+                     "company":  "삼성자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43446",
+                     "posted":  "2026-12-07"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43445",
@@ -223,22 +239,6 @@
                      "title":  "[한양증권] 경영기획본부 디지털혁신부 경력 직원 채용",
                      "company":  "한양증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43418",
-                     "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43417",
-                     "title":  "[BNK투자증권] 디자이너 경력직원 채용 (~12/20)",
-                     "company":  "비엔케이투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43417",
-                     "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43416",
-                     "title":  "[BNK투자증권] IT솔루션부 경력직원 채용 (~12/6)",
-                     "company":  "비엔케이투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43416",
                      "posted":  "2026-12-04"
                  }
              ]
