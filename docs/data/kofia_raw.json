@@ -1,6 +1,14 @@
 {
-    "updated":  "2026-12-07T10:08:34+09:00",
+    "updated":  "2026-12-07T12:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43435",
+                     "title":  "[캡스톤자산운용] 포트폴리오전략본부 경력직 채용공고",
+                     "company":  "캡스톤자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43435",
+                     "posted":  "2026-12-07"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43434",
@@ -76,7 +84,7 @@
                  {
                      "site":  "kofia",
                      "id":  "43425",
-                     "title":  "[한국투자신탁운용]ETF디지털마케팅부 경력직원 채용공고(~12/10)",
+                     "title":  "[한국투자신탁운용]ETF디지털마케팅부 경력직원 채용공고(~12/20)",
                      "company":  "한국투자신탁운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43425",
                      "posted":  "2026-12-04"
@@ -231,14 +239,6 @@
                      "title":  "[교보자산운용] ETF전략본부(팀장) 채용공고 (~12/20)",
                      "company":  "교보자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43406",
-                     "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43405",
-                     "title":  "[교보자산운용] ETF전략본부(팀원) 채용공고 (~12/20)",
-                     "company":  "교보자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43405",
                      "posted":  "2026-12-04"
                  }
              ]
