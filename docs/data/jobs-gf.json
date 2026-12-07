@@ -1,6 +1,38 @@
 {
  "jobs": [
   {
+   "site": "saramin",
+   "id": "55776754",
+   "title": "[서초] AI 기반 뷰티테크 기업 글로벌 마케팅 (북미)",
+   "company": "피플뱅크코리아(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776754",
+   "posted": "2026-12-07",
+   "deadline": "채용시",
+   "meta": "서울 서초구 · 경력3년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "saramin:55776754",
+   "first_seen": "2026-12-07T21:43:13+09:00",
+   "last_seen": "2026-12-07T21:43:13+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55776714",
+   "title": "[서초] AI 기반 뷰티테크 기업 국내 마케팅 (더마 스킨케어)",
+   "company": "피플뱅크코리아(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776714",
+   "posted": "2026-12-07",
+   "deadline": "채용시",
+   "meta": "서울 서초구 · 경력1년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "saramin:55776714",
+   "first_seen": "2026-12-07T21:43:13+09:00",
+   "last_seen": "2026-12-07T21:43:13+09:00"
+  },
+  {
    "site": "jobkorea",
    "id": "50496316",
    "title": "[본사] 글로벌금융판매 마케팅실(보험상품업무) 정규직 채용",
@@ -46,7 +78,7 @@
    ],
    "key": "kofia:43430",
    "first_seen": "2026-12-07T10:08:46+09:00",
-   "last_seen": "2026-12-07T20:42:35+09:00"
+   "last_seen": "2026-12-07T21:43:13+09:00"
   },
   {
    "site": "jobkorea",
@@ -78,7 +110,7 @@
    ],
    "key": "kofia:43425",
    "first_seen": "2026-12-04T18:08:48+09:00",
-   "last_seen": "2026-12-07T20:42:35+09:00"
+   "last_seen": "2026-12-07T21:43:13+09:00"
   },
   {
    "site": "jobkorea",
@@ -726,7 +758,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-07T20:42:35+09:00",
+ "updated": "2026-12-07T21:43:13+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -738,11 +770,12 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 622
+   "count": 655
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
