@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:08:47+09:00",
+ "updated": "2026-12-07T08:59:57+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -9,8 +9,9 @@
  ],
  "sources": {
   "saramin": {
-   "ok": true,
-   "count": 655
+   "ok": false,
+   "count": 0,
+   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
   },
   "jobkorea": {
    "ok": true,
@@ -25,6 +26,22 @@
  "jobs": [
   {
    "site": "jobkorea",
+   "id": "50492479",
+   "title": "[강남] KB캐피탈 본사 상용채권파트 콜상담직 채용 - 경력직必",
+   "company": "㈜씨아이템프러리",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50492479",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서초구 외 5 · 캐피탈·대출, 금융사무, 심사, 은행원·텔러 · 월급 300~500만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50492479",
+   "first_seen": "2026-12-07T08:59:57+09:00",
+   "last_seen": "2026-12-07T08:59:57+09:00"
+  },
+  {
+   "site": "jobkorea",
    "id": "50481426",
    "title": "[당산역/신입환영/운전가능자우대] 대한채권관리대부 채권관리팀 채용",
    "company": "제이엠피코리아㈜",
@@ -37,7 +54,7 @@
    ],
    "key": "jobkorea:50481426",
    "first_seen": "2026-12-07T00:29:22+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "saramin",
@@ -277,7 +294,7 @@
    ],
    "key": "jobkorea:50488106",
    "first_seen": "2026-12-06T01:30:45+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "jobkorea",
@@ -293,7 +310,7 @@
    ],
    "key": "jobkorea:50486858",
    "first_seen": "2026-12-06T01:30:45+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "saramin",
@@ -406,7 +423,7 @@
    ],
    "key": "kofia:43429",
    "first_seen": "2026-12-04T18:08:48+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "kofia",
@@ -422,7 +439,7 @@
    ],
    "key": "kofia:43428",
    "first_seen": "2026-12-04T18:08:48+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "kofia",
@@ -438,7 +455,7 @@
    ],
    "key": "kofia:43427",
    "first_seen": "2026-12-04T18:08:48+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "kofia",
@@ -455,7 +472,7 @@
    ],
    "key": "kofia:43426",
    "first_seen": "2026-12-04T18:08:48+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "jobkorea",
@@ -599,7 +616,7 @@
    ],
    "key": "kofia:43423",
    "first_seen": "2026-12-04T16:08:45+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "kofia",
@@ -615,7 +632,7 @@
    ],
    "key": "kofia:43422",
    "first_seen": "2026-12-04T16:08:45+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "kofia",
@@ -631,7 +648,7 @@
    ],
    "key": "kofia:43415",
    "first_seen": "2026-12-04T16:08:45+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "saramin",
@@ -727,7 +744,7 @@
    ],
    "key": "kofia:43411",
    "first_seen": "2026-12-04T12:08:44+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "saramin",
@@ -1015,7 +1032,7 @@
    ],
    "key": "kofia:43408",
    "first_seen": "2026-12-04T10:16:21+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "kofia",
@@ -1031,7 +1048,7 @@
    ],
    "key": "kofia:43406",
    "first_seen": "2026-12-04T10:16:21+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "kofia",
@@ -1047,7 +1064,7 @@
    ],
    "key": "kofia:43405",
    "first_seen": "2026-12-04T10:16:21+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "saramin",
@@ -1079,7 +1096,7 @@
    ],
    "key": "kofia:43402",
    "first_seen": "2026-12-03T18:08:51+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "kofia",
@@ -1095,7 +1112,7 @@
    ],
    "key": "kofia:43401",
    "first_seen": "2026-12-03T18:08:51+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "saramin",
@@ -1127,7 +1144,7 @@
    ],
    "key": "kofia:43400",
    "first_seen": "2026-12-03T16:08:46+09:00",
-   "last_seen": "2026-12-07T08:08:47+09:00"
+   "last_seen": "2026-12-07T08:59:57+09:00"
   },
   {
    "site": "kofia",
