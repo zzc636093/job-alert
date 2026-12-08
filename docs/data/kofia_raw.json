@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-07T20:08:34+09:00",
+    "updated":  "2026-12-08T10:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43450",
+                     "title":  "[KB자산운용] 채권운용본부 경력 채용 (~01/31)",
+                     "company":  "케이비자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43450",
+                     "posted":  "2026-12-08"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43449",
+                     "title":  "[IBK투자증권] 인사부 채용 공고",
+                     "company":  "IBK투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43449",
+                     "posted":  "2026-12-08"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43448",
+                     "title":  "[키움투자자산운용] 채권운용본부 Credit팀 팀원 모집 (경력)",
+                     "company":  "키움투자자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43448",
+                     "posted":  "2026-12-08"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43447",
@@ -215,30 +239,6 @@
                      "title":  "[기간연장][한국투자신탁운용]해외투자운용부 경력직원 채용공고(~12/20)",
                      "company":  "한국투자신탁운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43421",
-                     "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43420",
-                     "title":  "[카카오페이증권] 고객센터 상담원(계약직)",
-                     "company":  "카카오페이증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43420",
-                     "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43419",
-                     "title":  "[카카오페이증권] 디지털지점 고객지원 담당자(계약직)",
-                     "company":  "카카오페이증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43419",
-                     "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43418",
-                     "title":  "[한양증권] 경영기획본부 디지털혁신부 경력 직원 채용",
-                     "company":  "한양증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43418",
                      "posted":  "2026-12-04"
                  }
              ]
