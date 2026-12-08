@@ -1,6 +1,14 @@
 {
-    "updated":  "2026-12-08T14:08:33+09:00",
+    "updated":  "2026-12-08T16:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43457",
+                     "title":  "[신한은행] 김포공항/청주공항 환전소 업무지원계약인력 채용",
+                     "company":  "신한은행",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43457",
+                     "posted":  "2026-12-08"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43456",
@@ -231,14 +239,6 @@
                      "title":  "[헤리티지자산운용] 사내변호사 경력직 채용",
                      "company":  "헤리티지자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43428",
-                     "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43427",
-                     "title":  "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
-                     "company":  "헤리티지자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43427",
                      "posted":  "2026-12-04"
                  }
              ]
