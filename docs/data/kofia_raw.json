@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-08T12:08:33+09:00",
+    "updated":  "2026-12-08T14:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43456",
+                     "title":  "[신한투자증권] 2026년 하반기 비서직 공개채용",
+                     "company":  "신한투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43456",
+                     "posted":  "2026-12-08"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43455",
+                     "title":  "[에프앤가이드] 각 부문 채용 공고",
+                     "company":  "에프앤가이드",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43455",
+                     "posted":  "2026-12-08"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43454",
@@ -223,22 +239,6 @@
                      "title":  "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
                      "company":  "헤리티지자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43427",
-                     "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43426",
-                     "title":  "[페블즈자산운용] 대체펀드 운용역(경력직) 채용 공고",
-                     "company":  "페블즈자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43426",
-                     "posted":  "2026-12-04"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43425",
-                     "title":  "[한국투자신탁운용]ETF디지털마케팅부 경력직원 채용공고(~12/20)",
-                     "company":  "한국투자신탁운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43425",
                      "posted":  "2026-12-04"
                  }
              ]
