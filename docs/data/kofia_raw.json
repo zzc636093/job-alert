@@ -1,6 +1,14 @@
 {
-    "updated":  "2026-12-08T20:08:33+09:00",
+    "updated":  "2026-12-09T10:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43467",
+                     "title":  "[신한투자증권] 회계부 경력직 채용",
+                     "company":  "신한투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43467",
+                     "posted":  "2026-12-09"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43466",
@@ -231,14 +239,6 @@
                      "title":  "[한화자산운용] 지속가능전략팀(ESG 전문인력) 경력직 채용 (~12/18)",
                      "company":  "한화자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43438",
-                     "posted":  "2026-12-07"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43437",
-                     "title":  "[한화자산운용] 재무팀 경력직 채용 (~12/10)",
-                     "company":  "한화자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43437",
                      "posted":  "2026-12-07"
                  }
              ]
