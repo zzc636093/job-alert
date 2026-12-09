@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:08:46+09:00",
+ "updated": "2026-12-09T18:19:56+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -13,8 +13,9 @@
    "count": 656
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
@@ -23,6 +24,182 @@
   }
  },
  "jobs": [
+  {
+   "site": "saramin",
+   "id": "55799104",
+   "title": "[구로디지털단지역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)넥스젠파이낸스대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799104",
+   "posted": "2026-12-09",
+   "deadline": "~ 01/08(금)",
+   "meta": "서울 구로구 · 신입 · 고졸↑ · 정규직 · 3,000 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55799104",
+   "first_seen": "2026-12-09T18:19:56+09:00",
+   "last_seen": "2026-12-09T18:19:56+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55799032",
+   "title": "[현대카드/복지최고] 대전지점 채권회수 경력직 채용",
+   "company": "(주)애드민",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799032",
+   "posted": "2026-12-09",
+   "deadline": "~ 12/21(월)",
+   "meta": "대전 서구 · 경력1년↑ · 학력무관 · 계약직·파견직 · 400 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55799032",
+   "first_seen": "2026-12-09T18:19:56+09:00",
+   "last_seen": "2026-12-09T18:19:56+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55799011",
+   "title": "[서면역 인근] 채권관리팀 정규직 모집 (경력)",
+   "company": "(주)엔씨파이낸스대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799011",
+   "posted": "2026-12-09",
+   "deadline": "~ 01/08(금)",
+   "meta": "부산 부산진구 · 경력5년↑ · 고졸↑ · 계약직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55799011",
+   "first_seen": "2026-12-09T18:19:56+09:00",
+   "last_seen": "2026-12-09T18:19:56+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55799008",
+   "title": "[서면역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)엔씨파이낸스대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799008",
+   "posted": "2026-12-09",
+   "deadline": "~ 01/08(금)",
+   "meta": "부산 부산진구 · 신입 · 고졸↑ · 정규직 · 3,000 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55799008",
+   "first_seen": "2026-12-09T18:19:56+09:00",
+   "last_seen": "2026-12-09T18:19:56+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55799003",
+   "title": "[현대카드/복지최고] 인천지점 채권회수 경력직 채용",
+   "company": "(주)애드민",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799003",
+   "posted": "2026-12-09",
+   "deadline": "~ 12/16(수)",
+   "meta": "인천 부평구 · 경력1년↑ · 학력무관 · 계약직·파견직 · 400 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55799003",
+   "first_seen": "2026-12-09T18:19:56+09:00",
+   "last_seen": "2026-12-09T18:19:56+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55799001",
+   "title": "[구로디지털단지역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)엔씨파이낸스대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55799001",
+   "posted": "2026-12-09",
+   "deadline": "~ 01/08(금)",
+   "meta": "서울 구로구 · 신입 · 고졸↑ · 정규직 · 3,000 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55799001",
+   "first_seen": "2026-12-09T18:19:56+09:00",
+   "last_seen": "2026-12-09T18:19:56+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55798993",
+   "title": "[상무역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)엔씨파이낸스대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798993",
+   "posted": "2026-12-09",
+   "deadline": "~ 01/08(금)",
+   "meta": "전남광주 서구 · 신입 · 고졸↑ · 정규직 · 3,000 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55798993",
+   "first_seen": "2026-12-09T18:19:56+09:00",
+   "last_seen": "2026-12-09T18:19:56+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55798952",
+   "title": "[9명채용/350만] 현대카드 단기채권회수직 채용",
+   "company": "(주)애드민",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798952",
+   "posted": "2026-12-09",
+   "deadline": "~ 12/17(목)",
+   "meta": "서울 영등포구 · 경력무관 · 학력무관 · 계약직·파견직 · 350 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55798952",
+   "first_seen": "2026-12-09T18:19:56+09:00",
+   "last_seen": "2026-12-09T18:19:56+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55798462",
+   "title": "[수원/인센티브/채권/단기] 신한신용정보 채권관리사 채용",
+   "company": "(주)티오에스코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55798462",
+   "posted": "2026-12-09",
+   "deadline": "~ 12/18(금)",
+   "meta": "경기 수원시 팔달구 · 경력무관 · 고졸↑ · 파견직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55798462",
+   "first_seen": "2026-12-09T18:19:56+09:00",
+   "last_seen": "2026-12-09T18:19:56+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55797852",
+   "title": "[대전/인센티브/채권/단기] 신한신용정보 채권관리사 채용",
+   "company": "(주)티오에스코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797852",
+   "posted": "2026-12-09",
+   "deadline": "~ 12/18(금)",
+   "meta": "대전 중구 · 경력무관 · 고졸↑ · 파견직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55797852",
+   "first_seen": "2026-12-09T18:19:56+09:00",
+   "last_seen": "2026-12-09T18:19:56+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55797695",
+   "title": "[영등포구/영업성X/성과급]대한채권관리대부 본사 채권관리팀",
+   "company": "(주)어울림에이치알에스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55797695",
+   "posted": "2026-12-09",
+   "deadline": "~ 12/24(목)",
+   "meta": "서울 영등포구 · 경력무관 · 학력무관 · 계약직 · 250 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55797695",
+   "first_seen": "2026-12-09T18:19:56+09:00",
+   "last_seen": "2026-12-09T18:19:56+09:00"
+  },
   {
    "site": "kofia",
    "id": "43472",
@@ -33,12 +210,12 @@
    "deadline": "",
    "meta": "",
    "keywords": [
-    "채권",
-    "자산운용"
+    "자산운용",
+    "채권"
    ],
    "key": "kofia:43472",
    "first_seen": "2026-12-09T16:08:46+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -51,12 +228,12 @@
    "meta": "",
    "keywords": [
     "운용역",
-    "채권",
-    "자산운용"
+    "자산운용",
+    "채권"
    ],
    "key": "kofia:43471",
    "first_seen": "2026-12-09T16:08:46+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -68,12 +245,12 @@
    "deadline": "",
    "meta": "",
    "keywords": [
-    "채권",
-    "자산운용"
+    "자산운용",
+    "채권"
    ],
    "key": "kofia:43470",
    "first_seen": "2026-12-09T16:08:46+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "jobkorea",
@@ -106,7 +283,7 @@
    ],
    "key": "kofia:43469",
    "first_seen": "2026-12-09T12:08:48+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -123,7 +300,7 @@
    ],
    "key": "kofia:43468",
    "first_seen": "2026-12-09T12:08:48+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "saramin",
@@ -139,7 +316,7 @@
    ],
    "key": "saramin:55794349",
    "first_seen": "2026-12-09T11:52:29+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "saramin",
@@ -235,7 +412,7 @@
    ],
    "key": "saramin:55792060",
    "first_seen": "2026-12-09T08:19:02+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "saramin",
@@ -251,7 +428,7 @@
    ],
    "key": "saramin:55792059",
    "first_seen": "2026-12-09T08:19:02+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "jobkorea",
@@ -443,7 +620,7 @@
    ],
    "key": "kofia:43463",
    "first_seen": "2026-12-08T18:08:46+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -460,7 +637,7 @@
    ],
    "key": "kofia:43462",
    "first_seen": "2026-12-08T18:08:46+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -476,7 +653,7 @@
    ],
    "key": "kofia:43461",
    "first_seen": "2026-12-08T18:08:46+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -492,7 +669,7 @@
    ],
    "key": "kofia:43460",
    "first_seen": "2026-12-08T18:08:46+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -508,7 +685,7 @@
    ],
    "key": "kofia:43459",
    "first_seen": "2026-12-08T18:08:46+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -524,7 +701,7 @@
    ],
    "key": "kofia:43458",
    "first_seen": "2026-12-08T18:08:46+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "saramin",
@@ -780,7 +957,7 @@
    ],
    "key": "kofia:43453",
    "first_seen": "2026-12-08T12:08:47+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -796,7 +973,7 @@
    ],
    "key": "kofia:43452",
    "first_seen": "2026-12-08T12:08:47+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -812,7 +989,7 @@
    ],
    "key": "kofia:43451",
    "first_seen": "2026-12-08T12:08:47+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "jobkorea",
@@ -877,7 +1054,7 @@
    ],
    "key": "kofia:43450",
    "first_seen": "2026-12-08T10:08:46+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -894,7 +1071,7 @@
    ],
    "key": "kofia:43448",
    "first_seen": "2026-12-08T10:08:46+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "jobkorea",
@@ -1006,7 +1183,7 @@
    ],
    "key": "kofia:43447",
    "first_seen": "2026-12-07T20:08:43+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "kofia",
@@ -1022,7 +1199,7 @@
    ],
    "key": "kofia:43446",
    "first_seen": "2026-12-07T20:08:43+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "saramin",
@@ -3811,7 +3988,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "jobkorea",
@@ -5403,7 +5580,7 @@
    ],
    "key": "saramin:55540735",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-12-09T16:08:46+09:00"
+   "last_seen": "2026-12-09T18:19:56+09:00"
   },
   {
    "site": "jobkorea",
