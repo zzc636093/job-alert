@@ -1,6 +1,38 @@
 {
-    "updated":  "2026-12-09T12:08:34+09:00",
+    "updated":  "2026-12-09T16:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43473",
+                     "title":  "[유화증권] 총무팀 경력직원 채용공고",
+                     "company":  "유화증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43473",
+                     "posted":  "2026-12-09"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43472",
+                     "title":  "[유진자산운용] 채권운용본부 ESG리서치팀 신규직원 채용 공고(~12/31)",
+                     "company":  "유진자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43472",
+                     "posted":  "2026-12-09"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43471",
+                     "title":  "[유진자산운용] 채권운용본부 채권운용실 운용역(경력직원) 채용 공고(~12/24)",
+                     "company":  "유진자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43471",
+                     "posted":  "2026-12-09"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43470",
+                     "title":  "[현대자산운용] 채권운용본부 인턴 채용",
+                     "company":  "현대자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43470",
+                     "posted":  "2026-12-09"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43469",
@@ -39,14 +71,6 @@
                      "title":  "[코람코자산신탁] 캐피탈마켓팀 경력직 채용 (차~부장급) (~12/15)",
                      "company":  "코람코자산신탁",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43465",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43464",
-                     "title":  "[IBK투자증권] 투자분석부 채용 공고",
-                     "company":  "IBK투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43464",
                      "posted":  "2026-12-08"
                  },
                  {
@@ -215,30 +239,6 @@
                      "title":  "[현대차증권] 퇴직연금 전산개발 담당자(경력) 채용",
                      "company":  "현대차증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43443",
-                     "posted":  "2026-12-07"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43442",
-                     "title":  "[현대차증권] WEB(프론트엔드) 개발/운영 담당자 채용",
-                     "company":  "현대차증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43442",
-                     "posted":  "2026-12-07"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43441",
-                     "title":  "[이지스자산운용] 리얼에셋부문 사업그룹 단기계약직 (O명) 모집",
-                     "company":  "이지스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43441",
-                     "posted":  "2026-12-07"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43440",
-                     "title":  "[IBK투자증권] 자본시장본부 채용 공고",
-                     "company":  "IBK투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43440",
                      "posted":  "2026-12-07"
                  }
              ]
