@@ -1,6 +1,14 @@
 {
-    "updated":  "2026-12-10T18:08:33+09:00",
+    "updated":  "2026-12-11T00:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43501",
+                     "title":  "[하나은행] 퇴직연금사업부 세무사 채용 (~12/18)",
+                     "company":  "하나은행(구.KEB하나은행)",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43501",
+                     "posted":  "2026-12-10"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43500",
@@ -231,14 +239,6 @@
                      "title":  "[유진자산운용] 채권운용본부 ESG리서치팀 신규직원 채용 공고(~12/31)",
                      "company":  "유진자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43472",
-                     "posted":  "2026-12-09"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43471",
-                     "title":  "[유진자산운용] 채권운용본부 채권운용실 운용역(경력직원) 채용 공고(~12/24)",
-                     "company":  "유진자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43471",
                      "posted":  "2026-12-09"
                  }
              ]
