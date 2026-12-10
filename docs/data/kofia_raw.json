@@ -1,6 +1,126 @@
 {
-    "updated":  "2026-12-10T16:08:33+09:00",
+    "updated":  "2026-12-10T18:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43500",
+                     "title":  "[신한자산운용] 부동산구조화투자본부 채용(대리~과장급)",
+                     "company":  "신한자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43500",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43499",
+                     "title":  "KIDB자금중개㈜ 자금시장본부 Back Office 신입(채용 연계형 인턴) 채용공고",
+                     "company":  "케이아이디비채권중개",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43499",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43498",
+                     "title":  "[헤리티지자산운용] 사내변호사 경력직 채용",
+                     "company":  "헤리티지자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43498",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43497",
+                     "title":  "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
+                     "company":  "헤리티지자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43497",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43496",
+                     "title":  "[우리자산신탁] 경영지원팀 교육 담당 경력직 채용(육아휴직 대체)",
+                     "company":  "우리자산신탁",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43496",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43495",
+                     "title":  "[카카오페이증권] 플랫폼 프론트엔드 개발자(시니어)",
+                     "company":  "카카오페이증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43495",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43494",
+                     "title":  "[카카오페이증권] 프로덕트 백엔드 개발자(시니어)",
+                     "company":  "카카오페이증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43494",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43493",
+                     "title":  "[카카오페이증권] 원장 백엔드 개발자(시니어)",
+                     "company":  "카카오페이증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43493",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43492",
+                     "title":  "[카카오페이증권] 플랫폼 프로덕트 매니저(시니어)",
+                     "company":  "카카오페이증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43492",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43491",
+                     "title":  "[카카오페이증권] 플랫폼 업무기획 담당자(시니어)",
+                     "company":  "카카오페이증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43491",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43490",
+                     "title":  "[한국투자증권] 인수금융 경력직 채용",
+                     "company":  "한국투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43490",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43489",
+                     "title":  "[한국투자증권] 기업금융 경력직 채용",
+                     "company":  "한국투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43489",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43488",
+                     "title":  "[한국투자증권] PE 경력직 채용",
+                     "company":  "한국투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43488",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43487",
+                     "title":  "[한국투자증권] IB전략기획 경력직 채용",
+                     "company":  "한국투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43487",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43486",
+                     "title":  "[우리투자증권] CX본부 고객지원센터 상담직 경력직 채용",
+                     "company":  "우리투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43486",
+                     "posted":  "2026-12-10"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43485",
@@ -120,126 +240,6 @@
                      "company":  "유진자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43471",
                      "posted":  "2026-12-09"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43470",
-                     "title":  "[현대자산운용] 채권운용본부 인턴 채용",
-                     "company":  "현대자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43470",
-                     "posted":  "2026-12-09"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43469",
-                     "title":  "[GVA자산운용] 멀티전략운용역 채용",
-                     "company":  "지브이에이자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43469",
-                     "posted":  "2026-12-09"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43468",
-                     "title":  "[페블즈자산운용] 대체펀드 운용역(경력직) 채용 공고",
-                     "company":  "페블즈자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43468",
-                     "posted":  "2026-12-09"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43467",
-                     "title":  "[신한투자증권] 회계부 경력직 채용",
-                     "company":  "신한투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43467",
-                     "posted":  "2026-12-09"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43466",
-                     "title":  "[대신증권] 멀티영업본부 기관투자자 및 일반법인 대상 Wholesale부문 상품 영업 경력직원 채용(~12/20)",
-                     "company":  "대신증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43466",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43465",
-                     "title":  "[코람코자산신탁] 캐피탈마켓팀 경력직 채용 (차~부장급) (~12/15)",
-                     "company":  "코람코자산신탁",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43465",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43463",
-                     "title":  "[지니자산운용] 홀세일 마케팅 경력직 채용공고",
-                     "company":  "지니자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43463",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43462",
-                     "title":  "[DB자산운용] 주식운용본부 주식운용 및 리서치 경력사원 채용",
-                     "company":  "디비자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43462",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43461",
-                     "title":  "[헤리티지자산운용] 사내변호사 경력직 채용",
-                     "company":  "헤리티지자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43461",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43460",
-                     "title":  "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
-                     "company":  "헤리티지자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43460",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43459",
-                     "title":  "[키움투자자산운용] 리츠사업본부 리츠사업1팀 팀원 모집 (경력/재공고)",
-                     "company":  "키움투자자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43459",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43458",
-                     "title":  "[블랙보드자산운용] 운용지원본부 직접판매부문 경력직 1명 채용",
-                     "company":  "블랙보드자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43458",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43457",
-                     "title":  "[신한은행] 김포공항/청주공항 환전소 업무지원계약인력 채용",
-                     "company":  "신한은행",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43457",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43456",
-                     "title":  "[신한투자증권] 2026년 하반기 비서직 공개채용",
-                     "company":  "신한투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43456",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43455",
-                     "title":  "[에프앤가이드] 각 부문 채용 공고",
-                     "company":  "에프앤가이드",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43455",
-                     "posted":  "2026-12-08"
                  }
              ]
 }
