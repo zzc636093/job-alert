@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-09T16:08:34+09:00",
+    "updated":  "2026-12-10T10:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43476",
+                     "title":  "[한국투자증권] 리서치본부 인턴 모집 (PM업무)",
+                     "company":  "한국투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43476",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43475",
+                     "title":  "[흥국자산운용] LDI대체투자본부 경력직 채용공고",
+                     "company":  "흥국자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43475",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43474",
+                     "title":  "[케이와이프라이빗에쿼티] 운용지원팀(펀드관리) 경력직원 채용 (~12/21)",
+                     "company":  "브레인자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43474",
+                     "posted":  "2026-12-10"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43473",
@@ -215,30 +239,6 @@
                      "title":  "[삼성자산운용] ETF컨설팅본부 ETF투자솔루션팀 경력 채용 안내 (~12/20)",
                      "company":  "삼성자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43446",
-                     "posted":  "2026-12-07"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43445",
-                     "title":  "[신한은행] 음식주문중개 플랫폼 가맹점 영업관리 경력직 채용",
-                     "company":  "신한은행",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43445",
-                     "posted":  "2026-12-07"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43444",
-                     "title":  "[현대차증권] 퇴직연금 업무개발 및 운영 담당자(경력) 채용",
-                     "company":  "현대차증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43444",
-                     "posted":  "2026-12-07"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43443",
-                     "title":  "[현대차증권] 퇴직연금 전산개발 담당자(경력) 채용",
-                     "company":  "현대차증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43443",
                      "posted":  "2026-12-07"
                  }
              ]
