@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:20:00+09:00",
+ "updated": "2026-12-10T18:08:47+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -10,19 +10,132 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 654
+   "count": 620
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
    "count": 30,
-   "updated": "2026-12-10T16:08:33+09:00"
+   "updated": "2026-12-10T18:08:33+09:00"
   }
  },
  "jobs": [
+  {
+   "site": "saramin",
+   "id": "55809952",
+   "title": "[신입환영 / 영업X] 대전센터 채권관리 신입 모집",
+   "company": "(주)대한채권관리대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809952",
+   "posted": "2026-12-10",
+   "deadline": "~ 01/09(토)",
+   "meta": "대전 중구 · 신입 · 고졸↑ · 계약직 · 250 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55809952",
+   "first_seen": "2026-12-10T18:08:47+09:00",
+   "last_seen": "2026-12-10T18:08:47+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55809922",
+   "title": "[주5일] 스타저축행 채권관리사원 채용공고",
+   "company": "(주)모스트피플",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809922",
+   "posted": "2026-12-10",
+   "deadline": "~ 12/18(금)",
+   "meta": "전북 전주시 덕진구 · 경력무관 · 학력무관 · 계약직 · 2,900 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55809922",
+   "first_seen": "2026-12-10T18:08:47+09:00",
+   "last_seen": "2026-12-10T18:08:47+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55809703",
+   "title": "[(주)케이아이코아즈대부] NPL채권 실버 계약직 직원 채용",
+   "company": "(주)케이아이코아즈대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809703",
+   "posted": "2026-12-10",
+   "deadline": "~ 01/09(토)",
+   "meta": "서울 노원구 · 경력 · 학력무관 · 기간제·계약직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55809703",
+   "first_seen": "2026-12-10T18:08:47+09:00",
+   "last_seen": "2026-12-10T18:08:47+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43500",
+   "title": "[신한자산운용] 부동산구조화투자본부 채용(대리~과장급)",
+   "company": "신한자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43500",
+   "posted": "2026-12-10",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43500",
+   "first_seen": "2026-12-10T18:08:47+09:00",
+   "last_seen": "2026-12-10T18:08:47+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43499",
+   "title": "KIDB자금중개㈜ 자금시장본부 Back Office 신입(채용 연계형 인턴) 채용공고",
+   "company": "케이아이디비채권중개",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43499",
+   "posted": "2026-12-10",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "채권"
+   ],
+   "key": "kofia:43499",
+   "first_seen": "2026-12-10T18:08:47+09:00",
+   "last_seen": "2026-12-10T18:08:47+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43498",
+   "title": "[헤리티지자산운용] 사내변호사 경력직 채용",
+   "company": "헤리티지자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43498",
+   "posted": "2026-12-10",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43498",
+   "first_seen": "2026-12-10T18:08:47+09:00",
+   "last_seen": "2026-12-10T18:08:47+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43497",
+   "title": "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
+   "company": "헤리티지자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43497",
+   "posted": "2026-12-10",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43497",
+   "first_seen": "2026-12-10T18:08:47+09:00",
+   "last_seen": "2026-12-10T18:08:47+09:00"
+  },
   {
    "site": "saramin",
    "id": "55808597",
@@ -37,7 +150,7 @@
    ],
    "key": "saramin:55808597",
    "first_seen": "2026-12-10T17:20:00+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "saramin",
@@ -53,7 +166,7 @@
    ],
    "key": "saramin:55808322",
    "first_seen": "2026-12-10T17:20:00+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "jobkorea",
@@ -85,7 +198,7 @@
    ],
    "key": "saramin:55808607",
    "first_seen": "2026-12-10T16:08:46+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "saramin",
@@ -101,7 +214,7 @@
    ],
    "key": "saramin:55808183",
    "first_seen": "2026-12-10T16:08:46+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "kofia",
@@ -117,7 +230,7 @@
    ],
    "key": "kofia:43484",
    "first_seen": "2026-12-10T16:08:46+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "kofia",
@@ -133,7 +246,7 @@
    ],
    "key": "kofia:43483",
    "first_seen": "2026-12-10T16:08:46+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "jobkorea",
@@ -165,7 +278,7 @@
    ],
    "key": "saramin:55805568",
    "first_seen": "2026-12-10T12:08:49+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "kofia",
@@ -181,7 +294,7 @@
    ],
    "key": "kofia:43479",
    "first_seen": "2026-12-10T12:08:49+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "kofia",
@@ -197,7 +310,7 @@
    ],
    "key": "kofia:43478",
    "first_seen": "2026-12-10T12:08:49+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "kofia",
@@ -213,7 +326,7 @@
    ],
    "key": "kofia:43477",
    "first_seen": "2026-12-10T12:08:49+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "jobkorea",
@@ -277,7 +390,7 @@
    ],
    "key": "kofia:43475",
    "first_seen": "2026-12-10T10:08:47+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "kofia",
@@ -293,7 +406,7 @@
    ],
    "key": "kofia:43474",
    "first_seen": "2026-12-10T10:08:47+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "saramin",
@@ -309,7 +422,7 @@
    ],
    "key": "saramin:55677477",
    "first_seen": "2026-12-10T09:55:02+09:00",
-   "last_seen": "2026-12-10T11:00:11+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "jobkorea",
@@ -662,7 +775,7 @@
    ],
    "key": "kofia:43472",
    "first_seen": "2026-12-09T16:08:46+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "kofia",
@@ -680,7 +793,7 @@
    ],
    "key": "kofia:43471",
    "first_seen": "2026-12-09T16:08:46+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "kofia",
@@ -4435,7 +4548,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "jobkorea",
@@ -5849,7 +5962,7 @@
    ],
    "key": "saramin:55690369",
    "first_seen": "2026-11-30T13:51:28+09:00",
-   "last_seen": "2026-12-10T11:00:11+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "saramin",
@@ -5963,7 +6076,7 @@
    ],
    "key": "saramin:55703157",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-12-10T11:00:11+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "saramin",
@@ -6027,7 +6140,7 @@
    ],
    "key": "saramin:55540735",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-12-10T17:20:00+09:00"
+   "last_seen": "2026-12-10T18:08:47+09:00"
   },
   {
    "site": "jobkorea",
