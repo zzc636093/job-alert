@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-10T14:08:33+09:00",
+    "updated":  "2026-12-10T16:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43485",
+                     "title":  "[마스턴투자운용] 경력사원 수시채용(국내투자/팀원, ~\u002727/1/3)",
+                     "company":  "마스턴투자운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43485",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43484",
+                     "title":  "[다올자산운용] 투자금융본부 투자금융1팀 사원~대리급",
+                     "company":  "다올자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43484",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43483",
+                     "title":  "[피델리티자산운용]채널영업팀_영업지원(클라이언트서비스) 경력직 모집",
+                     "company":  "피델리티자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43483",
+                     "posted":  "2026-12-10"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43482",
@@ -215,30 +239,6 @@
                      "title":  "[에프앤가이드] 각 부문 채용 공고",
                      "company":  "에프앤가이드",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43455",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43454",
-                     "title":  "[유안타증권] 인사팀 신입직원 채용(~12/22)",
-                     "company":  "유안타증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43454",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43453",
-                     "title":  "이지스엑스자산운용_캐피탈마켓팀장 채용공고",
-                     "company":  "이지스엑스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43453",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43452",
-                     "title":  "[토러스자산운용] 컴플라이언스 (경력직, 팀장급)",
-                     "company":  "토러스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43452",
                      "posted":  "2026-12-08"
                  }
              ]
