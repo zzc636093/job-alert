@@ -1,6 +1,38 @@
 {
-    "updated":  "2026-12-10T10:08:34+09:00",
+    "updated":  "2026-12-10T12:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43480",
+                     "title":  "[DB증권] ICT본부 정보보호인력 경력직 모집(과장~차장급)",
+                     "company":  "DB증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43480",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43479",
+                     "title":  "[한화자산운용] 커뮤니케이션팀(언론홍보) 경력직 채용 (~12/23)",
+                     "company":  "한화자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43479",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43478",
+                     "title":  "[케이펙스자산운용] 투자운용본부 펀드투자·운용 담당 경력직(대리급) 채용 공고",
+                     "company":  "케이펙스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43478",
+                     "posted":  "2026-12-10"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43477",
+                     "title":  "[키움투자자산운용] 투자솔루션본부 상품2팀 인턴 모집",
+                     "company":  "키움투자자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43477",
+                     "posted":  "2026-12-10"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43476",
@@ -208,38 +240,6 @@
                      "company":  "케이비자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43450",
                      "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43449",
-                     "title":  "[IBK투자증권] 인사부 채용 공고",
-                     "company":  "IBK투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43449",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43448",
-                     "title":  "[키움투자자산운용] 채권운용본부 Credit팀 팀원 모집 (경력)",
-                     "company":  "키움투자자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43448",
-                     "posted":  "2026-12-08"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43447",
-                     "title":  "[삼성자산운용] 리스크관리본부 리스크관리팀 경력 채용 안내 (~12/20)",
-                     "company":  "삼성자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43447",
-                     "posted":  "2026-12-07"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43446",
-                     "title":  "[삼성자산운용] ETF컨설팅본부 ETF투자솔루션팀 경력 채용 안내 (~12/20)",
-                     "company":  "삼성자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43446",
-                     "posted":  "2026-12-07"
                  }
              ]
 }
