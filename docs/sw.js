@@ -1,5 +1,5 @@
 // 오프라인에서도 앱 화면이 열리도록 최소한만 캐시. 공고 데이터는 항상 네트워크 우선.
-const CACHE = "job-alert-v3";
+const CACHE = "job-alert-v4";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", (e) => {

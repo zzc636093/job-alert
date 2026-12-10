@@ -153,12 +153,64 @@ const SITE_SEARCH = {
   kofia: (q) => `https://www.kofia.or.kr/brd/m_96/list.do?srchTp=0&srchWord=${encodeURIComponent(q)}`,
 };
 
+// 예전 버전(사람별 구분 전)에 저장한 것도 이어받기
+const legacySaved = store.get("saved", null);
+if (legacySaved && !store.get(pk("saved"), null)) store.set(pk("saved"), legacySaved);
+
 const state = {
   data: null, tab: "new", site: "all", kw: "all", q: "", limit: PAGE,
   saved: new Set(store.get(pk("saved"), [])),
+  savedJobs: store.get(pk("savedJobs"), {}),   // 저장한 공고의 내용까지 보관 → 목록에서 빠져도 저장함엔 남음
   hidden: new Set(store.get(pk("hidden"), [])),
   since: store.get(pk("lastVisit"), new Date(Date.now() - 3 * 864e5).toISOString()),
 };
+
+// 브라우저에게 "이 사이트 저장공간은 지우지 말아줘" 요청 (지원하는 브라우저만)
+function askPersist() { try { navigator.storage?.persist?.(); } catch {} }
+
+function persistSaved() {
+  store.set(pk("saved"), [...state.saved]);
+  store.set(pk("savedJobs"), state.savedJobs);
+}
+
+// ───────── 저장함 백업 링크 (폰을 바꾸거나 저장공간이 지워져도 복구) ─────────
+const SLIM = ["key", "site", "id", "title", "company", "url", "posted", "deadline", "meta", "keywords", "first_seen"];
+function b64encode(str) { return btoa(String.fromCharCode(...new TextEncoder().encode(str))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); }
+function b64decode(b) { b = b.replace(/-/g, "+").replace(/_/g, "/"); return new TextDecoder().decode(Uint8Array.from(atob(b), (c) => c.charCodeAt(0))); }
+
+function backupLink() {
+  const items = savedList().map((j) => Object.fromEntries(SLIM.filter((k) => j[k] != null).map((k) => [k, j[k]])));
+  return `${location.origin}${location.pathname}?p=${PROFILE}#restore=${b64encode(JSON.stringify(items))}`;
+}
+
+function restoreFromHash() {
+  const m = location.hash.match(/restore=([\w-]+)/);
+  if (!m) return;
+  try {
+    const items = JSON.parse(b64decode(m[1]));
+    let n = 0;
+    for (const j of items) {
+      if (!j?.key) continue;
+      if (!state.saved.has(j.key)) n++;
+      state.saved.add(j.key);
+      state.savedJobs[j.key] = { ...(state.savedJobs[j.key] ?? {}), ...j };
+    }
+    persistSaved(); askPersist();
+    history.replaceState(null, "", location.pathname + location.search);
+    state.tab = "saved";
+    setTimeout(() => toast(n ? `저장함 ${n}건을 복구했어요` : "이미 다 저장돼 있어요"), 400);
+  } catch {
+    setTimeout(() => toast("백업 링크가 잘못됐어요"), 400);
+  }
+}
+restoreFromHash();
+window.addEventListener("hashchange", () => { restoreFromHash(); render(); });
+
+// 카카오톡·인스타 같은 앱 안의 브라우저는 저장공간이 자주 지워짐 → 안내
+const UA = navigator.userAgent;
+const IN_APP = /KAKAOTALK|NAVER\(inapp|Instagram|FBAN|FBAV|Line\/|everytimeApp|DaumApps/i.test(UA);
+const STANDALONE = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const IOS_SAFARI_TAB = /iPhone|iPad/.test(UA) && !STANDALONE && !IN_APP;
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -195,6 +247,11 @@ async function load(manual = false) {
     if (!res.ok && PROFILE === "me") res = await fetch(`data/jobs.json?t=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error(res.status);
     state.data = await res.json();
+    let filled = false;
+    for (const j of state.data.jobs ?? []) {
+      if (state.saved.has(j.key) && !state.savedJobs[j.key]) { state.savedJobs[j.key] = j; filled = true; }
+    }
+    if (filled) persistSaved();
     if (state.data.name) { document.title = state.data.name; $("h1").textContent = state.data.name; }
     if (manual) toast("최신 목록을 불러왔어요");
   } catch (e) {
@@ -211,7 +268,12 @@ const isNew = (j) => ts(j.first_seen) > ts(state.since);
 const base = () => (state.data?.jobs ?? []).filter((j) => !state.hidden.has(j.key));
 
 function savedList() {
-  return base().filter((j) => state.saved.has(j.key));
+  // 최신 목록에 있으면 최신 내용으로, 목록에서 빠졌으면 저장해 둔 내용으로
+  const byKey = new Map((state.data?.jobs ?? []).map((j) => [j.key, j]));
+  return [...state.saved]
+    .map((k) => byKey.get(k) ?? state.savedJobs[k])
+    .filter((j) => j && !state.hidden.has(j.key))
+    .sort((a, b) => ts(b.first_seen ?? 0) - ts(a.first_seen ?? 0));
 }
 
 function scopeList() {
@@ -269,7 +331,9 @@ function card(j, { showNew = true, mark = "" } = {}) {
 function renderList() {
   const d = state.data ?? { jobs: [] };
   const bad = Object.entries(d.sources ?? {}).filter(([, s]) => !s.ok).map(([k]) => SITES[k]);
-  $("#warn").innerHTML = bad.length ? `<div class="warn">⚠️ ${bad.join(", ")} 수집이 이번에 실패했어요. 다음 수집 때 다시 시도합니다.</div>` : "";
+  $("#warn").innerHTML = (bad.length ? `<div class="warn">⚠️ ${bad.join(", ")} 수집이 이번에 실패했어요. 다음 수집 때 다시 시도합니다.</div>` : "")
+    + (IN_APP ? `<div class="warn">⚠️ 카카오톡 같은 앱 안에서 열면 <b>저장한 공고가 지워질 수 있어요.</b> 오른쪽 위 메뉴에서 ‘다른 브라우저로 열기’ 후 <b>홈 화면에 추가</b>해서 써주세요.</div>`
+      : IOS_SAFARI_TAB && state.tab === "saved" ? `<div class="info">💡 아이폰은 Safari 탭으로만 쓰면 일주일쯤 안 열었을 때 저장이 지워질 수 있어요. <b>공유 → 홈 화면에 추가</b>한 아이콘으로 쓰면 안전해요.</div>` : "");
 
   const scope = scopeList();
   const siteCount = (s) => scope.filter((j) => j.site === s).length;
@@ -282,7 +346,7 @@ function renderList() {
   if (!list.length) {
     const msg = state.q ? `받은 공고 중엔 ‘${esc(state.q)}’가 없어요.<br>사이트에서 바로 찾아보세요 👇${`<div class="row" style="justify-content:center;flex-wrap:wrap;margin-top:12px">${Object.entries(SITE_SEARCH).map(([k, f]) => `<a class="chip link" href="${f(state.q)}" target="_blank" rel="noopener">${SITES[k]}에서 ‘${esc(state.q)}’ ↗</a>`).join("")}</div>`}`
       : state.tab === "new" ? "새로 올라온 공고가 없어요.<br>‘전체’ 탭에서 지난 공고를 볼 수 있어요."
-      : state.tab === "saved" ? "☆ 를 눌러 저장한 공고가 여기에 모여요."
+      : state.tab === "saved" ? "☆ 를 눌러 저장한 공고가 여기에 모여요.<br><br>예전에 만든 <b>백업 링크</b>가 있으면 그 링크를 열면 복구돼요."
       : d.updated ? "조건에 맞는 공고가 없어요." : "첫 수집이 끝나면 여기에 공고가 표시돼요.";
     $("#list").innerHTML = `<div class="empty">${msg}</div>`;
     return;
@@ -297,8 +361,28 @@ function renderList() {
     html += card(j, { mark: state.q });
   }
   if (list.length > state.limit) html += `<button class="more" id="more">더 보기 (${list.length - state.limit}건)</button>`;
+  if (state.tab === "saved") html += backupPanel();
   if (state.q) html += `<div class="empty" style="padding:20px 0">사이트에서 더 찾아보기${`<div class="row" style="justify-content:center;flex-wrap:wrap;margin-top:12px">${Object.entries(SITE_SEARCH).map(([k, f]) => `<a class="chip link" href="${f(state.q)}" target="_blank" rel="noopener">${SITES[k]}에서 ‘${esc(state.q)}’ ↗</a>`).join("")}</div>`}</div>`;
   $("#list").innerHTML = html;
+}
+
+function backupPanel() {
+  if (!state.saved.size) return "";
+  return `<div class="panel" style="text-align:center">
+    <b>저장함 백업</b><br>
+    <span style="color:var(--sub);font-size:13px">링크를 카카오톡 ‘나와의 채팅’ 등에 보내두면,<br>저장이 지워져도 그 링크를 열어 그대로 복구할 수 있어요.</span>
+    <div style="margin-top:10px"><button class="btn" id="backup">백업 링크 보내기 / 복사</button></div>
+  </div>`;
+}
+
+async function shareBackup() {
+  const url = backupLink();
+  const text = `채용 알리미 저장함 백업 (${state.saved.size}건) — 이 링크를 열면 복구돼요`;
+  try {
+    if (navigator.share) { await navigator.share({ title: "채용 알리미 저장함 백업", text, url }); return; }
+  } catch (e) { if (e?.name === "AbortError") return; }
+  try { await navigator.clipboard.writeText(url); toast("백업 링크를 복사했어요. 나와의 채팅에 붙여넣어 두세요"); }
+  catch { prompt("아래 링크를 복사해 두세요", url); }
 }
 
 // ───────── 공통 ─────────
@@ -350,14 +434,22 @@ $("#refresh").addEventListener("click", () => load(true));
 $("#list").addEventListener("click", (e) => {
   const t = e.target;
   if (t.closest("#more")) { state.limit += PAGE; render(); return; }
+  if (t.closest("#backup")) { shareBackup(); return; }
 
   const s = t.closest("[data-save]"), h = t.closest("[data-hide]");
   if (!s && !h) return;
   e.preventDefault();
   if (s) {
     const k = s.dataset.save;
-    state.saved.has(k) ? state.saved.delete(k) : state.saved.add(k);
-    store.set(pk("saved"), [...state.saved]);
+    if (state.saved.has(k)) {
+      state.saved.delete(k); delete state.savedJobs[k];
+    } else {
+      state.saved.add(k);
+      const j = (state.data?.jobs ?? []).find((x) => x.key === k);
+      if (j) state.savedJobs[k] = j;
+      askPersist();
+    }
+    persistSaved();
     toast(state.saved.has(k) ? "저장함에 담았어요" : "저장을 해제했어요");
   } else {
     const k = h.dataset.hide;
