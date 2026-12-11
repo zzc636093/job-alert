@@ -1,6 +1,86 @@
 {
-    "updated":  "2026-12-11T18:08:33+09:00",
+    "updated":  "2026-12-11T20:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43536",
+                     "title":  "[하나펀드서비스] 경영관리 부문별 신입/경력직원 채용(~12/31)",
+                     "company":  "하나펀드서비스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43536",
+                     "posted":  "2026-12-11"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43535",
+                     "title":  "[하나펀드서비스] 인재개발부문 신입/경력직원 채용(~12/31)",
+                     "company":  "하나펀드서비스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43535",
+                     "posted":  "2026-12-11"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43534",
+                     "title":  "[하나펀드서비스] 기관사업(마케팅) 신입/경력직원 채용(~12/31)",
+                     "company":  "하나펀드서비스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43534",
+                     "posted":  "2026-12-11"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43533",
+                     "title":  "[하나펀드서비스] 펀드회계부문 신입/경력직원 채용(~12/31)",
+                     "company":  "하나펀드서비스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43533",
+                     "posted":  "2026-12-11"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43532",
+                     "title":  "[하나펀드서비스] IT부문 신입/경력직원 채용(~12/31)",
+                     "company":  "하나펀드서비스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43532",
+                     "posted":  "2026-12-11"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43531",
+                     "title":  "[하나펀드서비스] 컴플라이언스 신입/경력직원 채용(~12/31)",
+                     "company":  "하나펀드서비스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43531",
+                     "posted":  "2026-12-11"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43530",
+                     "title":  "[하나펀드서비스] 투자정보 신입/경력직원 채용(~12/31)",
+                     "company":  "하나펀드서비스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43530",
+                     "posted":  "2026-12-11"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43529",
+                     "title":  "[하나펀드서비스] 주문관리(IT) 신입/경력직원 채용(~12/31)",
+                     "company":  "하나펀드서비스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43529",
+                     "posted":  "2026-12-11"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43528",
+                     "title":  "[하나펀드서비스] AI/데이터 신입/경력직원 채용(~12/31)",
+                     "company":  "하나펀드서비스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43528",
+                     "posted":  "2026-12-11"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43527",
+                     "title":  "[토스증권] Retail Operations Specialist (금융사기방지)",
+                     "company":  "토스증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43527",
+                     "posted":  "2026-12-11"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43526",
@@ -160,86 +240,6 @@
                      "company":  "한국펀드파트너스",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43507",
                      "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43506",
-                     "title":  "[한국펀드파트너스(舊 미래에셋펀드서비스)] 인프라 및 정보보호(디지털부문) 신입 또는 경력직원 채용(~12/27)",
-                     "company":  "한국펀드파트너스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43506",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43505",
-                     "title":  "[한국펀드파트너스(舊 미래에셋펀드서비스)] SW엔지니어(디지털부문) 신입직원 채용(~12/27)",
-                     "company":  "한국펀드파트너스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43505",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43504",
-                     "title":  "[한국펀드파트너스(舊 미래에셋펀드서비스)] 경영관리팀 경력직원 채용(~12/27)",
-                     "company":  "한국펀드파트너스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43504",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43503",
-                     "title":  "[아이엠증권] 각 부문별(ECM, IB투자) 경력직 채용",
-                     "company":  "아이엠증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43503",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43502",
-                     "title":  "[한국펀드파트너스(舊 미래에셋펀드서비스)] 경영관리팀 신입직원 채용(~12/27)",
-                     "company":  "한국펀드파트너스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43502",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43501",
-                     "title":  "[하나은행] 퇴직연금사업부 세무사 채용 (~12/18)",
-                     "company":  "하나은행(구.KEB하나은행)",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43501",
-                     "posted":  "2026-12-10"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43500",
-                     "title":  "[신한자산운용] 부동산구조화투자본부 채용(대리~과장급)",
-                     "company":  "신한자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43500",
-                     "posted":  "2026-12-10"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43499",
-                     "title":  "KIDB자금중개㈜ 자금시장본부 Back Office 신입(채용 연계형 인턴) 채용공고",
-                     "company":  "케이아이디비채권중개",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43499",
-                     "posted":  "2026-12-10"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43498",
-                     "title":  "[헤리티지자산운용] 사내변호사 경력직 채용",
-                     "company":  "헤리티지자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43498",
-                     "posted":  "2026-12-10"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43497",
-                     "title":  "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
-                     "company":  "헤리티지자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43497",
-                     "posted":  "2026-12-10"
                  }
              ]
 }
