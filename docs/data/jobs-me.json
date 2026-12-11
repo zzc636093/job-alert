@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:39:44+09:00",
+ "updated": "2026-12-11T09:49:50+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -9,8 +9,9 @@
  ],
  "sources": {
   "saramin": {
-   "ok": true,
-   "count": 620
+   "ok": false,
+   "count": 0,
+   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
   },
   "jobkorea": {
    "ok": true,
@@ -25,6 +26,39 @@
  "jobs": [
   {
    "site": "jobkorea",
+   "id": "50522521",
+   "title": "채권운용본부 ESG리서치팀 신규직원 채용",
+   "company": "유진자산운용㈜유진그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50522521",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50522521",
+   "first_seen": "2026-12-11T09:49:50+09:00",
+   "last_seen": "2026-12-11T09:49:50+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50522477",
+   "title": "채권운용본부 채권운용실 운용역(경력직원) 채용",
+   "company": "유진자산운용㈜유진그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50522477",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "운용역",
+    "채권"
+   ],
+   "key": "jobkorea:50522477",
+   "first_seen": "2026-12-11T09:49:50+09:00",
+   "last_seen": "2026-12-11T09:49:50+09:00"
+  },
+  {
+   "site": "jobkorea",
    "id": "50521875",
    "title": "(9명채용/여의도/현대카드) 단기채권상담 대규모 채용/성과급 별도 지급",
    "company": "㈜제이앤비컨설팅",
@@ -37,7 +71,7 @@
    ],
    "key": "jobkorea:50521875",
    "first_seen": "2026-12-11T08:39:44+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "saramin",
@@ -101,7 +135,7 @@
    ],
    "key": "jobkorea:50520834",
    "first_seen": "2026-12-10T21:20:27+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "saramin",
@@ -197,7 +231,7 @@
    ],
    "key": "kofia:43500",
    "first_seen": "2026-12-10T18:08:47+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "kofia",
@@ -213,7 +247,7 @@
    ],
    "key": "kofia:43499",
    "first_seen": "2026-12-10T18:08:47+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "kofia",
@@ -229,7 +263,7 @@
    ],
    "key": "kofia:43498",
    "first_seen": "2026-12-10T18:08:47+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "kofia",
@@ -245,7 +279,7 @@
    ],
    "key": "kofia:43497",
    "first_seen": "2026-12-10T18:08:47+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "saramin",
@@ -341,7 +375,7 @@
    ],
    "key": "kofia:43484",
    "first_seen": "2026-12-10T16:08:46+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "kofia",
@@ -357,7 +391,7 @@
    ],
    "key": "kofia:43483",
    "first_seen": "2026-12-10T16:08:46+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "jobkorea",
@@ -405,7 +439,7 @@
    ],
    "key": "kofia:43479",
    "first_seen": "2026-12-10T12:08:49+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "kofia",
@@ -421,7 +455,7 @@
    ],
    "key": "kofia:43478",
    "first_seen": "2026-12-10T12:08:49+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "kofia",
@@ -437,7 +471,7 @@
    ],
    "key": "kofia:43477",
    "first_seen": "2026-12-10T12:08:49+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "jobkorea",
@@ -501,7 +535,7 @@
    ],
    "key": "kofia:43475",
    "first_seen": "2026-12-10T10:08:47+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "kofia",
@@ -517,7 +551,7 @@
    ],
    "key": "kofia:43474",
    "first_seen": "2026-12-10T10:08:47+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "saramin",
@@ -886,7 +920,7 @@
    ],
    "key": "kofia:43472",
    "first_seen": "2026-12-09T16:08:46+09:00",
-   "last_seen": "2026-12-11T08:39:44+09:00"
+   "last_seen": "2026-12-11T09:49:50+09:00"
   },
   {
    "site": "kofia",
