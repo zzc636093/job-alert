@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-11T12:08:33+09:00",
+    "updated":  "2026-12-11T14:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43512",
+                     "title":  "[레드포인트파트너스] 투자운용지원 경력직 채용",
+                     "company":  "레드포인트파트너스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43512",
+                     "posted":  "2026-12-11"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43511",
+                     "title":  "[유화증권] 대표이사 비서직 경력직원 채용공고",
+                     "company":  "유화증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43511",
+                     "posted":  "2026-12-11"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43510",
@@ -223,22 +239,6 @@
                      "title":  "[피델리티자산운용]채널영업팀_영업지원(클라이언트서비스) 경력직 모집",
                      "company":  "피델리티자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43483",
-                     "posted":  "2026-12-10"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43482",
-                     "title":  "[한화투자증권] 디지털 자산관리(고액자산가 자산관리) 경력 채용",
-                     "company":  "한화투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43482",
-                     "posted":  "2026-12-10"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43481",
-                     "title":  "[에픽투자일임] 운용지원 백오피스 채용 안내",
-                     "company":  "에픽투자일임",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43481",
                      "posted":  "2026-12-10"
                  }
              ]
