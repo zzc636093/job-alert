@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-11T14:08:33+09:00",
+    "updated":  "2026-12-11T16:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43514",
+                     "title":  "[에이펙스자산운용] 투자운용본부 채용공고",
+                     "company":  "에이펙스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43514",
+                     "posted":  "2026-12-11"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43513",
+                     "title":  "[안다자산운용] 운용팀 채용공고",
+                     "company":  "안다자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43513",
+                     "posted":  "2026-12-11"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43512",
@@ -223,22 +239,6 @@
                      "title":  "[마스턴투자운용] 경력사원 수시채용(국내투자/팀원, ~\u002727/1/3)",
                      "company":  "마스턴투자운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43485",
-                     "posted":  "2026-12-10"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43484",
-                     "title":  "[다올자산운용] 투자금융본부 투자금융1팀 사원~대리급",
-                     "company":  "다올자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43484",
-                     "posted":  "2026-12-10"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43483",
-                     "title":  "[피델리티자산운용]채널영업팀_영업지원(클라이언트서비스) 경력직 모집",
-                     "company":  "피델리티자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43483",
                      "posted":  "2026-12-10"
                  }
              ]
