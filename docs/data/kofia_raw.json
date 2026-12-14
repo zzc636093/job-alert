@@ -1,6 +1,70 @@
 {
-    "updated":  "2026-12-14T14:08:34+09:00",
+    "updated":  "2026-12-14T16:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43552",
+                     "title":  "[칸서스자산운용] 인프라운용본부 채용공고",
+                     "company":  "칸서스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43552",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43551",
+                     "title":  "[피앤케이자산운용] 주택매입금융본부 차장, 과장급 채용 공고",
+                     "company":  "피앤케이자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43551",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43550",
+                     "title":  "[신한은행] AI 보안(AX Security) 경력직 채용",
+                     "company":  "신한은행",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43550",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43549",
+                     "title":  "[신한은행] 보안 관제 오케스트레이터 경력직 채용",
+                     "company":  "신한은행",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43549",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43548",
+                     "title":  "[신한은행] 보안 인프라 아키텍트 경력직 채용",
+                     "company":  "신한은행",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43548",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43547",
+                     "title":  "[신한은행] 보안 위협분석/침해사고대응 경력직 채용",
+                     "company":  "신한은행",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43547",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43546",
+                     "title":  "[신한은행] 취약점 진단/모의해킹 경력직 채용",
+                     "company":  "신한은행",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43546",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43545",
+                     "title":  "[신한은행] 개인정보보호/컴플라이언스 경력직 채용",
+                     "company":  "신한은행",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43545",
+                     "posted":  "2026-12-14"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43544",
@@ -175,70 +239,6 @@
                      "title":  "[신한자산운용] 인프라운용본부 국내SOC운용팀 채용(사원급)",
                      "company":  "신한자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43523",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43522",
-                     "title":  "[이지스자산운용] 경영지원부문 운용지원실 신탁회계 매니저 모집",
-                     "company":  "이지스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43522",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43521",
-                     "title":  "[토브자산운용] 주식운용본부 인턴 채용(*제출서류 추가)",
-                     "company":  "토브자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43521",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43520",
-                     "title":  "[LS증권] 법인금융상품영업 부문 경력직 수시채용(~12.24(목))",
-                     "company":  "엘에스증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43520",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43519",
-                     "title":  "[LS증권] 패시브인덱스(지원) 부문 경력직 수시채용(~12.24(목))",
-                     "company":  "엘에스증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43519",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43518",
-                     "title":  "[유안타증권] 감사팀 신입/경력직원 채용(~12/23)",
-                     "company":  "유안타증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43518",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43517",
-                     "title":  "[GB투자자문] 채권 리서치·투자콘텐츠 대학생 인턴 채용 (~12/18)",
-                     "company":  "금융투자협회",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43517",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43516",
-                     "title":  "[삼성자산운용] 연금컨설팅본부 연금컨설팅 경력직원 채용 안내 (~12/20)",
-                     "company":  "삼성자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43516",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43515",
-                     "title":  "[유안타증권] Equity솔루션팀 신입/경력직원 채용(~12/23)",
-                     "company":  "유안타증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43515",
                      "posted":  "2026-12-11"
                  }
              ]
