@@ -1,6 +1,62 @@
 {
-    "updated":  "2026-12-14T16:08:34+09:00",
+    "updated":  "2026-12-14T18:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43559",
+                     "title":  "[브이자산운용] 경영기획/PI팀 채용공고",
+                     "company":  "브이자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43559",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43558",
+                     "title":  "[브이자산운용] 상품마케팅팀(경력직) 채용공고",
+                     "company":  "브이자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43558",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43557",
+                     "title":  "[브이자산운용] 운용지원팀(경력직) 채용공고",
+                     "company":  "브이자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43557",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43556",
+                     "title":  "[페블스톤자산운용] 펀드회계팀 채용연계형 인턴 채용",
+                     "company":  "페블스톤자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43555",
+                     "title":  "[무궁화신탁] 인사총무팀 계약직 채용공고(채용 시 마감)",
+                     "company":  "무궁화신탁",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43555",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43554",
+                     "title":  "[IBK투자증권] 인사부 단기계약직(아르바이트) 채용 공고",
+                     "company":  "IBK투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43554",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43553",
+                     "title":  "[IBK투자증권] ETF영업부(시장조성자) 채용 공고",
+                     "company":  "IBK투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43553",
+                     "posted":  "2026-12-14"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43552",
@@ -183,62 +239,6 @@
                      "title":  "[하나펀드서비스] 2027년 상반기 투자정보 신입/경력직원 채용(~12/31)",
                      "company":  "하나펀드서비스",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43530",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43529",
-                     "title":  "[하나펀드서비스] 2027년 상반기 주문관리(IT) 신입/경력직원 채용(~12/31)",
-                     "company":  "하나펀드서비스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43529",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43528",
-                     "title":  "[하나펀드서비스] 2027년 상반기 AI/데이터 신입/경력직원 채용(~12/31)",
-                     "company":  "하나펀드서비스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43528",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43527",
-                     "title":  "[토스증권] Retail Operations Specialist (금융사기방지)",
-                     "company":  "토스증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43527",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43526",
-                     "title":  "[차파트너스자산운용] 운용지원본부 신입/경력 채용(~채용시까지)",
-                     "company":  "차파트너스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43526",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43525",
-                     "title":  "[차파트너스자산운용] 경영관리본부 신입/경력 채용(~채용시까지)",
-                     "company":  "차파트너스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43525",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43524",
-                     "title":  "[유안타증권] 기획팀 경력직원 채용(~12/23)",
-                     "company":  "유안타증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43524",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43523",
-                     "title":  "[신한자산운용] 인프라운용본부 국내SOC운용팀 채용(사원급)",
-                     "company":  "신한자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43523",
                      "posted":  "2026-12-11"
                  }
              ]
