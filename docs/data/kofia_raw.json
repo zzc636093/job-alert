@@ -1,6 +1,38 @@
 {
-    "updated":  "2026-12-14T12:08:34+09:00",
+    "updated":  "2026-12-14T14:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43544",
+                     "title":  "[채용공고(YNP자산운용)] 부동산 투자본부 \u0027인턴\u0027 (채용전환형) 채용",
+                     "company":  "와이앤피자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43544",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43543",
+                     "title":  "[한국투자신탁운용]상품개발부 경력직원 채용공고(~12/27)",
+                     "company":  "한국투자신탁운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43543",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43542",
+                     "title":  "[유리자산운용]채용공고 - 주식운용본부(경력직)",
+                     "company":  "유리자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43542",
+                     "posted":  "2026-12-14"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43541",
+                     "title":  "[코레이트자산운용] 멀티에셋본부 경력직 채용 (사원~차장)",
+                     "company":  "코레이트자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43541",
+                     "posted":  "2026-12-14"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43540",
@@ -156,7 +188,7 @@
                  {
                      "site":  "kofia",
                      "id":  "43521",
-                     "title":  "[토브자산운용] 주식운용본부 인턴 채용",
+                     "title":  "[토브자산운용] 주식운용본부 인턴 채용(*제출서류 추가)",
                      "company":  "토브자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43521",
                      "posted":  "2026-12-11"
@@ -207,38 +239,6 @@
                      "title":  "[유안타증권] Equity솔루션팀 신입/경력직원 채용(~12/23)",
                      "company":  "유안타증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43515",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43514",
-                     "title":  "[에이펙스자산운용] 투자운용본부 채용공고",
-                     "company":  "에이펙스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43514",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43513",
-                     "title":  "[안다자산운용] 운용팀 채용공고",
-                     "company":  "안다자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43513",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43512",
-                     "title":  "[레드포인트파트너스] 투자운용지원 경력직 채용",
-                     "company":  "레드포인트파트너스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43512",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43511",
-                     "title":  "[유화증권] 대표이사 비서직 경력직원 채용공고",
-                     "company":  "유화증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43511",
                      "posted":  "2026-12-11"
                  }
              ]
