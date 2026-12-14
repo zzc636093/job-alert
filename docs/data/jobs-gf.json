@@ -14,7 +14,7 @@
    ],
    "key": "saramin:55836345",
    "first_seen": "2026-12-14T18:08:48+09:00",
-   "last_seen": "2026-12-14T18:08:48+09:00"
+   "last_seen": "2026-12-14T19:42:20+09:00"
   },
   {
    "site": "kofia",
@@ -30,7 +30,7 @@
    ],
    "key": "kofia:43558",
    "first_seen": "2026-12-14T18:08:48+09:00",
-   "last_seen": "2026-12-14T18:08:48+09:00"
+   "last_seen": "2026-12-14T19:42:20+09:00"
   },
   {
    "site": "saramin",
@@ -46,7 +46,7 @@
    ],
    "key": "saramin:55836190",
    "first_seen": "2026-12-14T17:45:58+09:00",
-   "last_seen": "2026-12-14T18:08:48+09:00"
+   "last_seen": "2026-12-14T19:42:20+09:00"
   },
   {
    "site": "jobkorea",
@@ -159,7 +159,7 @@
    ],
    "key": "saramin:55824501",
    "first_seen": "2026-12-12T14:04:47+09:00",
-   "last_seen": "2026-12-14T18:08:48+09:00"
+   "last_seen": "2026-12-14T19:42:20+09:00"
   },
   {
    "site": "jobkorea",
@@ -191,7 +191,7 @@
    ],
    "key": "kofia:43534",
    "first_seen": "2026-12-11T20:08:49+09:00",
-   "last_seen": "2026-12-14T18:08:48+09:00"
+   "last_seen": "2026-12-14T19:42:20+09:00"
   },
   {
    "site": "kofia",
@@ -1192,7 +1192,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-14T18:08:48+09:00",
+ "updated": "2026-12-14T19:42:20+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -1207,8 +1207,9 @@
    "count": 616
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
