@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:56:05+09:00",
+ "updated": "2026-12-14T14:08:57+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -13,16 +13,178 @@
    "count": 651
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
    "count": 30,
-   "updated": "2026-12-14T12:08:34+09:00"
+   "updated": "2026-12-14T14:08:34+09:00"
   }
  },
  "jobs": [
+  {
+   "site": "saramin",
+   "id": "55832977",
+   "title": "[제브라자산운용] 투자운용본부 운용지원·펀드회계 신입/경력",
+   "company": "(주)제브라자산운용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832977",
+   "posted": "2026-12-14",
+   "deadline": "~ 02/01(월)",
+   "meta": "서울 강남구 · 신입·경력 · 학력무관 · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55832977",
+   "first_seen": "2026-12-14T14:08:57+09:00",
+   "last_seen": "2026-12-14T14:08:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55832357",
+   "title": "[중앙신용정보] 전국 12개지점 채권영업직 특별모집",
+   "company": "중앙신용정보(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832357",
+   "posted": "2026-12-14",
+   "deadline": "~ 01/31(일)",
+   "meta": "서울 관악구 · 경력무관 · 학력무관 · 위촉직·프리랜서",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55832357",
+   "first_seen": "2026-12-14T14:08:57+09:00",
+   "last_seen": "2026-12-14T14:08:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55832306",
+   "title": "[서면역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)엔씨파이낸스대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832306",
+   "posted": "2026-12-14",
+   "deadline": "~ 01/13(수)",
+   "meta": "부산 부산진구 · 신입 · 고졸↑ · 정규직 · 3,000 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55832306",
+   "first_seen": "2026-12-14T14:08:57+09:00",
+   "last_seen": "2026-12-14T14:08:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55832298",
+   "title": "[서면역 인근] 채권관리팀 정규직 모집 (경력)",
+   "company": "(주)엔씨파이낸스대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832298",
+   "posted": "2026-12-14",
+   "deadline": "~ 01/13(수)",
+   "meta": "부산 부산진구 · 경력5년↑ · 고졸↑ · 계약직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55832298",
+   "first_seen": "2026-12-14T14:08:57+09:00",
+   "last_seen": "2026-12-14T14:08:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55832294",
+   "title": "[구로디지털단지역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)엔씨파이낸스대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832294",
+   "posted": "2026-12-14",
+   "deadline": "~ 01/13(수)",
+   "meta": "서울 구로구 · 신입 · 고졸↑ · 정규직 · 3,000 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55832294",
+   "first_seen": "2026-12-14T14:08:57+09:00",
+   "last_seen": "2026-12-14T14:08:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55832282",
+   "title": "[상무역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)엔씨파이낸스대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832282",
+   "posted": "2026-12-14",
+   "deadline": "~ 01/13(수)",
+   "meta": "전남광주 서구 · 신입 · 고졸↑ · 정규직 · 3,000 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55832282",
+   "first_seen": "2026-12-14T14:08:57+09:00",
+   "last_seen": "2026-12-14T14:08:57+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55832271",
+   "title": "[구로디지털단지역 인근] 채권관리팀 정규직 모집",
+   "company": "(주)넥스젠파이낸스대부",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55832271",
+   "posted": "2026-12-14",
+   "deadline": "~ 01/13(수)",
+   "meta": "서울 구로구 · 신입 · 고졸↑ · 정규직 · 3,000 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55832271",
+   "first_seen": "2026-12-14T14:08:57+09:00",
+   "last_seen": "2026-12-14T14:08:57+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43544",
+   "title": "[채용공고(YNP자산운용)] 부동산 투자본부 '인턴' (채용전환형) 채용",
+   "company": "와이앤피자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43544",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43544",
+   "first_seen": "2026-12-14T14:08:57+09:00",
+   "last_seen": "2026-12-14T14:08:57+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43542",
+   "title": "[유리자산운용]채용공고 - 주식운용본부(경력직)",
+   "company": "유리자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43542",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "주식운용",
+    "자산운용"
+   ],
+   "key": "kofia:43542",
+   "first_seen": "2026-12-14T14:08:57+09:00",
+   "last_seen": "2026-12-14T14:08:57+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43541",
+   "title": "[코레이트자산운용] 멀티에셋본부 경력직 채용 (사원~차장)",
+   "company": "코레이트자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43541",
+   "posted": "2026-12-14",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43541",
+   "first_seen": "2026-12-14T14:08:57+09:00",
+   "last_seen": "2026-12-14T14:08:57+09:00"
+  },
   {
    "site": "jobkorea",
    "id": "50534993",
@@ -69,7 +231,7 @@
    ],
    "key": "saramin:55830883",
    "first_seen": "2026-12-14T12:08:47+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -85,7 +247,7 @@
    ],
    "key": "kofia:43539",
    "first_seen": "2026-12-14T12:08:47+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "jobkorea",
@@ -133,7 +295,7 @@
    ],
    "key": "saramin:55829092",
    "first_seen": "2026-12-14T10:08:52+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -150,7 +312,7 @@
    ],
    "key": "kofia:43538",
    "first_seen": "2026-12-14T10:08:52+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -167,7 +329,7 @@
    ],
    "key": "kofia:43537",
    "first_seen": "2026-12-14T10:08:52+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "saramin",
@@ -311,7 +473,7 @@
    ],
    "key": "kofia:43526",
    "first_seen": "2026-12-11T18:08:48+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -327,7 +489,7 @@
    ],
    "key": "kofia:43525",
    "first_seen": "2026-12-11T18:08:48+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -343,7 +505,7 @@
    ],
    "key": "kofia:43523",
    "first_seen": "2026-12-11T18:08:48+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -359,12 +521,12 @@
    ],
    "key": "kofia:43522",
    "first_seen": "2026-12-11T18:08:48+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "kofia",
    "id": "43521",
-   "title": "[토브자산운용] 주식운용본부 인턴 채용",
+   "title": "[토브자산운용] 주식운용본부 인턴 채용(*제출서류 추가)",
    "company": "토브자산운용",
    "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43521",
    "posted": "2026-12-11",
@@ -376,7 +538,7 @@
    ],
    "key": "kofia:43521",
    "first_seen": "2026-12-11T18:08:48+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -392,7 +554,7 @@
    ],
    "key": "kofia:43517",
    "first_seen": "2026-12-11T18:08:48+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -408,7 +570,7 @@
    ],
    "key": "kofia:43516",
    "first_seen": "2026-12-11T18:08:48+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -5305,7 +5467,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T14:08:57+09:00"
   },
   {
    "site": "jobkorea",
