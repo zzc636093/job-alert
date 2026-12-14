@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "site": "jobkorea",
+   "id": "50535433",
+   "title": "[마루HR/현대캐피탈 신차마케팅팀] 업무지원, 회계(자체계약직)",
+   "company": "㈜마루에이치알",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50535433",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 중구 · 서치펌·헤드헌팅, 사무담당자, 사무보조, 회계담당자 · 연봉 3,580만원~",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "jobkorea:50535433",
+   "first_seen": "2026-12-14T15:08:23+09:00",
+   "last_seen": "2026-12-14T15:08:23+09:00"
+  },
+  {
    "site": "saramin",
    "id": "55818112",
    "title": "[HIS보험중개(주)]P&C 마케터 채용",
@@ -30,7 +46,7 @@
    ],
    "key": "jobkorea:50527330",
    "first_seen": "2026-12-14T12:56:05+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "saramin",
@@ -47,7 +63,7 @@
    ],
    "key": "saramin:55830194",
    "first_seen": "2026-12-14T12:08:47+09:00",
-   "last_seen": "2026-12-14T14:08:57+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "saramin",
@@ -55,7 +71,7 @@
    "title": "[승인율 최고/삼성카드 마케팅] 기존고객 카드 교체/추가 발급",
    "company": "옐론서치",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826269",
-   "posted": "2026-12-13",
+   "posted": "2026-12-14",
    "deadline": "채용시",
    "meta": "서울 영등포구 · 경력무관 · 고졸↑ · 정규직",
    "keywords": [
@@ -63,7 +79,7 @@
    ],
    "key": "saramin:55826269",
    "first_seen": "2026-12-13T09:59:08+09:00",
-   "last_seen": "2026-12-14T14:08:57+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "saramin",
@@ -79,7 +95,7 @@
    ],
    "key": "saramin:55824501",
    "first_seen": "2026-12-12T14:04:47+09:00",
-   "last_seen": "2026-12-14T14:08:57+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "jobkorea",
@@ -95,7 +111,7 @@
    ],
    "key": "jobkorea:50529442",
    "first_seen": "2026-12-12T12:45:26+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "kofia",
@@ -111,7 +127,7 @@
    ],
    "key": "kofia:43534",
    "first_seen": "2026-12-11T20:08:49+09:00",
-   "last_seen": "2026-12-14T14:08:57+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "kofia",
@@ -127,7 +143,7 @@
    ],
    "key": "kofia:43517",
    "first_seen": "2026-12-11T18:08:48+09:00",
-   "last_seen": "2026-12-14T14:08:57+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "jobkorea",
@@ -143,7 +159,7 @@
    ],
    "key": "jobkorea:50525589",
    "first_seen": "2026-12-11T14:56:03+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "jobkorea",
@@ -191,7 +207,7 @@
    ],
    "key": "jobkorea:50516218",
    "first_seen": "2026-12-10T10:08:47+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "jobkorea",
@@ -207,7 +223,7 @@
    ],
    "key": "jobkorea:50514422",
    "first_seen": "2026-12-10T01:56:39+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "saramin",
@@ -255,7 +271,7 @@
    ],
    "key": "jobkorea:50504976",
    "first_seen": "2026-12-09T00:44:01+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "saramin",
@@ -271,7 +287,7 @@
    ],
    "key": "saramin:55788047",
    "first_seen": "2026-12-08T19:41:31+09:00",
-   "last_seen": "2026-12-14T14:08:57+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "jobkorea",
@@ -336,7 +352,7 @@
    ],
    "key": "jobkorea:50504200",
    "first_seen": "2026-12-08T13:50:32+09:00",
-   "last_seen": "2026-12-14T12:56:05+09:00"
+   "last_seen": "2026-12-14T15:08:23+09:00"
   },
   {
    "site": "jobkorea",
@@ -1112,7 +1128,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-14T14:08:57+09:00",
+ "updated": "2026-12-14T15:08:23+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -1127,9 +1143,8 @@
    "count": 651
   },
   "jobkorea": {
-   "ok": false,
-   "count": 0,
-   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
+   "ok": true,
+   "count": 340
   },
   "kofia": {
    "ok": true,
