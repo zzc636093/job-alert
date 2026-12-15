@@ -1,6 +1,38 @@
 {
-    "updated":  "2026-12-15T12:08:32+09:00",
+    "updated":  "2026-12-15T14:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43578",
+                     "title":  "[KB자산운용] 인프라운용본부 경력 채용 (~12/28)",
+                     "company":  "케이비자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43578",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43577",
+                     "title":  "[한화투자증권] 투자금융1팀 인수/인프라 금융 투자 담당 경력 채용",
+                     "company":  "한화투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43577",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43576",
+                     "title":  "[HDC자산운용] 국내투자부문 주식운용 경력직 모집",
+                     "company":  "에이치디씨자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43576",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43575",
+                     "title":  "[IBK투자증권] 심사부(PF사업장 사후 관리) 채용 공고",
+                     "company":  "IBK투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43575",
+                     "posted":  "2026-12-15"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43574",
@@ -207,38 +239,6 @@
                      "title":  "[신한은행] 보안 관제 오케스트레이터 경력직 채용",
                      "company":  "신한은행",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43549",
-                     "posted":  "2026-12-14"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43548",
-                     "title":  "[신한은행] 보안 인프라 아키텍트 경력직 채용",
-                     "company":  "신한은행",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43548",
-                     "posted":  "2026-12-14"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43547",
-                     "title":  "[신한은행] 보안 위협분석/침해사고대응 경력직 채용",
-                     "company":  "신한은행",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43547",
-                     "posted":  "2026-12-14"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43546",
-                     "title":  "[신한은행] 취약점 진단/모의해킹 경력직 채용",
-                     "company":  "신한은행",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43546",
-                     "posted":  "2026-12-14"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43545",
-                     "title":  "[신한은행] 개인정보보호/컴플라이언스 경력직 채용",
-                     "company":  "신한은행",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43545",
                      "posted":  "2026-12-14"
                  }
              ]
