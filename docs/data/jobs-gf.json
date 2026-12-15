@@ -14,7 +14,7 @@
    ],
    "key": "jobkorea:50542047",
    "first_seen": "2026-12-15T10:58:06+09:00",
-   "last_seen": "2026-12-15T12:54:32+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "kofia",
@@ -30,7 +30,7 @@
    ],
    "key": "kofia:43568",
    "first_seen": "2026-12-15T10:08:48+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
@@ -46,7 +46,7 @@
    ],
    "key": "saramin:55836345",
    "first_seen": "2026-12-14T18:08:48+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "kofia",
@@ -62,15 +62,15 @@
    ],
    "key": "kofia:43558",
    "first_seen": "2026-12-14T18:08:48+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
    "id": "55836190",
-   "title": "[현대카드/본사] Degital채널마케팅팀-디지털마케팅/채널 운영",
+   "title": "[현대카드/본사] Digital채널마케팅팀-디지털마케팅/채널 운영",
    "company": "(주)씨아이템프러리",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836190",
-   "posted": "2026-12-14",
+   "posted": "2026-12-15",
    "deadline": "~ 01/13(수)",
    "meta": "서울 영등포구 · 경력무관 · 학력무관 · 파견직 · 3,610 만원",
    "keywords": [
@@ -78,7 +78,7 @@
    ],
    "key": "saramin:55836190",
    "first_seen": "2026-12-14T17:45:58+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "jobkorea",
@@ -94,7 +94,7 @@
    ],
    "key": "jobkorea:50538574",
    "first_seen": "2026-12-14T17:45:58+09:00",
-   "last_seen": "2026-12-15T12:54:32+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "jobkorea",
@@ -110,7 +110,7 @@
    ],
    "key": "jobkorea:50535433",
    "first_seen": "2026-12-14T15:08:23+09:00",
-   "last_seen": "2026-12-15T12:54:32+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
@@ -142,7 +142,7 @@
    ],
    "key": "jobkorea:50527330",
    "first_seen": "2026-12-14T12:56:05+09:00",
-   "last_seen": "2026-12-15T12:54:32+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
@@ -207,7 +207,7 @@
    ],
    "key": "jobkorea:50529442",
    "first_seen": "2026-12-12T12:45:26+09:00",
-   "last_seen": "2026-12-15T12:54:32+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "kofia",
@@ -367,7 +367,7 @@
    ],
    "key": "jobkorea:50504976",
    "first_seen": "2026-12-09T00:44:01+09:00",
-   "last_seen": "2026-12-15T12:54:32+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
@@ -1224,7 +1224,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-15T14:08:45+09:00",
+ "updated": "2026-12-15T14:58:15+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -1239,9 +1239,8 @@
    "count": 618
   },
   "jobkorea": {
-   "ok": false,
-   "count": 0,
-   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
+   "ok": true,
+   "count": 340
   },
   "kofia": {
    "ok": true,

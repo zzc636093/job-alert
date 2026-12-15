@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:08:45+09:00",
+ "updated": "2026-12-15T14:58:15+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -13,9 +13,8 @@
    "count": 618
   },
   "jobkorea": {
-   "ok": false,
-   "count": 0,
-   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
+   "ok": true,
+   "count": 340
   },
   "kofia": {
    "ok": true,
@@ -24,6 +23,70 @@
   }
  },
  "jobs": [
+  {
+   "site": "saramin",
+   "id": "55845331",
+   "title": "재무팀장 (증권사, 자산운용사, 핀테크 근무 경력자)",
+   "company": "(주)헬로서치",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845331",
+   "posted": "2026-12-15",
+   "deadline": "~ 12/30(수)",
+   "meta": "서울 강남구 · 경력12년↑ · 대졸↑ · 정규직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55845331",
+   "first_seen": "2026-12-15T14:58:15+09:00",
+   "last_seen": "2026-12-15T14:58:15+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50544520",
+   "title": "NH농협카드 단기채권 회수 안내센터 상담사 모집",
+   "company": "㈜농협파트너스농협그룹",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50544520",
+   "posted": "",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50544520",
+   "first_seen": "2026-12-15T14:58:15+09:00",
+   "last_seen": "2026-12-15T14:58:15+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50544372",
+   "title": "[충정로/법인채권/인센티브 多] NH농협카드 단기미납 채용 (1월 입사)",
+   "company": "에이스휴먼파워㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50544372",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서대문구 · 은행·금융, 아웃바운드상담원, 고객센터관리자, 금융사무 · 월급 230~500만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50544372",
+   "first_seen": "2026-12-15T14:58:15+09:00",
+   "last_seen": "2026-12-15T14:58:15+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50544189",
+   "title": "[서대문/월300이상] 농협카드 단기채권 채용-법인반(리스트)채용",
+   "company": "㈜씨아이템프러리",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50544189",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서대문구 외 5 · 캐피탈·대출, 아웃바운드상담원, 심사 · 월급 300~350만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50544189",
+   "first_seen": "2026-12-15T14:58:15+09:00",
+   "last_seen": "2026-12-15T14:58:15+09:00"
+  },
   {
    "site": "kofia",
    "id": "43578",
@@ -38,7 +101,7 @@
    ],
    "key": "kofia:43578",
    "first_seen": "2026-12-15T14:08:45+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "kofia",
@@ -50,12 +113,12 @@
    "deadline": "",
    "meta": "",
    "keywords": [
-    "주식운용",
-    "자산운용"
+    "자산운용",
+    "주식운용"
    ],
    "key": "kofia:43576",
    "first_seen": "2026-12-15T14:08:45+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "kofia",
@@ -71,7 +134,7 @@
    ],
    "key": "kofia:43574",
    "first_seen": "2026-12-15T12:08:44+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "kofia",
@@ -88,7 +151,7 @@
    ],
    "key": "kofia:43560",
    "first_seen": "2026-12-15T10:08:48+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
@@ -104,7 +167,7 @@
    ],
    "key": "saramin:55841575",
    "first_seen": "2026-12-15T09:55:03+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "jobkorea",
@@ -232,7 +295,7 @@
    ],
    "key": "kofia:43559",
    "first_seen": "2026-12-14T18:08:48+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "kofia",
@@ -248,7 +311,7 @@
    ],
    "key": "kofia:43558",
    "first_seen": "2026-12-14T18:08:48+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "kofia",
@@ -264,7 +327,7 @@
    ],
    "key": "kofia:43557",
    "first_seen": "2026-12-14T18:08:48+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "kofia",
@@ -280,7 +343,7 @@
    ],
    "key": "kofia:43556",
    "first_seen": "2026-12-14T18:08:48+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
@@ -296,7 +359,7 @@
    ],
    "key": "saramin:55836027",
    "first_seen": "2026-12-14T17:45:58+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
@@ -312,7 +375,7 @@
    ],
    "key": "saramin:55835621",
    "first_seen": "2026-12-14T17:45:58+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
@@ -344,7 +407,7 @@
    ],
    "key": "jobkorea:50538018",
    "first_seen": "2026-12-14T17:45:58+09:00",
-   "last_seen": "2026-12-15T12:54:32+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "jobkorea",
@@ -376,7 +439,7 @@
    ],
    "key": "kofia:43552",
    "first_seen": "2026-12-14T16:08:46+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "kofia",
@@ -392,7 +455,7 @@
    ],
    "key": "kofia:43551",
    "first_seen": "2026-12-14T16:08:46+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "jobkorea",
@@ -1100,7 +1163,7 @@
    ],
    "key": "saramin:55816240",
    "first_seen": "2026-12-11T12:08:48+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
@@ -1116,7 +1179,7 @@
    ],
    "key": "saramin:55816233",
    "first_seen": "2026-12-11T12:08:48+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
@@ -5933,7 +5996,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "jobkorea",
@@ -7461,7 +7524,7 @@
    ],
    "key": "saramin:55703157",
    "first_seen": "2026-11-30T13:41:57+09:00",
-   "last_seen": "2026-12-15T14:08:45+09:00"
+   "last_seen": "2026-12-15T14:58:15+09:00"
   },
   {
    "site": "saramin",
