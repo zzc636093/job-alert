@@ -1,6 +1,86 @@
 {
-    "updated":  "2026-12-14T18:08:34+09:00",
+    "updated":  "2026-12-15T10:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43569",
+                     "title":  "[한화투자증권] 리서치센터 기업분석팀 RA(Research Assistant)",
+                     "company":  "한화투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43569",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43568",
+                     "title":  "[현대차증권] 퇴직연금 제도 컨설팅 및 마케팅 담당자(경력) 채용",
+                     "company":  "현대차증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43568",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43567",
+                     "title":  "[IBK투자증권] 에쿼티파이낸스부(해외주식 아웃바운드 주문 등) 채용 공고",
+                     "company":  "IBK투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43567",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43566",
+                     "title":  "[IBK투자증권] FICC파생부(상품운용 및 영업지원)채용 공고",
+                     "company":  "IBK투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43566",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43565",
+                     "title":  "[IBK투자증권] IBKS Family Office 영업직(패밀리오피스 영업) 채용 공고 (상시)",
+                     "company":  "IBK투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43565",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43564",
+                     "title":  "[IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
+                     "company":  "IBK투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43564",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43563",
+                     "title":  "[IBK투자증권] PB 경력직 채용공고(상시)",
+                     "company":  "IBK투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43563",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43562",
+                     "title":  "[미래에셋증권] 리서치센터 사무보조 AS(아르바이트) 채용",
+                     "company":  "미래에셋증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43562",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43561",
+                     "title":  "[코리아에셋투자증권] IT지원팀 사원모집",
+                     "company":  "코리아에셋투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43561",
+                     "posted":  "2026-12-15"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43560",
+                     "title":  "[흥국자산운용] 원화채권운용(LDI운용본부) 채용공고",
+                     "company":  "흥국자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43560",
+                     "posted":  "2026-12-15"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43559",
@@ -52,7 +132,7 @@
                  {
                      "site":  "kofia",
                      "id":  "43553",
-                     "title":  "[IBK투자증권] ETF영업부(시장조성자) 채용 공고",
+                     "title":  "[IBK투자증권] ETF영업부(파생상품 시장조성자) 채용 공고",
                      "company":  "IBK투자증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43553",
                      "posted":  "2026-12-14"
@@ -160,86 +240,6 @@
                      "company":  "한국자산평가",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43540",
                      "posted":  "2026-12-14"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43539",
-                     "title":  "[제브라자산운용] 투자운용본부 (운용지원/펀드회계) 신입/경력직원 채용 (~2027/02/01)",
-                     "company":  "제브라자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43539",
-                     "posted":  "2026-12-14"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43538",
-                     "title":  "[씨앗자산운용] 자산운용본부 주식운용팀 채용연계형 인턴 모집 (~12/20)",
-                     "company":  "씨앗자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43538",
-                     "posted":  "2026-12-14"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43537",
-                     "title":  "[씨앗자산운용] 자산운용본부 주식운용팀 경력직 채용(~12/20)",
-                     "company":  "씨앗자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43537",
-                     "posted":  "2026-12-14"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43536",
-                     "title":  "[하나펀드서비스] 2027년 상반기 경영관리 부문별 신입/경력직원 채용(~12/31)",
-                     "company":  "하나펀드서비스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43536",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43535",
-                     "title":  "[하나펀드서비스] 2027년 상반기 인재개발부문 신입/경력직원 채용(~12/31)",
-                     "company":  "하나펀드서비스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43535",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43534",
-                     "title":  "[하나펀드서비스] 2027년 상반기 기관사업(마케팅) 신입/경력직원 채용(~12/31)",
-                     "company":  "하나펀드서비스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43534",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43533",
-                     "title":  "[하나펀드서비스] 2027년 상반기 펀드회계부문 신입/경력직원 채용(~12/31)",
-                     "company":  "하나펀드서비스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43533",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43532",
-                     "title":  "[하나펀드서비스] 2027년 상반기 IT부문 신입/경력직원 채용(~12/31)",
-                     "company":  "하나펀드서비스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43532",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43531",
-                     "title":  "[하나펀드서비스] 2027년 상반기 컴플라이언스 신입/경력직원 채용(~12/31)",
-                     "company":  "하나펀드서비스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43531",
-                     "posted":  "2026-12-11"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43530",
-                     "title":  "[하나펀드서비스] 2027년 상반기 투자정보 신입/경력직원 채용(~12/31)",
-                     "company":  "하나펀드서비스",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43530",
-                     "posted":  "2026-12-11"
                  }
              ]
 }
