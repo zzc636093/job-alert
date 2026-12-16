@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:26:36+09:00",
+ "updated": "2026-12-16T12:25:08+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -10,11 +10,12 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 653
+   "count": 618
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
@@ -37,7 +38,7 @@
    ],
    "key": "saramin:55854254",
    "first_seen": "2026-12-16T11:26:36+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "jobkorea",
@@ -166,7 +167,7 @@
    ],
    "key": "saramin:55849549",
    "first_seen": "2026-12-15T22:58:12+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "saramin",
@@ -182,7 +183,7 @@
    ],
    "key": "saramin:55849508",
    "first_seen": "2026-12-15T22:58:12+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "kofia",
@@ -198,7 +199,7 @@
    ],
    "key": "kofia:43583",
    "first_seen": "2026-12-15T18:08:54+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "kofia",
@@ -216,7 +217,7 @@
    ],
    "key": "kofia:43581",
    "first_seen": "2026-12-15T18:08:54+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "saramin",
@@ -232,7 +233,7 @@
    ],
    "key": "saramin:55846144",
    "first_seen": "2026-12-15T16:08:46+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "kofia",
@@ -249,7 +250,7 @@
    ],
    "key": "kofia:43579",
    "first_seen": "2026-12-15T16:08:46+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "saramin",
@@ -265,7 +266,7 @@
    ],
    "key": "saramin:55845331",
    "first_seen": "2026-12-15T14:58:15+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "jobkorea",
@@ -329,7 +330,7 @@
    ],
    "key": "kofia:43578",
    "first_seen": "2026-12-15T14:08:45+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "kofia",
@@ -346,7 +347,7 @@
    ],
    "key": "kofia:43576",
    "first_seen": "2026-12-15T14:08:45+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "kofia",
@@ -362,7 +363,7 @@
    ],
    "key": "kofia:43574",
    "first_seen": "2026-12-15T12:08:44+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "kofia",
@@ -379,7 +380,7 @@
    ],
    "key": "kofia:43560",
    "first_seen": "2026-12-15T10:08:48+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "saramin",
@@ -523,7 +524,7 @@
    ],
    "key": "kofia:43559",
    "first_seen": "2026-12-14T18:08:48+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "kofia",
@@ -539,7 +540,7 @@
    ],
    "key": "kofia:43558",
    "first_seen": "2026-12-14T18:08:48+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "kofia",
@@ -603,7 +604,7 @@
    ],
    "key": "saramin:55835621",
    "first_seen": "2026-12-14T17:45:58+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "saramin",
@@ -6224,7 +6225,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-16T11:26:36+09:00"
+   "last_seen": "2026-12-16T12:25:08+09:00"
   },
   {
    "site": "jobkorea",
