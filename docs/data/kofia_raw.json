@@ -1,6 +1,38 @@
 {
-    "updated":  "2026-12-16T16:08:35+09:00",
+    "updated":  "2026-12-16T18:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43596",
+                     "title":  "[한강에셋자산운용] 경영기획팀장 채용(~12/31)",
+                     "company":  "한강에셋자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43596",
+                     "posted":  "2026-12-16"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43595",
+                     "title":  "[유안타증권] 정보시스템팀 경력직원 채용(~12/30)",
+                     "company":  "유안타증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43595",
+                     "posted":  "2026-12-16"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43594",
+                     "title":  "[넥스트증권] Consumer Protection Manager (FDS/전기통신금융사기)",
+                     "company":  "넥스트증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43594",
+                     "posted":  "2026-12-16"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43593",
+                     "title":  "[LS증권] 경력직 수시채용(IT 7개 부문) (~12.29(화))",
+                     "company":  "엘에스증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43593",
+                     "posted":  "2026-12-16"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43592",
@@ -207,38 +239,6 @@
                      "title":  "[IBK투자증권] 에쿼티파이낸스부(해외주식 아웃바운드 주문 등) 채용 공고",
                      "company":  "IBK투자증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43567",
-                     "posted":  "2026-12-15"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43566",
-                     "title":  "[IBK투자증권] FICC파생부(상품운용 및 영업지원)채용 공고",
-                     "company":  "IBK투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43566",
-                     "posted":  "2026-12-15"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43565",
-                     "title":  "[IBK투자증권] IBKS Family Office 영업직(패밀리오피스 영업) 채용 공고 (상시)",
-                     "company":  "IBK투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43565",
-                     "posted":  "2026-12-15"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43564",
-                     "title":  "[IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
-                     "company":  "IBK투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43564",
-                     "posted":  "2026-12-15"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43563",
-                     "title":  "[IBK투자증권] PB 경력직 채용공고(상시)",
-                     "company":  "IBK투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43563",
                      "posted":  "2026-12-15"
                  }
              ]
