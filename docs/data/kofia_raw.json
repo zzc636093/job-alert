@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-15T18:08:33+09:00",
+    "updated":  "2026-12-16T10:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43587",
+                     "title":  "[유진투자선물] IT부문 신입/경력 채용",
+                     "company":  "유진투자선물",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43587",
+                     "posted":  "2026-12-16"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43586",
+                     "title":  "[현대차증권] IT 업무공통 개발/운영 담당자 채용 (~12/28)",
+                     "company":  "현대차증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43586",
+                     "posted":  "2026-12-16"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43585",
+                     "title":  "[마스턴투자운용] 경력사원 수시채용(국내투자/팀장, ~1/3)",
+                     "company":  "마스턴투자운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43585",
+                     "posted":  "2026-12-16"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43584",
@@ -215,30 +239,6 @@
                      "title":  "[브이자산운용] 상품마케팅팀(경력직) 채용공고",
                      "company":  "브이자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43558",
-                     "posted":  "2026-12-14"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43557",
-                     "title":  "[브이자산운용] 운용지원팀(경력직) 채용공고",
-                     "company":  "브이자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43557",
-                     "posted":  "2026-12-14"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43556",
-                     "title":  "[페블스톤자산운용] 펀드회계팀 채용연계형 인턴 채용",
-                     "company":  "페블스톤자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43556",
-                     "posted":  "2026-12-14"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43555",
-                     "title":  "[무궁화신탁] 인사총무팀 계약직 채용공고(채용 시 마감)",
-                     "company":  "무궁화신탁",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43555",
                      "posted":  "2026-12-14"
                  }
              ]
