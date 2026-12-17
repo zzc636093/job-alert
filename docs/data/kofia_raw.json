@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-17T12:08:34+09:00",
+    "updated":  "2026-12-17T14:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43610",
+                     "title":  "[한화투자증권] 해외주식팀 Desk(Night포함) 경력 채용",
+                     "company":  "한화투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43610",
+                     "posted":  "2026-12-17"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43609",
+                     "title":  "[한화투자증권] 컴플라이언스팀 책무구조도 등 내부통제 업무 경력 채용",
+                     "company":  "한화투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43609",
+                     "posted":  "2026-12-17"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43608",
@@ -223,22 +239,6 @@
                      "title":  "[교보자산운용] 채권운용본부 운용역(과장~차장급) 채용공고 (~12/28)",
                      "company":  "교보자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43581",
-                     "posted":  "2026-12-15"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43580",
-                     "title":  "[현대차증권] 자금세탁방지(AML) 팀장급(경력) 채용 (~12/29)",
-                     "company":  "현대차증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43580",
-                     "posted":  "2026-12-15"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43579",
-                     "title":  "[유리자산운용]채용공고 - 채권운용본부",
-                     "company":  "유리자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43579",
                      "posted":  "2026-12-15"
                  }
              ]
