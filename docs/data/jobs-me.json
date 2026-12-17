@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:17:05+09:00",
+ "updated": "2026-12-17T11:04:23+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -9,13 +9,13 @@
  ],
  "sources": {
   "saramin": {
-   "ok": true,
-   "count": 617
-  },
-  "jobkorea": {
    "ok": false,
    "count": 0,
-   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
+   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
+  },
+  "jobkorea": {
+   "ok": true,
+   "count": 340
   },
   "kofia": {
    "ok": true,
@@ -24,6 +24,22 @@
   }
  },
  "jobs": [
+  {
+   "site": "jobkorea",
+   "id": "50556016",
+   "title": "공금융 운영(광교중앙역,보증,채권,HR,고급,중급,초급)",
+   "company": "㈜이네스닷컴",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50556016",
+   "posted": "",
+   "deadline": "",
+   "meta": "경기 수원시 · 솔루션·SI·CRM·ERP, 백엔드개발자, 프론트엔드개발자, 웹개발자 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50556016",
+   "first_seen": "2026-12-17T11:04:23+09:00",
+   "last_seen": "2026-12-17T11:04:23+09:00"
+  },
   {
    "site": "saramin",
    "id": "55864723",
@@ -54,7 +70,7 @@
    ],
    "key": "kofia:43600",
    "first_seen": "2026-12-17T10:09:05+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "jobkorea",
@@ -70,7 +86,7 @@
    ],
    "key": "jobkorea:50553496",
    "first_seen": "2026-12-17T00:26:24+09:00",
-   "last_seen": "2026-12-17T08:49:03+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "saramin",
@@ -102,7 +118,7 @@
    ],
    "key": "kofia:43598",
    "first_seen": "2026-12-16T20:08:47+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "kofia",
@@ -118,7 +134,7 @@
    ],
    "key": "kofia:43597",
    "first_seen": "2026-12-16T20:08:47+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "saramin",
@@ -150,7 +166,7 @@
    ],
    "key": "kofia:43596",
    "first_seen": "2026-12-16T18:08:49+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "saramin",
@@ -214,7 +230,7 @@
    ],
    "key": "kofia:43592",
    "first_seen": "2026-12-16T16:08:46+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "saramin",
@@ -360,7 +376,7 @@
    ],
    "key": "kofia:43588",
    "first_seen": "2026-12-16T14:08:49+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "saramin",
@@ -553,7 +569,7 @@
    ],
    "key": "kofia:43583",
    "first_seen": "2026-12-15T18:08:54+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "kofia",
@@ -571,7 +587,7 @@
    ],
    "key": "kofia:43581",
    "first_seen": "2026-12-15T18:08:54+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "saramin",
@@ -604,7 +620,7 @@
    ],
    "key": "kofia:43579",
    "first_seen": "2026-12-15T16:08:46+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "saramin",
@@ -684,7 +700,7 @@
    ],
    "key": "kofia:43578",
    "first_seen": "2026-12-15T14:08:45+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "kofia",
@@ -701,7 +717,7 @@
    ],
    "key": "kofia:43576",
    "first_seen": "2026-12-15T14:08:45+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "kofia",
@@ -717,7 +733,7 @@
    ],
    "key": "kofia:43574",
    "first_seen": "2026-12-15T12:08:44+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "kofia",

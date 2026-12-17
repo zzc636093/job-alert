@@ -46,7 +46,7 @@
    ],
    "key": "jobkorea:50552414",
    "first_seen": "2026-12-16T16:44:04+09:00",
-   "last_seen": "2026-12-17T08:49:03+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "saramin",
@@ -110,7 +110,7 @@
    ],
    "key": "jobkorea:50542047",
    "first_seen": "2026-12-15T10:58:06+09:00",
-   "last_seen": "2026-12-17T08:49:03+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "kofia",
@@ -190,7 +190,7 @@
    ],
    "key": "jobkorea:50538574",
    "first_seen": "2026-12-14T17:45:58+09:00",
-   "last_seen": "2026-12-17T08:49:03+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "jobkorea",
@@ -206,7 +206,7 @@
    ],
    "key": "jobkorea:50535433",
    "first_seen": "2026-12-14T15:08:23+09:00",
-   "last_seen": "2026-12-17T08:49:03+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "saramin",
@@ -463,7 +463,7 @@
    ],
    "key": "jobkorea:50504976",
    "first_seen": "2026-12-09T00:44:01+09:00",
-   "last_seen": "2026-12-17T08:49:03+09:00"
+   "last_seen": "2026-12-17T11:04:23+09:00"
   },
   {
    "site": "saramin",
@@ -1320,7 +1320,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-17T10:17:05+09:00",
+ "updated": "2026-12-17T11:04:23+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -1331,13 +1331,13 @@
  ],
  "sources": {
   "saramin": {
-   "ok": true,
-   "count": 617
-  },
-  "jobkorea": {
    "ok": false,
    "count": 0,
-   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
+   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
+  },
+  "jobkorea": {
+   "ok": true,
+   "count": 340
   },
   "kofia": {
    "ok": true,
