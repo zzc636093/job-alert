@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:55:53+09:00",
+ "updated": "2026-12-17T16:08:57+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -10,19 +10,86 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 619
+   "count": 620
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
    "count": 30,
-   "updated": "2026-12-17T14:08:34+09:00"
+   "updated": "2026-12-17T16:08:34+09:00"
   }
  },
  "jobs": [
+  {
+   "site": "saramin",
+   "id": "55868558",
+   "title": "[국내 사모펀드 운용사 ] PE 운용역 (회계법인 FAS 경력)",
+   "company": "HR컨설팅(주)",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868558",
+   "posted": "2026-12-17",
+   "deadline": "~ 01/01(금)",
+   "meta": "서울 강남구 · 경력 2~7년 · 대졸↑ · 정규직",
+   "keywords": [
+    "운용역"
+   ],
+   "key": "saramin:55868558",
+   "first_seen": "2026-12-17T16:08:57+09:00",
+   "last_seen": "2026-12-17T16:08:57+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43613",
+   "title": "[삼성자산운용] 산재보험기금사업본부 산재기금위험관리팀 경력 채용 안내 (~12/27)",
+   "company": "삼성자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43613",
+   "posted": "2026-12-17",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43613",
+   "first_seen": "2026-12-17T16:08:57+09:00",
+   "last_seen": "2026-12-17T16:08:57+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43612",
+   "title": "[안다자산운용] 주식운용본부 인턴 채용공고",
+   "company": "안다자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43612",
+   "posted": "2026-12-17",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "주식운용",
+    "자산운용"
+   ],
+   "key": "kofia:43612",
+   "first_seen": "2026-12-17T16:08:57+09:00",
+   "last_seen": "2026-12-17T16:08:57+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43611",
+   "title": "[페블즈자산운용] 대체펀드 운용역(경력직) 채용 공고",
+   "company": "페블즈자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43611",
+   "posted": "2026-12-17",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "운용역",
+    "자산운용"
+   ],
+   "key": "kofia:43611",
+   "first_seen": "2026-12-17T16:08:57+09:00",
+   "last_seen": "2026-12-17T16:08:57+09:00"
+  },
   {
    "site": "kofia",
    "id": "43608",
@@ -37,7 +104,7 @@
    ],
    "key": "kofia:43608",
    "first_seen": "2026-12-17T12:08:43+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -53,7 +120,7 @@
    ],
    "key": "kofia:43606",
    "first_seen": "2026-12-17T12:08:43+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -70,7 +137,7 @@
    ],
    "key": "kofia:43604",
    "first_seen": "2026-12-17T12:08:43+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -86,7 +153,7 @@
    ],
    "key": "kofia:43602",
    "first_seen": "2026-12-17T12:08:43+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "saramin",
@@ -103,7 +170,7 @@
    ],
    "key": "saramin:55866150",
    "first_seen": "2026-12-17T11:57:16+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "saramin",
@@ -119,7 +186,7 @@
    ],
    "key": "saramin:55865620",
    "first_seen": "2026-12-17T11:57:16+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "jobkorea",
@@ -167,7 +234,7 @@
    ],
    "key": "kofia:43600",
    "first_seen": "2026-12-17T10:09:05+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "jobkorea",
@@ -199,7 +266,7 @@
    ],
    "key": "saramin:55860262",
    "first_seen": "2026-12-16T21:26:45+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -215,7 +282,7 @@
    ],
    "key": "kofia:43598",
    "first_seen": "2026-12-16T20:08:47+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -231,7 +298,7 @@
    ],
    "key": "kofia:43597",
    "first_seen": "2026-12-16T20:08:47+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "saramin",
@@ -263,7 +330,7 @@
    ],
    "key": "kofia:43596",
    "first_seen": "2026-12-16T18:08:49+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "saramin",
@@ -327,7 +394,7 @@
    ],
    "key": "kofia:43592",
    "first_seen": "2026-12-16T16:08:46+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "saramin",
@@ -425,7 +492,7 @@
    ],
    "key": "saramin:55856442",
    "first_seen": "2026-12-16T14:08:49+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "saramin",
@@ -441,7 +508,7 @@
    ],
    "key": "saramin:55856328",
    "first_seen": "2026-12-16T14:08:49+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "saramin",
@@ -473,7 +540,7 @@
    ],
    "key": "kofia:43588",
    "first_seen": "2026-12-16T14:08:49+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "saramin",
@@ -700,7 +767,7 @@
    ],
    "key": "saramin:55846144",
    "first_seen": "2026-12-15T16:08:46+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "kofia",
@@ -1071,7 +1138,7 @@
    ],
    "key": "saramin:55835621",
    "first_seen": "2026-12-14T17:45:58+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "saramin",
@@ -6692,7 +6759,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-17T14:55:53+09:00"
+   "last_seen": "2026-12-17T16:08:57+09:00"
   },
   {
    "site": "jobkorea",
