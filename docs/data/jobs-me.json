@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:04:23+09:00",
+ "updated": "2026-12-17T11:57:16+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -9,13 +9,13 @@
  ],
  "sources": {
   "saramin": {
-   "ok": false,
-   "count": 0,
-   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
+   "ok": true,
+   "count": 618
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
@@ -24,6 +24,39 @@
   }
  },
  "jobs": [
+  {
+   "site": "saramin",
+   "id": "55866150",
+   "title": "[토마토투자자문] 자산운용본부 주식운용팀 경력(10년~) 채용",
+   "company": "(주)토마토투자자문",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55866150",
+   "posted": "2026-12-17",
+   "deadline": "상시채용",
+   "meta": "서울 마포구 · 경력10년↑ · 대졸↑ · 정규직·무기계약직",
+   "keywords": [
+    "자산운용",
+    "주식운용"
+   ],
+   "key": "saramin:55866150",
+   "first_seen": "2026-12-17T11:57:16+09:00",
+   "last_seen": "2026-12-17T11:57:16+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55865620",
+   "title": "[얼터너티브자산운용] 자문사업부 FAS파트 채용",
+   "company": "(주)얼터너티브투자자문자산운용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865620",
+   "posted": "2026-12-17",
+   "deadline": "~ 12/24(목)",
+   "meta": "서울 강남구 · 경력무관 · 대졸↑ · 정규직·계약직",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "saramin:55865620",
+   "first_seen": "2026-12-17T11:57:16+09:00",
+   "last_seen": "2026-12-17T11:57:16+09:00"
+  },
   {
    "site": "jobkorea",
    "id": "50556016",
@@ -54,7 +87,7 @@
    ],
    "key": "saramin:55864723",
    "first_seen": "2026-12-17T10:09:05+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "kofia",
@@ -70,7 +103,7 @@
    ],
    "key": "kofia:43600",
    "first_seen": "2026-12-17T10:09:05+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "jobkorea",
@@ -102,7 +135,7 @@
    ],
    "key": "saramin:55860262",
    "first_seen": "2026-12-16T21:26:45+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "kofia",
@@ -118,7 +151,7 @@
    ],
    "key": "kofia:43598",
    "first_seen": "2026-12-16T20:08:47+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "kofia",
@@ -134,7 +167,7 @@
    ],
    "key": "kofia:43597",
    "first_seen": "2026-12-16T20:08:47+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "saramin",
@@ -150,7 +183,7 @@
    ],
    "key": "saramin:55859704",
    "first_seen": "2026-12-16T18:08:49+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "kofia",
@@ -166,7 +199,7 @@
    ],
    "key": "kofia:43596",
    "first_seen": "2026-12-16T18:08:49+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "saramin",
@@ -174,7 +207,7 @@
    "title": "[키움투자자산운용] 전주사무소 인턴 모집",
    "company": "키움투자자산운용(주)",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55859177",
-   "posted": "2026-12-16",
+   "posted": "2026-12-17",
    "deadline": "~ 12/23(수)",
    "meta": "전북 전주시 덕진구 · 신입 · 대졸↑ · 인턴직",
    "keywords": [
@@ -182,7 +215,7 @@
    ],
    "key": "saramin:55859177",
    "first_seen": "2026-12-16T17:38:57+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "saramin",
@@ -198,7 +231,7 @@
    ],
    "key": "saramin:55857984",
    "first_seen": "2026-12-16T16:08:46+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "saramin",
@@ -230,7 +263,7 @@
    ],
    "key": "kofia:43592",
    "first_seen": "2026-12-16T16:08:46+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "saramin",
@@ -328,7 +361,7 @@
    ],
    "key": "saramin:55856442",
    "first_seen": "2026-12-16T14:08:49+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "saramin",
@@ -344,7 +377,7 @@
    ],
    "key": "saramin:55856328",
    "first_seen": "2026-12-16T14:08:49+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "saramin",
@@ -376,7 +409,7 @@
    ],
    "key": "kofia:43588",
    "first_seen": "2026-12-16T14:08:49+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "saramin",
@@ -569,7 +602,7 @@
    ],
    "key": "kofia:43583",
    "first_seen": "2026-12-15T18:08:54+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "kofia",
@@ -587,7 +620,7 @@
    ],
    "key": "kofia:43581",
    "first_seen": "2026-12-15T18:08:54+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "saramin",
@@ -603,7 +636,7 @@
    ],
    "key": "saramin:55846144",
    "first_seen": "2026-12-15T16:08:46+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "kofia",
@@ -620,7 +653,7 @@
    ],
    "key": "kofia:43579",
    "first_seen": "2026-12-15T16:08:46+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "saramin",
@@ -700,7 +733,7 @@
    ],
    "key": "kofia:43578",
    "first_seen": "2026-12-15T14:08:45+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "kofia",
@@ -717,7 +750,7 @@
    ],
    "key": "kofia:43576",
    "first_seen": "2026-12-15T14:08:45+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "kofia",
@@ -733,7 +766,7 @@
    ],
    "key": "kofia:43574",
    "first_seen": "2026-12-15T12:08:44+09:00",
-   "last_seen": "2026-12-17T11:04:23+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "kofia",
@@ -974,7 +1007,7 @@
    ],
    "key": "saramin:55835621",
    "first_seen": "2026-12-14T17:45:58+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "saramin",
@@ -6595,7 +6628,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-17T10:17:05+09:00"
+   "last_seen": "2026-12-17T11:57:16+09:00"
   },
   {
    "site": "jobkorea",
