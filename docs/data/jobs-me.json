@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:16:35+09:00",
+ "updated": "2026-12-17T17:16:05+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -13,8 +13,9 @@
    "count": 654
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
@@ -23,6 +24,38 @@
   }
  },
  "jobs": [
+  {
+   "site": "saramin",
+   "id": "55869835",
+   "title": "채권관리팀 사무보조 인원 채용",
+   "company": "(주)엠제이코리아",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869835",
+   "posted": "2026-12-17",
+   "deadline": "상시채용",
+   "meta": "경기 수원시 팔달구 · 경력무관 · 학력무관 · 파견직 · 2,800 만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55869835",
+   "first_seen": "2026-12-17T17:16:05+09:00",
+   "last_seen": "2026-12-17T17:16:05+09:00"
+  },
+  {
+   "site": "saramin",
+   "id": "55869808",
+   "title": "[신용/채권기업/경기도 수원] 채권관리부서 사무보조 채용",
+   "company": "(주)모닝인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869808",
+   "posted": "2026-12-17",
+   "deadline": "~ 12/23(수)",
+   "meta": "경기 수원시 팔달구 · 경력무관 · 학력무관 · 파견직 (정규직 전환가능)·파견직",
+   "keywords": [
+    "채권"
+   ],
+   "key": "saramin:55869808",
+   "first_seen": "2026-12-17T17:16:05+09:00",
+   "last_seen": "2026-12-17T17:16:05+09:00"
+  },
   {
    "site": "jobkorea",
    "id": "50558346",
@@ -53,7 +86,7 @@
    ],
    "key": "saramin:55868558",
    "first_seen": "2026-12-17T16:08:57+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "kofia",
@@ -69,7 +102,7 @@
    ],
    "key": "kofia:43613",
    "first_seen": "2026-12-17T16:08:57+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "kofia",
@@ -86,7 +119,7 @@
    ],
    "key": "kofia:43612",
    "first_seen": "2026-12-17T16:08:57+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "kofia",
@@ -103,7 +136,7 @@
    ],
    "key": "kofia:43611",
    "first_seen": "2026-12-17T16:08:57+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "kofia",
@@ -119,7 +152,7 @@
    ],
    "key": "kofia:43608",
    "first_seen": "2026-12-17T12:08:43+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "kofia",
@@ -135,7 +168,7 @@
    ],
    "key": "kofia:43606",
    "first_seen": "2026-12-17T12:08:43+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "kofia",
@@ -152,7 +185,7 @@
    ],
    "key": "kofia:43604",
    "first_seen": "2026-12-17T12:08:43+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "kofia",
@@ -168,7 +201,7 @@
    ],
    "key": "kofia:43602",
    "first_seen": "2026-12-17T12:08:43+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "saramin",
@@ -185,7 +218,7 @@
    ],
    "key": "saramin:55866150",
    "first_seen": "2026-12-17T11:57:16+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "saramin",
@@ -201,7 +234,7 @@
    ],
    "key": "saramin:55865620",
    "first_seen": "2026-12-17T11:57:16+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "jobkorea",
@@ -249,7 +282,7 @@
    ],
    "key": "kofia:43600",
    "first_seen": "2026-12-17T10:09:05+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "jobkorea",
@@ -297,7 +330,7 @@
    ],
    "key": "kofia:43598",
    "first_seen": "2026-12-16T20:08:47+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "kofia",
@@ -313,7 +346,7 @@
    ],
    "key": "kofia:43597",
    "first_seen": "2026-12-16T20:08:47+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "saramin",
@@ -345,7 +378,7 @@
    ],
    "key": "kofia:43596",
    "first_seen": "2026-12-16T18:08:49+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "saramin",
@@ -409,7 +442,7 @@
    ],
    "key": "kofia:43592",
    "first_seen": "2026-12-16T16:08:46+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "saramin",
@@ -507,7 +540,7 @@
    ],
    "key": "saramin:55856442",
    "first_seen": "2026-12-16T14:08:49+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "saramin",
@@ -555,7 +588,7 @@
    ],
    "key": "kofia:43588",
    "first_seen": "2026-12-16T14:08:49+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "saramin",
@@ -782,7 +815,7 @@
    ],
    "key": "saramin:55846144",
    "first_seen": "2026-12-15T16:08:46+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "kofia",
@@ -6774,7 +6807,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-17T16:16:35+09:00"
+   "last_seen": "2026-12-17T17:16:05+09:00"
   },
   {
    "site": "jobkorea",
