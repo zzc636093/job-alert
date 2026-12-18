@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "site": "saramin",
+   "id": "55876283",
+   "title": "[다온티앤티 금융사업부] 마케팅팀장 경력직 채용",
+   "company": "(주)카온플랜",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876283",
+   "posted": "2026-12-18",
+   "deadline": "상시채용",
+   "meta": "인천 서해구 · 경력3년↑ · 학력무관 · 정규직",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "saramin:55876283",
+   "first_seen": "2026-12-18T11:05:14+09:00",
+   "last_seen": "2026-12-18T11:05:14+09:00"
+  },
+  {
    "site": "jobkorea",
    "id": "50558333",
    "title": "[경기 광주] 영업·온라인 마케팅 팀원 모집",
@@ -30,7 +46,7 @@
    ],
    "key": "saramin:55870374",
    "first_seen": "2026-12-17T18:08:58+09:00",
-   "last_seen": "2026-12-18T10:16:04+09:00"
+   "last_seen": "2026-12-18T11:05:14+09:00"
   },
   {
    "site": "jobkorea",
@@ -94,7 +110,7 @@
    ],
    "key": "saramin:55868646",
    "first_seen": "2026-12-17T16:08:57+09:00",
-   "last_seen": "2026-12-18T10:16:04+09:00"
+   "last_seen": "2026-12-18T11:05:14+09:00"
   },
   {
    "site": "jobkorea",
@@ -190,7 +206,7 @@
    ],
    "key": "saramin:55846887",
    "first_seen": "2026-12-15T17:15:31+09:00",
-   "last_seen": "2026-12-18T10:16:04+09:00"
+   "last_seen": "2026-12-18T11:05:14+09:00"
   },
   {
    "site": "jobkorea",
@@ -1416,7 +1432,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-18T10:16:04+09:00",
+ "updated": "2026-12-18T11:05:14+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -1428,11 +1444,12 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 654
+   "count": 620
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
