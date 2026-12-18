@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-18T12:08:33+09:00",
+    "updated":  "2026-12-18T14:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43622",
+                     "title":  "[브이아이자산운용] Quant운용팀 채용 공고",
+                     "company":  "브이아이자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43622",
+                     "posted":  "2026-12-18"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43621",
+                     "title":  "[에셋플러스자산운용㈜] 재무(회계) 및 기획 업무 담당자 (인사 총무 업무 포함)",
+                     "company":  "에셋플러스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43621",
+                     "posted":  "2026-12-18"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43620",
+                     "title":  "[피에스자산운용] 경영관리본부 경력직 채용 (기간연장)",
+                     "company":  "피에스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43620",
+                     "posted":  "2026-12-18"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43619",
@@ -215,30 +239,6 @@
                      "title":  "[LS증권] 경력직 수시채용(IT 7개 부문) (~12.29(화))",
                      "company":  "엘에스증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43593",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43592",
-                     "title":  "[에이비피자산운용] 준법감시인 경력직 채용 (~채용 시까지)",
-                     "company":  "에이비피자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43592",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43591",
-                     "title":  "[두나무투자일임] IT운용 전문인력 과장급 경력직 채용(~12/31)",
-                     "company":  "두나무투자일임",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43591",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43590",
-                     "title":  "[하나증권] 투자금융3실 경력직 인재 채용",
-                     "company":  "하나증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43590",
                      "posted":  "2026-12-16"
                  }
              ]
