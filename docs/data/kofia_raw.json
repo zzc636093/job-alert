@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-18T18:08:33+09:00",
+    "updated":  "2026-12-18T20:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43629",
+                     "title":  "[신한은행] 퇴직연금솔루션부 업무지원계약인력 채용",
+                     "company":  "신한은행",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43629",
+                     "posted":  "2026-12-18"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43628",
+                     "title":  "[신한은행] 퇴직연금솔루션부 노무사 채용",
+                     "company":  "신한은행",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43628",
+                     "posted":  "2026-12-18"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43627",
@@ -224,22 +240,6 @@
                      "company":  "에이펙스자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43600",
                      "posted":  "2026-12-17"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43599",
-                     "title":  "[한국투자신탁운용] 해외투자전략부 경력직원 채용공고(~12/30)",
-                     "company":  "한국투자신탁운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43599",
-                     "posted":  "2026-12-17"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43598",
-                     "title":  "[헤리티지자산운용] 사내변호사 경력직 채용",
-                     "company":  "헤리티지자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43598",
-                     "posted":  "2026-12-16"
                  }
              ]
 }
