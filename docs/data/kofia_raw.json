@@ -1,6 +1,14 @@
 {
-    "updated":  "2026-12-18T08:08:34+09:00",
+    "updated":  "2026-12-18T10:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43616",
+                     "title":  "[신한자산운용] 인프라운용본부 국내SOC투자팀 채용(과장급)",
+                     "company":  "신한자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43616",
+                     "posted":  "2026-12-18"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43615",
@@ -231,14 +239,6 @@
                      "title":  "[유진투자선물] IT부문 신입/경력 채용",
                      "company":  "유진투자선물",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43587",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43586",
-                     "title":  "[현대차증권] IT 업무공통 개발/운영 담당자 채용 (~12/28)",
-                     "company":  "현대차증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43586",
                      "posted":  "2026-12-16"
                  }
              ]
