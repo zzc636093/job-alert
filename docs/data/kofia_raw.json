@@ -1,6 +1,38 @@
 {
-    "updated":  "2026-12-18T14:08:33+09:00",
+    "updated":  "2026-12-18T16:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43626",
+                     "title":  "[에셋플러스자산운용㈜] 영상 콘텐츠 제작 및 온라인 홍보채널 관리 경력 직원 채용",
+                     "company":  "에셋플러스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43626",
+                     "posted":  "2026-12-18"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43625",
+                     "title":  "[DB증권] 법무팀 경력직 변호사 모집",
+                     "company":  "DB증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43625",
+                     "posted":  "2026-12-18"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43624",
+                     "title":  "[한양증권] 채권파생시장부 영업직무 경력직 채용",
+                     "company":  "한양증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43624",
+                     "posted":  "2026-12-18"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43623",
+                     "title":  "[수정채용공고] 미래에셋증권 리서치센터 서무보조 AS(아르바이트)채용",
+                     "company":  "미래에셋증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43623",
+                     "posted":  "2026-12-18"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43622",
@@ -207,38 +239,6 @@
                      "title":  "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
                      "company":  "헤리티지자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43597",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43596",
-                     "title":  "[한강에셋자산운용] 경영기획팀장 채용(~12/31)",
-                     "company":  "한강에셋자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43596",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43595",
-                     "title":  "[유안타증권] 정보시스템팀 경력직원 채용(~12/30)",
-                     "company":  "유안타증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43595",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43594",
-                     "title":  "[넥스트증권] Consumer Protection Manager (FDS/전기통신금융사기)",
-                     "company":  "넥스트증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43594",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43593",
-                     "title":  "[LS증권] 경력직 수시채용(IT 7개 부문) (~12.29(화))",
-                     "company":  "엘에스증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43593",
                      "posted":  "2026-12-16"
                  }
              ]
