@@ -1,6 +1,14 @@
 {
-    "updated":  "2026-12-18T16:08:34+09:00",
+    "updated":  "2026-12-18T18:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43627",
+                     "title":  "[한국투자증권] IB그룹 경력직 공개채용",
+                     "company":  "한국투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43627",
+                     "posted":  "2026-12-18"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43626",
@@ -231,14 +239,6 @@
                      "title":  "[헤리티지자산운용] 사내변호사 경력직 채용",
                      "company":  "헤리티지자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43598",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43597",
-                     "title":  "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
-                     "company":  "헤리티지자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43597",
                      "posted":  "2026-12-16"
                  }
              ]
