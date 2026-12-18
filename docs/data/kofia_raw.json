@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-18T10:08:33+09:00",
+    "updated":  "2026-12-18T12:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43619",
+                     "title":  "[캡스톤자산운용] 재구조화투자본부 경력직 채용공고",
+                     "company":  "캡스톤자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43619",
+                     "posted":  "2026-12-18"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43618",
+                     "title":  "[신한펀드파트너스] 정규직 경력직(펀드회계_전주) 직원 채용(~12/23)",
+                     "company":  "신한펀드파트너스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43618",
+                     "posted":  "2026-12-18"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43617",
+                     "title":  "[미래에셋증권]리서치센터 RA AS(아르바이트)채용 (ETF RA 총 1명)",
+                     "company":  "미래에셋증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43617",
+                     "posted":  "2026-12-18"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43616",
@@ -215,30 +239,6 @@
                      "title":  "[하나증권] 투자금융3실 경력직 인재 채용",
                      "company":  "하나증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43590",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43589",
-                     "title":  "[흥국증권] 금융상품영업팀 아르바이트 채용",
-                     "company":  "흥국증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43589",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43588",
-                     "title":  "[제이비자산운용]대체투자부문(부동산) 직원 채용공고",
-                     "company":  "제이비자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43588",
-                     "posted":  "2026-12-16"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43587",
-                     "title":  "[유진투자선물] IT부문 신입/경력 채용",
-                     "company":  "유진투자선물",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43587",
                      "posted":  "2026-12-16"
                  }
              ]
