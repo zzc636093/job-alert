@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:43:15+09:00",
+ "updated": "2026-12-21T16:08:58+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -9,20 +9,102 @@
  ],
  "sources": {
   "saramin": {
-   "ok": true,
-   "count": 622
+   "ok": false,
+   "count": 0,
+   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
    "count": 30,
-   "updated": "2026-12-21T14:08:34+09:00"
+   "updated": "2026-12-21T16:08:34+09:00"
   }
  },
  "jobs": [
+  {
+   "site": "kofia",
+   "id": "43642",
+   "title": "[신한자산운용] 사업개발팀 채용(팀장급)",
+   "company": "신한자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43642",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43642",
+   "first_seen": "2026-12-21T16:08:58+09:00",
+   "last_seen": "2026-12-21T16:08:58+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43641",
+   "title": "[신한자산운용] 사업개발팀 애널리스트 채용(사원급)",
+   "company": "신한자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43641",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43641",
+   "first_seen": "2026-12-21T16:08:58+09:00",
+   "last_seen": "2026-12-21T16:08:58+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43640",
+   "title": "[NH-Amundi자산운용] 경영관리부문 경영지원실 계약직 채용공고",
+   "company": "엔에이치아문디자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43640",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43640",
+   "first_seen": "2026-12-21T16:08:58+09:00",
+   "last_seen": "2026-12-21T16:08:58+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43639",
+   "title": "[신한자산운용] 사업개발팀 채용(인턴)",
+   "company": "신한자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43639",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43639",
+   "first_seen": "2026-12-21T16:08:58+09:00",
+   "last_seen": "2026-12-21T16:08:58+09:00"
+  },
+  {
+   "site": "kofia",
+   "id": "43638",
+   "title": "[보고펀드자산운용]글로벌대체투자부문 인턴 채용 공고",
+   "company": "보고펀드자산운용",
+   "url": "https://www.kofia.or.kr/brd/m_96/view.do?seq=43638",
+   "posted": "2026-12-21",
+   "deadline": "",
+   "meta": "",
+   "keywords": [
+    "자산운용"
+   ],
+   "key": "kofia:43638",
+   "first_seen": "2026-12-21T16:08:58+09:00",
+   "last_seen": "2026-12-21T16:08:58+09:00"
+  },
   {
    "site": "saramin",
    "id": "55893938",
@@ -85,7 +167,7 @@
    ],
    "key": "kofia:43635",
    "first_seen": "2026-12-21T14:08:53+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "jobkorea",
@@ -117,7 +199,7 @@
    ],
    "key": "kofia:43634",
    "first_seen": "2026-12-21T12:08:51+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "kofia",
@@ -133,7 +215,7 @@
    ],
    "key": "kofia:43632",
    "first_seen": "2026-12-21T12:08:51+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "kofia",
@@ -149,7 +231,7 @@
    ],
    "key": "kofia:43631",
    "first_seen": "2026-12-21T12:08:51+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "saramin",
@@ -454,7 +536,7 @@
    ],
    "key": "kofia:43626",
    "first_seen": "2026-12-18T16:08:54+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "kofia",
@@ -470,7 +552,7 @@
    ],
    "key": "kofia:43624",
    "first_seen": "2026-12-18T16:08:54+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "jobkorea",
@@ -550,7 +632,7 @@
    ],
    "key": "kofia:43622",
    "first_seen": "2026-12-18T14:08:56+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "kofia",
@@ -566,7 +648,7 @@
    ],
    "key": "kofia:43621",
    "first_seen": "2026-12-18T14:08:56+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "kofia",
@@ -582,7 +664,7 @@
    ],
    "key": "kofia:43620",
    "first_seen": "2026-12-18T14:08:56+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "saramin",
@@ -630,7 +712,7 @@
    ],
    "key": "kofia:43619",
    "first_seen": "2026-12-18T12:08:46+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "saramin",
@@ -790,7 +872,7 @@
    ],
    "key": "kofia:43616",
    "first_seen": "2026-12-18T10:08:56+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "saramin",
@@ -902,7 +984,7 @@
    ],
    "key": "kofia:43613",
    "first_seen": "2026-12-17T16:08:57+09:00",
-   "last_seen": "2026-12-21T15:43:15+09:00"
+   "last_seen": "2026-12-21T16:08:58+09:00"
   },
   {
    "site": "kofia",
