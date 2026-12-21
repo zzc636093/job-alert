@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-21T12:08:34+09:00",
+    "updated":  "2026-12-21T14:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43637",
+                     "title":  "[하나증권] Night Desk(WM/S\u0026T) 경력직 인재 채용",
+                     "company":  "하나증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43637",
+                     "posted":  "2026-12-21"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43636",
+                     "title":  "[에프앤자산평가]금융공학실 경력직 채용(채용시 마감)",
+                     "company":  "에프앤자산평가",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43636",
+                     "posted":  "2026-12-21"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43635",
+                     "title":  "[피앤케이자산운용] 주택매입금융본부 차장, 과장급 채용 공고",
+                     "company":  "피앤케이자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43635",
+                     "posted":  "2026-12-21"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43634",
@@ -215,30 +239,6 @@
                      "title":  "[신한자산운용] 인프라운용본부 에너지인프라투자실 채용(사원~부장급)",
                      "company":  "신한자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43608",
-                     "posted":  "2026-12-17"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43607",
-                     "title":  "[코리아신탁] 경영지원팀 IT담당자 채용 (~1/3)",
-                     "company":  "코리아신탁",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43607",
-                     "posted":  "2026-12-17"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43606",
-                     "title":  "[신한자산운용] 부동산구조화투자본부 전략대체투자팀 채용(사원~대리급)",
-                     "company":  "신한자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43606",
-                     "posted":  "2026-12-17"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43605",
-                     "title":  "[프랭클린템플턴투자자문] Analyst, Capital Formation",
-                     "company":  "프랭클린템플턴투자자문",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43605",
                      "posted":  "2026-12-17"
                  }
              ]
