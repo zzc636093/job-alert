@@ -1,6 +1,38 @@
 {
-    "updated":  "2026-12-21T16:08:34+09:00",
+    "updated":  "2026-12-21T18:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43646",
+                     "title":  "[미래에셋증권] OCIO운용팀 경력직 채용",
+                     "company":  "미래에셋증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43646",
+                     "posted":  "2026-12-21"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43645",
+                     "title":  "[유안타증권] 자금세탁방지팀 경력직원 채용(~1/11)",
+                     "company":  "유안타증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43645",
+                     "posted":  "2026-12-21"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43644",
+                     "title":  "삼성화재 연금가입자 고객관리를 위한 금융사 경력자·퇴직자 대상 RC(Risk Consultant) 초빙",
+                     "company":  "삼성화재해상보험",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43644",
+                     "posted":  "2026-12-21"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43643",
+                     "title":  "[플러스자산운용]컴플라이언스팀 경력직 채용안내",
+                     "company":  "플러스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43643",
+                     "posted":  "2026-12-21"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43642",
@@ -208,38 +240,6 @@
                      "company":  "미래에셋증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43617",
                      "posted":  "2026-12-18"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43616",
-                     "title":  "[신한자산운용] 인프라운용본부 국내SOC투자팀 채용(과장급)",
-                     "company":  "신한자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43616",
-                     "posted":  "2026-12-18"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43615",
-                     "title":  "[KB증권] 정보보호부 경력직(연봉계약직) 채용(~12/28)",
-                     "company":  "KB증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43615",
-                     "posted":  "2026-12-18"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43614",
-                     "title":  "[IBK투자증권] ETF영업부(시스템) 채용 공고",
-                     "company":  "IBK투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43614",
-                     "posted":  "2026-12-17"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43613",
-                     "title":  "[삼성자산운용] 산재보험기금사업본부 산재기금위험관리팀 경력 채용 안내 (~12/27)",
-                     "company":  "삼성자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43613",
-                     "posted":  "2026-12-17"
                  }
              ]
 }
