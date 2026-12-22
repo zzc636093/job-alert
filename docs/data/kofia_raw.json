@@ -1,6 +1,14 @@
 {
-    "updated":  "2026-12-22T10:08:32+09:00",
+    "updated":  "2026-12-22T12:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43649",
+                     "title":  "[우리자산운용] 대체투자부문별 경력직 채용공고(~12/27)",
+                     "company":  "우리자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43649",
+                     "posted":  "2026-12-22"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43648",
@@ -31,14 +39,6 @@
                      "title":  "[유안타증권] 자금세탁방지팀 경력직원 채용(~1/11)",
                      "company":  "유안타증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43645",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43644",
-                     "title":  "삼성화재 연금가입자 고객관리를 위한 금융사 경력자·퇴직자 대상 RC(Risk Consultant) 초빙",
-                     "company":  "삼성화재해상보험",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43644",
                      "posted":  "2026-12-21"
                  },
                  {
