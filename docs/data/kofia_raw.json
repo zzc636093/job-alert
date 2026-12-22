@@ -1,10 +1,50 @@
 {
-    "updated":  "2026-12-22T14:08:32+09:00",
+    "updated":  "2026-12-22T16:08:33+09:00",
     "jobs":  [
                  {
                      "site":  "kofia",
+                     "id":  "43656",
+                     "title":  "[신한자산운용] 부동산구조화투자본부 부동산구조화투자팀 채용(차장급)",
+                     "company":  "신한자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43656",
+                     "posted":  "2026-12-22"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43655",
+                     "title":  "에프앤자산평가 평가사업본부(주식파생실) 인턴직원 채용(~27/01/03)",
+                     "company":  "에프앤자산평가",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43655",
+                     "posted":  "2026-12-22"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43654",
+                     "title":  "[신한펀드파트너스] 정규직 경력직(펀드회계_전주) 직원 채용(~12/23)",
+                     "company":  "신한펀드파트너스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43654",
+                     "posted":  "2026-12-22"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43653",
+                     "title":  "[한국펀드평가] 기관컨설팅1본부 신입/경력 직원 채용공고",
+                     "company":  "한국펀드평가",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43653",
+                     "posted":  "2026-12-22"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43652",
+                     "title":  "[신영증권] APEX패밀리오피스 및 WM 사업본부 경력직원 채용",
+                     "company":  "신영증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43652",
+                     "posted":  "2026-12-22"
+                 },
+                 {
+                     "site":  "kofia",
                      "id":  "43651",
-                     "title":  "[투자운용부문 운용역]시몬느자산운용 경력직 채용공고",
+                     "title":  "[시몬느자산운용]투자운용부문 운용역 경력직 채용공고",
                      "company":  "시몬느자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43651",
                      "posted":  "2026-12-22"
@@ -199,46 +239,6 @@
                      "title":  "[에셋플러스자산운용㈜] 영상 콘텐츠 제작 및 온라인 홍보채널 관리 경력 직원 채용",
                      "company":  "에셋플러스자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43626",
-                     "posted":  "2026-12-18"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43625",
-                     "title":  "[DB증권] 법무팀 경력직 변호사 모집",
-                     "company":  "DB증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43625",
-                     "posted":  "2026-12-18"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43624",
-                     "title":  "[한양증권] 채권파생시장부 영업직무 경력직 채용",
-                     "company":  "한양증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43624",
-                     "posted":  "2026-12-18"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43623",
-                     "title":  "[수정채용공고] 미래에셋증권 리서치센터 서무보조 AS(아르바이트)채용",
-                     "company":  "미래에셋증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43623",
-                     "posted":  "2026-12-18"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43622",
-                     "title":  "[브이아이자산운용] Quant운용팀 채용 공고",
-                     "company":  "브이아이자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43622",
-                     "posted":  "2026-12-18"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43621",
-                     "title":  "[에셋플러스자산운용㈜] 재무(회계) 및 기획 업무 담당자 (인사 총무 업무 포함)",
-                     "company":  "에셋플러스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43621",
                      "posted":  "2026-12-18"
                  }
              ]
