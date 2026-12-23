@@ -1,6 +1,46 @@
 {
-    "updated":  "2026-12-23T14:08:33+09:00",
+    "updated":  "2026-12-23T16:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43672",
+                     "title":  "[신한은행] 투자자산수탁부 국민연금공단 업무지원계약인력 채용",
+                     "company":  "신한은행",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43672",
+                     "posted":  "2026-12-23"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43671",
+                     "title":  "[현대차증권] 경인권역 지점업무/텔러 채용",
+                     "company":  "현대차증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43671",
+                     "posted":  "2026-12-23"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43670",
+                     "title":  "[KIS자산평가] 파생평가본부 TR실 파견직 채용 공고",
+                     "company":  "KIS자산평가",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43670",
+                     "posted":  "2026-12-23"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43669",
+                     "title":  "[제이알투자운용] 해외사업개발실 베트남 부동산 개발·운용 핵심 인재 채용",
+                     "company":  "제이알투자운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43669",
+                     "posted":  "2026-12-23"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43668",
+                     "title":  "[에프앤가이드] 각 부문 채용 공고",
+                     "company":  "에프앤가이드",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43668",
+                     "posted":  "2026-12-23"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43667",
@@ -199,46 +239,6 @@
                      "title":  "[신한자산운용] 사업개발팀 채용(팀장급)",
                      "company":  "신한자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43642",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43641",
-                     "title":  "[신한자산운용] 사업개발팀 애널리스트 채용(사원급)",
-                     "company":  "신한자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43641",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43640",
-                     "title":  "[NH-Amundi자산운용] 경영관리부문 경영지원실 계약직 채용공고",
-                     "company":  "엔에이치아문디자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43640",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43639",
-                     "title":  "[신한자산운용] 사업개발팀 채용(인턴)",
-                     "company":  "신한자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43639",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43638",
-                     "title":  "[보고펀드자산운용]글로벌대체투자부문 인턴 채용 공고",
-                     "company":  "보고펀드자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43638",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43637",
-                     "title":  "[하나증권] Night Desk(WM/S\u0026T) 경력직 인재 채용",
-                     "company":  "하나증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43637",
                      "posted":  "2026-12-21"
                  }
              ]
