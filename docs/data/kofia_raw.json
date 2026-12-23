@@ -1,6 +1,38 @@
 {
-    "updated":  "2026-12-22T20:08:33+09:00",
+    "updated":  "2026-12-23T10:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43663",
+                     "title":  "[코레이트자산운용] 준법감시본부 경력직 채용 (차장급)",
+                     "company":  "코레이트자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43663",
+                     "posted":  "2026-12-23"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43662",
+                     "title":  "[코레이트자산운용] 준법감시본부 사내변호사 채용 (과장급)",
+                     "company":  "코레이트자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43662",
+                     "posted":  "2026-12-23"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43661",
+                     "title":  "[IBK투자증권] PB 경력직 채용공고(상시)",
+                     "company":  "IBK투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43661",
+                     "posted":  "2026-12-23"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43660",
+                     "title":  "[IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
+                     "company":  "IBK투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43660",
+                     "posted":  "2026-12-23"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43659",
@@ -208,38 +240,6 @@
                      "company":  "비엔케이투자증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43633",
                      "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43632",
-                     "title":  "[가디언자산운용] 마케팅직무 경력직(과장~이사급) 채용",
-                     "company":  "가디언자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43632",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43631",
-                     "title":  "[가디언자산운용] 운용지원직무 신입 및 경력직 채용",
-                     "company":  "가디언자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43631",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43630",
-                     "title":  "[리딩투자증권] IB/CIB 부문 경력직(팀장급) 채용",
-                     "company":  "리딩투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43630",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43629",
-                     "title":  "[신한은행] 퇴직연금솔루션부 업무지원계약인력 채용",
-                     "company":  "신한은행",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43629",
-                     "posted":  "2026-12-18"
                  }
              ]
 }
