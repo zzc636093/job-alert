@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-23T18:08:33+09:00",
+    "updated":  "2026-12-23T20:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43681",
+                     "title":  "[토스증권] 해외 주식 운영 담당자 (데스크) 채용",
+                     "company":  "토스증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43681",
+                     "posted":  "2026-12-23"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43680",
+                     "title":  "[토스증권] 컴플라이언스 담당자 (사전검토, 모니터링) 채용",
+                     "company":  "토스증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43680",
+                     "posted":  "2026-12-23"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43679",
@@ -223,22 +239,6 @@
                      "title":  "[시몬느자산운용]투자운용부문 운용역 경력직 채용공고",
                      "company":  "시몬느자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43651",
-                     "posted":  "2026-12-22"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43650",
-                     "title":  "[라이언자산운용] 대체투자본부 신입/경력 채용 공고",
-                     "company":  "라이언자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43650",
-                     "posted":  "2026-12-22"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43649",
-                     "title":  "[우리자산운용] 대체투자부문별 경력직 채용공고(~12/27)",
-                     "company":  "우리자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43649",
                      "posted":  "2026-12-22"
                  }
              ]
