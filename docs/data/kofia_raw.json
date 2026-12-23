@@ -1,6 +1,14 @@
 {
-    "updated":  "2026-12-23T20:08:32+09:00",
+    "updated":  "2026-12-24T08:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43682",
+                     "title":  "[현대자산운용] 대체투자본부 인프라팀 채용",
+                     "company":  "현대자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43682",
+                     "posted":  "2026-12-24"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43681",
@@ -231,14 +239,6 @@
                      "title":  "[신영증권] APEX패밀리오피스 및 WM 사업본부 경력직원 채용",
                      "company":  "신영증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43652",
-                     "posted":  "2026-12-22"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43651",
-                     "title":  "[시몬느자산운용]투자운용부문 운용역 경력직 채용공고",
-                     "company":  "시몬느자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43651",
                      "posted":  "2026-12-22"
                  }
              ]
