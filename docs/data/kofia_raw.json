@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-23T10:08:34+09:00",
+    "updated":  "2026-12-23T12:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43665",
+                     "title":  "[리판자산운용] 투자운용본부 신입/경력 직원 채용 (~2027.01.20)",
+                     "company":  "리판자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43665",
+                     "posted":  "2026-12-23"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43664",
+                     "title":  "[와이드크릭자산운용] 투자운용부문 PM\u0026IR팀 전환형인턴 채용공고 (~12/31)",
+                     "company":  "와이드크릭자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664",
+                     "posted":  "2026-12-23"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43663",
@@ -223,22 +239,6 @@
                      "title":  "[피앤케이자산운용] 주택매입금융본부 차장, 과장급 채용 공고",
                      "company":  "피앤케이자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43635",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43634",
-                     "title":  "[케이클라비스자산운용] 경영관리본부 신탁회계 육아휴직 대체인력(계약직) 채용공고",
-                     "company":  "케이클라비스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43634",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43633",
-                     "title":  "[BNK투자증권] IT솔루션부 경력직원 채용 (~1/10)",
-                     "company":  "비엔케이투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43633",
                      "posted":  "2026-12-21"
                  }
              ]
