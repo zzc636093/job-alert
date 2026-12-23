@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-23T12:08:33+09:00",
+    "updated":  "2026-12-23T14:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43667",
+                     "title":  "삼성화재 연금·은퇴자산 관리 전문 컨설턴트 모집 (금융권 경력자 우대)",
+                     "company":  "삼성화재해상보험",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43667",
+                     "posted":  "2026-12-23"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43666",
+                     "title":  "[한화투자증권] 연급기획팀 퇴직연금 RK 및 운영 경력 채용",
+                     "company":  "한화투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43666",
+                     "posted":  "2026-12-23"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43665",
@@ -223,22 +239,6 @@
                      "title":  "[하나증권] Night Desk(WM/S\u0026T) 경력직 인재 채용",
                      "company":  "하나증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43637",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43636",
-                     "title":  "[에프앤자산평가]금융공학실 경력직 채용(채용시 마감)",
-                     "company":  "에프앤자산평가",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43636",
-                     "posted":  "2026-12-21"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43635",
-                     "title":  "[피앤케이자산운용] 주택매입금융본부 차장, 과장급 채용 공고",
-                     "company":  "피앤케이자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43635",
                      "posted":  "2026-12-21"
                  }
              ]
