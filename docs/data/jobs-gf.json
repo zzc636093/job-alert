@@ -14,7 +14,7 @@
    ],
    "key": "kofia:43696",
    "first_seen": "2026-12-24T18:09:09+09:00",
-   "last_seen": "2026-12-25T07:58:15+09:00"
+   "last_seen": "2026-12-25T08:52:00+09:00"
   },
   {
    "site": "saramin",
@@ -30,7 +30,7 @@
    ],
    "key": "saramin:55922695",
    "first_seen": "2026-12-24T12:33:07+09:00",
-   "last_seen": "2026-12-24T23:15:28+09:00"
+   "last_seen": "2026-12-25T08:52:00+09:00"
   },
   {
    "site": "jobkorea",
@@ -46,7 +46,7 @@
    ],
    "key": "jobkorea:50587410",
    "first_seen": "2026-12-23T12:08:51+09:00",
-   "last_seen": "2026-12-25T07:58:15+09:00"
+   "last_seen": "2026-12-25T08:52:00+09:00"
   },
   {
    "site": "kofia",
@@ -128,7 +128,7 @@
    ],
    "key": "saramin:55900899",
    "first_seen": "2026-12-22T08:50:13+09:00",
-   "last_seen": "2026-12-25T00:59:20+09:00"
+   "last_seen": "2026-12-25T08:52:00+09:00"
   },
   {
    "site": "jobkorea",
@@ -144,7 +144,7 @@
    ],
    "key": "jobkorea:50578529",
    "first_seen": "2026-12-22T08:50:13+09:00",
-   "last_seen": "2026-12-25T07:58:15+09:00"
+   "last_seen": "2026-12-25T08:52:00+09:00"
   },
   {
    "site": "kofia",
@@ -225,7 +225,7 @@
    ],
    "key": "saramin:55878337",
    "first_seen": "2026-12-18T17:30:38+09:00",
-   "last_seen": "2026-12-25T00:59:20+09:00"
+   "last_seen": "2026-12-25T08:52:00+09:00"
   },
   {
    "site": "kofia",
@@ -593,7 +593,7 @@
    ],
    "key": "jobkorea:50535433",
    "first_seen": "2026-12-14T15:08:23+09:00",
-   "last_seen": "2026-12-25T07:58:15+09:00"
+   "last_seen": "2026-12-25T08:52:00+09:00"
   },
   {
    "site": "saramin",
@@ -1707,7 +1707,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-25T07:58:15+09:00",
+ "updated": "2026-12-25T08:52:00+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -1718,9 +1718,8 @@
  ],
  "sources": {
   "saramin": {
-   "ok": false,
-   "count": 0,
-   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
+   "ok": true,
+   "count": 623
   },
   "jobkorea": {
    "ok": true,
