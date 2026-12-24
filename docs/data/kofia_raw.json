@@ -1,6 +1,38 @@
 {
-    "updated":  "2026-12-24T14:08:33+09:00",
+    "updated":  "2026-12-24T16:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43695",
+                     "title":  "[NH-Amundi자산운용] ETF투자부문 ETF운용팀 경력직원 채용공고",
+                     "company":  "엔에이치아문디자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43695",
+                     "posted":  "2026-12-24"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43694",
+                     "title":  "[헤리티지자산운용] 사내변호사 경력직 채용",
+                     "company":  "헤리티지자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43694",
+                     "posted":  "2026-12-24"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43693",
+                     "title":  "[헤리티지자산운용] 부동산PF부문 경력직 채용공고(과장급)",
+                     "company":  "헤리티지자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43693",
+                     "posted":  "2026-12-24"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43692",
+                     "title":  "[흥국자산운용] LDI대체투자본부 경력직 채용공고",
+                     "company":  "흥국자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43692",
+                     "posted":  "2026-12-24"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43691",
@@ -207,38 +239,6 @@
                      "title":  "[리판자산운용] 투자운용본부 신입/경력 직원 채용 (~2027.01.20)",
                      "company":  "리판자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43665",
-                     "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43664",
-                     "title":  "[와이드크릭자산운용] 투자운용부문 PM\u0026IR팀 전환형인턴 채용공고 (~12/31)",
-                     "company":  "와이드크릭자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43664",
-                     "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43663",
-                     "title":  "[코레이트자산운용] 준법감시본부 경력직 채용 (차장급)",
-                     "company":  "코레이트자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43663",
-                     "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43662",
-                     "title":  "[코레이트자산운용] 준법감시본부 사내변호사 채용 (과장급)",
-                     "company":  "코레이트자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43662",
-                     "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43661",
-                     "title":  "[IBK투자증권] PB 경력직 채용공고(상시)",
-                     "company":  "IBK투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43661",
                      "posted":  "2026-12-23"
                  }
              ]
