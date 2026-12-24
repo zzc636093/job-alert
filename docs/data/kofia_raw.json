@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-24T08:08:32+09:00",
+    "updated":  "2026-12-24T10:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43685",
+                     "title":  "[오스카자산운용] 투자운용본부 펀트 설정 및 운용 담당 경력직 (과/차장급) 채용",
+                     "company":  "오스카자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43685",
+                     "posted":  "2026-12-24"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43684",
+                     "title":  "[케이펙스자산운용] 투자운용본부 펀드투자·운용 담당 경력직(대리급) 채용 공고",
+                     "company":  "케이펙스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43684",
+                     "posted":  "2026-12-24"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43683",
+                     "title":  "[DB증권] PF부문 투자금융3팀 경력 1명 (대리~과장)",
+                     "company":  "DB증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43683",
+                     "posted":  "2026-12-24"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43682",
@@ -123,14 +147,6 @@
                  },
                  {
                      "site":  "kofia",
-                     "id":  "43667",
-                     "title":  "삼성화재 연금·은퇴자산 관리 전문 컨설턴트 모집 (금융권 경력자 우대)",
-                     "company":  "삼성화재해상보험",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43667",
-                     "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
                      "id":  "43666",
                      "title":  "[한화투자증권] 연급기획팀 퇴직연금 RK 및 운영 경력 채용",
                      "company":  "한화투자증권",
@@ -223,22 +239,6 @@
                      "title":  "[신한펀드파트너스] 정규직 경력직(펀드회계_전주) 직원 채용(~12/23)",
                      "company":  "신한펀드파트너스",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43654",
-                     "posted":  "2026-12-22"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43653",
-                     "title":  "[한국펀드평가] 기관컨설팅1본부 신입/경력 직원 채용공고",
-                     "company":  "한국펀드평가",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43653",
-                     "posted":  "2026-12-22"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43652",
-                     "title":  "[신영증권] APEX패밀리오피스 및 WM 사업본부 경력직원 채용",
-                     "company":  "신영증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43652",
                      "posted":  "2026-12-22"
                  }
              ]
