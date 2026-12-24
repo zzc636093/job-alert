@@ -1,6 +1,38 @@
 {
-    "updated":  "2026-12-24T12:08:33+09:00",
+    "updated":  "2026-12-24T14:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43691",
+                     "title":  "미래에셋증권 리서치센터 RA AS채용(국내.글로벌 제약바이오 총 1명)",
+                     "company":  "미래에셋증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43691",
+                     "posted":  "2026-12-24"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43690",
+                     "title":  "[케이알투자증권] 채권부문 전략금융본부 인턴(채권세틀업무) 채용",
+                     "company":  "KR투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43690",
+                     "posted":  "2026-12-24"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43689",
+                     "title":  "[한화투자증권] IT지원팀 클라우드 운영 경력 채용",
+                     "company":  "한화투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43689",
+                     "posted":  "2026-12-24"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43688",
+                     "title":  "[한화투자증권] IT지원팀 클라우드 TA(TechnicalArchitect) 경력 채용",
+                     "company":  "한화투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43688",
+                     "posted":  "2026-12-24"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43687",
@@ -208,38 +240,6 @@
                      "company":  "IBK투자증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43661",
                      "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43660",
-                     "title":  "[IBK투자증권] 자산관리영업본부(PB-청주) 채용 공고",
-                     "company":  "IBK투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43660",
-                     "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43659",
-                     "title":  "[현대차증권] 마케팅팀 콘텐츠 제작 아르바이트 채용",
-                     "company":  "현대차증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43659",
-                     "posted":  "2026-12-22"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43658",
-                     "title":  "[부국증권] 금융솔루션부문 신입직원 채용 공고",
-                     "company":  "부국증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43658",
-                     "posted":  "2026-12-22"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43656",
-                     "title":  "[신한자산운용] 부동산구조화투자본부 부동산구조화투자팀 채용(차장급)",
-                     "company":  "신한자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43656",
-                     "posted":  "2026-12-22"
                  }
              ]
 }
