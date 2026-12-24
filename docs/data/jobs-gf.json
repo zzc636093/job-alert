@@ -31,7 +31,7 @@
    ],
    "key": "kofia:43659",
    "first_seen": "2026-12-22T20:08:53+09:00",
-   "last_seen": "2026-12-24T10:21:00+09:00"
+   "last_seen": "2026-12-24T11:32:18+09:00"
   },
   {
    "site": "saramin",
@@ -96,7 +96,7 @@
    ],
    "key": "saramin:55900899",
    "first_seen": "2026-12-22T08:50:13+09:00",
-   "last_seen": "2026-12-24T10:08:50+09:00"
+   "last_seen": "2026-12-24T11:32:18+09:00"
   },
   {
    "site": "jobkorea",
@@ -193,7 +193,7 @@
    ],
    "key": "saramin:55878337",
    "first_seen": "2026-12-18T17:30:38+09:00",
-   "last_seen": "2026-12-24T10:08:50+09:00"
+   "last_seen": "2026-12-24T11:32:18+09:00"
   },
   {
    "site": "kofia",
@@ -1675,7 +1675,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-24T10:21:00+09:00",
+ "updated": "2026-12-24T11:32:18+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -1686,13 +1686,13 @@
  ],
  "sources": {
   "saramin": {
-   "ok": false,
-   "count": 0,
-   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
+   "ok": true,
+   "count": 658
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
