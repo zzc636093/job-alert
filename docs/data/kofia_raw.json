@@ -1,6 +1,14 @@
 {
-    "updated":  "2026-12-24T18:08:33+09:00",
+    "updated":  "2026-12-24T20:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43697",
+                     "title":  "[삼성자산운용] PD투자본부 대체펀드관리 계약직 채용 안내 (~1/10)",
+                     "company":  "삼성자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43697",
+                     "posted":  "2026-12-24"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43696",
@@ -231,14 +239,6 @@
                      "title":  "[에프앤가이드] 각 부문 채용 공고",
                      "company":  "에프앤가이드",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43668",
-                     "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43666",
-                     "title":  "[한화투자증권] 연급기획팀 퇴직연금 RK 및 운영 경력 채용",
-                     "company":  "한화투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43666",
                      "posted":  "2026-12-23"
                  }
              ]
