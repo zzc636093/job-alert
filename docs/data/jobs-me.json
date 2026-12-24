@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:08:50+09:00",
+ "updated": "2026-12-24T14:34:45+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -9,8 +9,9 @@
  ],
  "sources": {
   "saramin": {
-   "ok": true,
-   "count": 658
+   "ok": false,
+   "count": 0,
+   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
   },
   "jobkorea": {
    "ok": true,
@@ -53,7 +54,7 @@
    ],
    "key": "kofia:43690",
    "first_seen": "2026-12-24T14:08:50+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "jobkorea",
@@ -69,7 +70,7 @@
    ],
    "key": "jobkorea:50594780",
    "first_seen": "2026-12-24T14:08:50+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "saramin",
@@ -101,7 +102,7 @@
    ],
    "key": "kofia:43687",
    "first_seen": "2026-12-24T12:08:51+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "kofia",
@@ -117,7 +118,7 @@
    ],
    "key": "kofia:43686",
    "first_seen": "2026-12-24T12:08:51+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "saramin",
@@ -197,7 +198,7 @@
    ],
    "key": "kofia:43685",
    "first_seen": "2026-12-24T10:08:50+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "kofia",
@@ -213,7 +214,7 @@
    ],
    "key": "kofia:43684",
    "first_seen": "2026-12-24T10:08:50+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "jobkorea",
@@ -245,7 +246,7 @@
    ],
    "key": "jobkorea:50592099",
    "first_seen": "2026-12-24T10:08:50+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "kofia",
@@ -261,7 +262,7 @@
    ],
    "key": "kofia:43682",
    "first_seen": "2026-12-24T08:09:03+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "jobkorea",
@@ -294,7 +295,7 @@
    ],
    "key": "kofia:43679",
    "first_seen": "2026-12-23T18:08:50+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "kofia",
@@ -310,7 +311,7 @@
    ],
    "key": "kofia:43676",
    "first_seen": "2026-12-23T18:08:50+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "kofia",
@@ -326,7 +327,7 @@
    ],
    "key": "kofia:43675",
    "first_seen": "2026-12-23T18:08:50+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "saramin",
@@ -422,7 +423,7 @@
    ],
    "key": "kofia:43665",
    "first_seen": "2026-12-23T12:08:51+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "kofia",
@@ -438,7 +439,7 @@
    ],
    "key": "kofia:43664",
    "first_seen": "2026-12-23T12:08:51+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "jobkorea",
@@ -518,7 +519,7 @@
    ],
    "key": "kofia:43663",
    "first_seen": "2026-12-23T10:08:50+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "kofia",
@@ -534,7 +535,7 @@
    ],
    "key": "kofia:43662",
    "first_seen": "2026-12-23T10:08:50+09:00",
-   "last_seen": "2026-12-24T14:08:50+09:00"
+   "last_seen": "2026-12-24T14:34:45+09:00"
   },
   {
    "site": "saramin",
