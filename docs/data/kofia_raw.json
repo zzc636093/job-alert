@@ -1,6 +1,14 @@
 {
-    "updated":  "2026-12-28T08:08:33+09:00",
+    "updated":  "2026-12-28T10:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43698",
+                     "title":  "[키움증권] S\u0026T Market부문 FX팀(FX 및 채권운용) 경력직 채용 공고 (~1/15)",
+                     "company":  "키움증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43698",
+                     "posted":  "2026-12-28"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43697",
@@ -231,14 +239,6 @@
                      "title":  "[제이알투자운용] 해외사업개발실 베트남 부동산 개발·운용 핵심 인재 채용",
                      "company":  "제이알투자운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43669",
-                     "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43668",
-                     "title":  "[에프앤가이드] 각 부문 채용 공고",
-                     "company":  "에프앤가이드",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43668",
                      "posted":  "2026-12-23"
                  }
              ]
