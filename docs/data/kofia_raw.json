@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-28T10:08:32+09:00",
+    "updated":  "2026-12-28T12:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43701",
+                     "title":  "[서스틴베스트] 스튜어드십팀 팀장급 연구원 채용",
+                     "company":  "서스틴베스트",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43701",
+                     "posted":  "2026-12-28"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43700",
+                     "title":  "[파인밸류자산운용] 준법감시인 채용공고",
+                     "company":  "파인밸류자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43700",
+                     "posted":  "2026-12-28"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43699",
+                     "title":  "[이지스자산운용] 증권부문 헤지펀드운용2파트 파트장 모집",
+                     "company":  "이지스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43699",
+                     "posted":  "2026-12-28"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43698",
@@ -215,30 +239,6 @@
                      "title":  "[신한은행] 투자자산수탁부 국민연금공단 업무지원계약인력 채용",
                      "company":  "신한은행",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43672",
-                     "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43671",
-                     "title":  "[현대차증권] 경인권역 지점업무/텔러 채용",
-                     "company":  "현대차증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43671",
-                     "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43670",
-                     "title":  "[KIS자산평가] 파생평가본부 TR실 파견직 채용 공고",
-                     "company":  "KIS자산평가",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43670",
-                     "posted":  "2026-12-23"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43669",
-                     "title":  "[제이알투자운용] 해외사업개발실 베트남 부동산 개발·운용 핵심 인재 채용",
-                     "company":  "제이알투자운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43669",
                      "posted":  "2026-12-23"
                  }
              ]
