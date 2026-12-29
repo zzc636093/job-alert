@@ -1,6 +1,46 @@
 {
-    "updated":  "2026-12-29T16:08:34+09:00",
+    "updated":  "2026-12-29T18:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43730",
+                     "title":  "[부국증권] 2027년 비서 경력직 채용 공고",
+                     "company":  "부국증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43730",
+                     "posted":  "2026-12-29"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43729",
+                     "title":  "[토스증권] 자문 상품 운영 Manager (Wrap 운영)",
+                     "company":  "토스증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43729",
+                     "posted":  "2026-12-29"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43728",
+                     "title":  "[한국투자신탁운용]디지털전략본부(인프라/보안) 경력직원 채용공고(~27/01/10)",
+                     "company":  "한국투자신탁운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43728",
+                     "posted":  "2026-12-29"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43727",
+                     "title":  "[토스증권] Customer Protection Manager (사전협의/투자광고)",
+                     "company":  "토스증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43727",
+                     "posted":  "2026-12-29"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43726",
+                     "title":  "[플루투스자산운용] 부동산, 기업금융 부문 경력직 채용 공고 (~채용시까지)",
+                     "company":  "플루투스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43726",
+                     "posted":  "2026-12-29"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43725",
@@ -200,46 +240,6 @@
                      "company":  "서스틴베스트",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43701",
                      "posted":  "2026-12-28"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43700",
-                     "title":  "[파인밸류자산운용] 준법감시인 채용공고",
-                     "company":  "파인밸류자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43700",
-                     "posted":  "2026-12-28"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43699",
-                     "title":  "[이지스자산운용] 증권부문 헤지펀드운용2파트 파트장 모집",
-                     "company":  "이지스자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43699",
-                     "posted":  "2026-12-28"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43698",
-                     "title":  "[키움증권] S\u0026T Market부문 FX팀(FX 및 채권운용) 경력직 채용 공고 (~1/15)",
-                     "company":  "키움증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43698",
-                     "posted":  "2026-12-28"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43697",
-                     "title":  "[삼성자산운용] PD투자본부 대체펀드관리 계약직 채용 안내 (~1/10)",
-                     "company":  "삼성자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43697",
-                     "posted":  "2026-12-24"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43696",
-                     "title":  "[NH-Amundi자산운용] 마케팅부문 WM연금마케팅본부 경력직원 채용공고",
-                     "company":  "엔에이치아문디자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43696",
-                     "posted":  "2026-12-24"
                  }
              ]
 }
