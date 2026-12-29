@@ -1,6 +1,14 @@
 {
-    "updated":  "2026-12-28T22:08:33+09:00",
+    "updated":  "2026-12-29T10:08:34+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43718",
+                     "title":  "[브이아이자산운용] Quant운용팀 채용 공고",
+                     "company":  "브이아이자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43718",
+                     "posted":  "2026-12-29"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43717",
@@ -231,14 +239,6 @@
                      "title":  "[한화투자증권] IT지원팀 클라우드 운영 경력 채용",
                      "company":  "한화투자증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43689",
-                     "posted":  "2026-12-24"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43688",
-                     "title":  "[한화투자증권] IT지원팀 클라우드 TA(TechnicalArchitect) 경력 채용",
-                     "company":  "한화투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43688",
                      "posted":  "2026-12-24"
                  }
              ]
