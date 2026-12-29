@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-29T10:08:34+09:00",
+    "updated":  "2026-12-29T12:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43721",
+                     "title":  "[캡스톤자산운용] 포트폴리오전략본부 경력직 채용공고 (연장, ~27/01/08)",
+                     "company":  "캡스톤자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43721",
+                     "posted":  "2026-12-29"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43720",
+                     "title":  "[한국투자증권] 리서치본부 인턴 모집 공고",
+                     "company":  "한국투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43720",
+                     "posted":  "2026-12-29"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43719",
+                     "title":  "[케이펙스자산운용] 투자운용본부 펀드투자 운용담당 인턴 채용공고",
+                     "company":  "케이펙스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43719",
+                     "posted":  "2026-12-29"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43718",
@@ -215,30 +239,6 @@
                      "title":  "[흥국자산운용] LDI대체투자본부 경력직 채용공고",
                      "company":  "흥국자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43692",
-                     "posted":  "2026-12-24"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43691",
-                     "title":  "미래에셋증권 리서치센터 RA AS채용(국내.글로벌 제약바이오 총 1명)",
-                     "company":  "미래에셋증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43691",
-                     "posted":  "2026-12-24"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43690",
-                     "title":  "[케이알투자증권] 채권부문 전략금융본부 인턴(채권세틀업무) 채용",
-                     "company":  "KR투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43690",
-                     "posted":  "2026-12-24"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43689",
-                     "title":  "[한화투자증권] IT지원팀 클라우드 운영 경력 채용",
-                     "company":  "한화투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43689",
                      "posted":  "2026-12-24"
                  }
              ]
