@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-30T16:08:34+09:00",
+    "updated":  "2026-12-30T18:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43743",
+                     "title":  "[현대차증권] 디지털 서비스 기획 및 전략(경력) 담당자",
+                     "company":  "현대차증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43743",
+                     "posted":  "2026-12-30"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43742",
+                     "title":  "[핀시커자산운용] 증권운용역 경력직 채용",
+                     "company":  "금융투자협회",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43742",
+                     "posted":  "2026-12-30"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43741",
+                     "title":  "[피데스자산운용] 투자운용본부(마케팅인력) 채용(채용연계형인턴)",
+                     "company":  "피데스자산운용",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43741",
+                     "posted":  "2026-12-30"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43740",
@@ -215,30 +239,6 @@
                      "title":  "[한양증권] FI전략센터 영업직무 및 세틀직원 채용 공고",
                      "company":  "한양증권",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43714",
-                     "posted":  "2026-12-28"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43713",
-                     "title":  "[유안타증권] 신탁솔루션팀 신입/경력직원 채용(~1/12)",
-                     "company":  "유안타증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43713",
-                     "posted":  "2026-12-28"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43712",
-                     "title":  "퍼시픽자산운용(운용본부 펀드회계팀)채용 공고의 건",
-                     "company":  "퍼시픽자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43712",
-                     "posted":  "2026-12-28"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43711",
-                     "title":  "퍼시픽자산운용(투자2본부 2팀) 채용공고",
-                     "company":  "퍼시픽자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43711",
                      "posted":  "2026-12-28"
                  }
              ]
