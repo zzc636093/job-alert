@@ -1,6 +1,23 @@
 {
  "jobs": [
   {
+   "site": "jobkorea",
+   "id": "50616931",
+   "title": "(주)피에프프로덕션 SNS 콘텐츠마케터 팀장급 (카드뉴스/매거진/숏폼) 채용",
+   "company": "피에프컴퍼니(PF COMPANY)",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50616931",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 영등포구 · 광고·홍보·전시, 퍼포먼스마케터, 온라인마케터, 콘텐츠마케터 · 즉시 지원",
+   "keywords": [
+    "마케터",
+    "콘텐츠"
+   ],
+   "key": "jobkorea:50616931",
+   "first_seen": "2026-12-30T11:31:50+09:00",
+   "last_seen": "2026-12-30T11:31:50+09:00"
+  },
+  {
    "site": "kofia",
    "id": "43717",
    "title": "[교보자산운용] 연금WM 디지털마케팅(사원~대리급) 채용공고 (~1/3)",
@@ -14,7 +31,7 @@
    ],
    "key": "kofia:43717",
    "first_seen": "2026-12-28T22:08:52+09:00",
-   "last_seen": "2026-12-30T10:19:00+09:00"
+   "last_seen": "2026-12-30T11:31:50+09:00"
   },
   {
    "site": "kofia",
@@ -30,7 +47,7 @@
    ],
    "key": "kofia:43704",
    "first_seen": "2026-12-28T16:08:52+09:00",
-   "last_seen": "2026-12-30T10:19:00+09:00"
+   "last_seen": "2026-12-30T11:31:50+09:00"
   },
   {
    "site": "jobkorea",
@@ -46,7 +63,7 @@
    ],
    "key": "jobkorea:50606055",
    "first_seen": "2026-12-28T15:13:13+09:00",
-   "last_seen": "2026-12-30T10:19:00+09:00"
+   "last_seen": "2026-12-30T11:31:50+09:00"
   },
   {
    "site": "kofia",
@@ -62,7 +79,7 @@
    ],
    "key": "kofia:43702",
    "first_seen": "2026-12-28T14:08:51+09:00",
-   "last_seen": "2026-12-30T10:19:00+09:00"
+   "last_seen": "2026-12-30T11:31:50+09:00"
   },
   {
    "site": "jobkorea",
@@ -94,7 +111,7 @@
    ],
    "key": "jobkorea:50601256",
    "first_seen": "2026-12-28T08:08:48+09:00",
-   "last_seen": "2026-12-30T10:19:00+09:00"
+   "last_seen": "2026-12-30T11:31:50+09:00"
   },
   {
    "site": "saramin",
@@ -240,7 +257,7 @@
    ],
    "key": "saramin:55900899",
    "first_seen": "2026-12-22T08:50:13+09:00",
-   "last_seen": "2026-12-30T10:08:50+09:00"
+   "last_seen": "2026-12-30T11:31:50+09:00"
   },
   {
    "site": "jobkorea",
@@ -256,7 +273,7 @@
    ],
    "key": "jobkorea:50578529",
    "first_seen": "2026-12-22T08:50:13+09:00",
-   "last_seen": "2026-12-30T10:19:00+09:00"
+   "last_seen": "2026-12-30T11:31:50+09:00"
   },
   {
    "site": "kofia",
@@ -705,7 +722,7 @@
    ],
    "key": "jobkorea:50535433",
    "first_seen": "2026-12-14T15:08:23+09:00",
-   "last_seen": "2026-12-30T10:19:00+09:00"
+   "last_seen": "2026-12-30T11:31:50+09:00"
   },
   {
    "site": "saramin",
@@ -1819,7 +1836,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-30T10:19:00+09:00",
+ "updated": "2026-12-30T11:31:50+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -1830,9 +1847,8 @@
  ],
  "sources": {
   "saramin": {
-   "ok": false,
-   "count": 0,
-   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
+   "ok": true,
+   "count": 657
   },
   "jobkorea": {
    "ok": true,
