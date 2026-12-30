@@ -1,6 +1,30 @@
 {
-    "updated":  "2026-12-30T18:08:33+09:00",
+    "updated":  "2026-12-30T20:08:33+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43746",
+                     "title":  "[우리펀드서비스] 신입 및 경력사원 채용[펀드회계/IT/경영기획/준법지원](~1/13)",
+                     "company":  "우리펀드서비스",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43746",
+                     "posted":  "2026-12-30"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43745",
+                     "title":  "[우리투자증권] 디지털사업본부 디지털채널개발부 경력직 채용(WTS/홈페이지)",
+                     "company":  "우리투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43745",
+                     "posted":  "2026-12-30"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43744",
+                     "title":  "[우리투자증권] 디지털사업본부 디지털채널개발부 경력직 채용(MTS)",
+                     "company":  "우리투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43744",
+                     "posted":  "2026-12-30"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43743",
@@ -215,30 +239,6 @@
                      "title":  "[교보자산운용] 연금WM 디지털마케팅(사원~대리급) 채용공고 (~1/3)",
                      "company":  "교보자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43717",
-                     "posted":  "2026-12-28"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43716",
-                     "title":  "[하나자산운용] 펀드오퍼레이션(운용지원) 채용 (인턴, 육아휴직 대체)",
-                     "company":  "하나자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43716",
-                     "posted":  "2026-12-28"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43715",
-                     "title":  "PIB부(부서장) 채용 공고",
-                     "company":  "IBK투자증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43715",
-                     "posted":  "2026-12-28"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43714",
-                     "title":  "[한양증권] FI전략센터 영업직무 및 세틀직원 채용 공고",
-                     "company":  "한양증권",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43714",
                      "posted":  "2026-12-28"
                  }
              ]
