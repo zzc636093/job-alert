@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:55:53+09:00",
+ "updated": "2027-01-01T06:25:36+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -10,12 +10,11 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 622
+   "count": 656
   },
   "jobkorea": {
-   "ok": false,
-   "count": 0,
-   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
+   "ok": true,
+   "count": 340
   },
   "kofia": {
    "ok": true,
@@ -24,6 +23,86 @@
   }
  },
  "jobs": [
+  {
+   "site": "jobkorea",
+   "id": "50626476",
+   "title": "고려신용정보(주) 종로영업지점 채권수임영업 관리사 모집",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50626476",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 종로구 · 캐피탈·대출, 서비스영업, 금융영업, 법인영업 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50626476",
+   "first_seen": "2027-01-01T06:25:36+09:00",
+   "last_seen": "2027-01-01T06:25:36+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50626409",
+   "title": "고려신용정보(주) 금융자산부문 채권지원매니저 계약직.",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50626409",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서초구 · 캐피탈·대출, 금융사무, 심사 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50626409",
+   "first_seen": "2027-01-01T06:25:36+09:00",
+   "last_seen": "2027-01-01T06:25:36+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50626386",
+   "title": "고려신용정보(주) 금융자산부문 채권지원파트장 계약직.",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50626386",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서초구 · 캐피탈·대출, 금융사무, 심사 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50626386",
+   "first_seen": "2027-01-01T06:25:36+09:00",
+   "last_seen": "2027-01-01T06:25:36+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50626352",
+   "title": "고려신용정보(주) IT협력실 웹개발자(재무/회계, 금융채권) 정규직.",
+   "company": "고려신용정보㈜",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50626352",
+   "posted": "",
+   "deadline": "",
+   "meta": "서울 서초구 · 은행·금융, 웹기획 · 즉시 지원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50626352",
+   "first_seen": "2027-01-01T06:25:36+09:00",
+   "last_seen": "2027-01-01T06:25:36+09:00"
+  },
+  {
+   "site": "jobkorea",
+   "id": "50625712",
+   "title": "[아웃바운드/대구/반월당역/채권/단기미납]신한카드 단기 미납 관련 상담원",
+   "company": "㈜티오에스코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50625712",
+   "posted": "",
+   "deadline": "",
+   "meta": "대구 중구 · 콜센터·아웃소싱·기타, 사무보조, 인바운드상담원, 아웃바운드상담원 · 월급 260~300만원",
+   "keywords": [
+    "채권"
+   ],
+   "key": "jobkorea:50625712",
+   "first_seen": "2027-01-01T06:25:36+09:00",
+   "last_seen": "2027-01-01T06:25:36+09:00"
+  },
   {
    "site": "saramin",
    "id": "55974084",
@@ -38,7 +117,7 @@
    ],
    "key": "saramin:55974084",
    "first_seen": "2026-12-31T15:31:03+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "saramin",
@@ -54,7 +133,7 @@
    ],
    "key": "saramin:55973009",
    "first_seen": "2026-12-31T15:31:03+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "jobkorea",
@@ -151,7 +230,7 @@
    ],
    "key": "kofia:43742",
    "first_seen": "2026-12-30T18:08:52+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "kofia",
@@ -167,7 +246,7 @@
    ],
    "key": "kofia:43741",
    "first_seen": "2026-12-30T18:08:52+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "jobkorea",
@@ -359,7 +438,7 @@
    ],
    "key": "kofia:43740",
    "first_seen": "2026-12-30T16:08:52+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "kofia",
@@ -375,7 +454,7 @@
    ],
    "key": "kofia:43739",
    "first_seen": "2026-12-30T16:08:52+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "kofia",
@@ -391,7 +470,7 @@
    ],
    "key": "kofia:43737",
    "first_seen": "2026-12-30T16:08:52+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "jobkorea",
@@ -407,7 +486,7 @@
    ],
    "key": "jobkorea:50618639",
    "first_seen": "2026-12-30T16:08:52+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "jobkorea",
@@ -488,7 +567,7 @@
    ],
    "key": "kofia:43735",
    "first_seen": "2026-12-30T12:08:48+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "kofia",
@@ -504,7 +583,7 @@
    ],
    "key": "kofia:43733",
    "first_seen": "2026-12-30T12:08:48+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "kofia",
@@ -520,7 +599,7 @@
    ],
    "key": "kofia:43732",
    "first_seen": "2026-12-30T12:08:48+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "saramin",
@@ -616,7 +695,7 @@
    ],
    "key": "kofia:43726",
    "first_seen": "2026-12-29T18:09:11+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "jobkorea",
@@ -697,7 +776,7 @@
    ],
    "key": "kofia:43722",
    "first_seen": "2026-12-29T16:08:50+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "saramin",
@@ -761,7 +840,7 @@
    ],
    "key": "kofia:43721",
    "first_seen": "2026-12-29T12:08:52+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "kofia",
@@ -777,7 +856,7 @@
    ],
    "key": "kofia:43719",
    "first_seen": "2026-12-29T12:08:52+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "saramin",
@@ -1003,7 +1082,7 @@
    ],
    "key": "saramin:55943443",
    "first_seen": "2026-12-28T16:08:52+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "saramin",
@@ -1854,7 +1933,7 @@
    ],
    "key": "saramin:55917211",
    "first_seen": "2026-12-23T16:08:50+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "saramin",
@@ -3514,14 +3593,14 @@
    "company": "에버브레인컨설팅(주)",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877449",
    "posted": "2026-12-18",
-   "deadline": "~ 01/02(토)",
+   "deadline": "내일마감",
    "meta": "서울 종로구 · 경력무관 · 대졸↑ · 정규직 · 4,200 만원",
    "keywords": [
     "트레이더"
    ],
    "key": "saramin:55877449",
    "first_seen": "2026-12-18T12:59:06+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "saramin",
@@ -10530,7 +10609,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-31T23:55:53+09:00"
+   "last_seen": "2027-01-01T06:25:36+09:00"
   },
   {
    "site": "jobkorea",
