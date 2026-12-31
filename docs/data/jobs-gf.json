@@ -1,6 +1,22 @@
 {
  "jobs": [
   {
+   "site": "saramin",
+   "id": "55974794",
+   "title": "[정규직] AI 활용 마케팅팀원 모집",
+   "company": "더금융 THE 금융서비스",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974794",
+   "posted": "2026-12-31",
+   "deadline": "~ 01/30(토)",
+   "meta": "경기 평택시 · 경력무관 · 학력무관 · 정규직",
+   "keywords": [
+    "마케팅"
+   ],
+   "key": "saramin:55974794",
+   "first_seen": "2026-12-31T23:55:53+09:00",
+   "last_seen": "2026-12-31T23:55:53+09:00"
+  },
+  {
    "site": "jobkorea",
    "id": "50624245",
    "title": "(주)피에프프로덕션 SNS 콘텐츠마케터 (카드뉴스/매거진) 채용",
@@ -63,7 +79,7 @@
    ],
    "key": "kofia:43741",
    "first_seen": "2026-12-30T18:08:52+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "kofia",
@@ -79,7 +95,7 @@
    ],
    "key": "kofia:43732",
    "first_seen": "2026-12-30T12:08:48+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "jobkorea",
@@ -338,7 +354,7 @@
    ],
    "key": "saramin:55900899",
    "first_seen": "2026-12-22T08:50:13+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "jobkorea",
@@ -1917,7 +1933,7 @@
    "last_seen": "2026-12-01T09:48:58+09:00"
   }
  ],
- "updated": "2026-12-31T15:31:03+09:00",
+ "updated": "2026-12-31T23:55:53+09:00",
  "profile": "gf",
  "name": "채용 알리미",
  "keywords": [
@@ -1929,11 +1945,12 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 656
+   "count": 622
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,

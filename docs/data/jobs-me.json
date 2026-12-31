@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:31:03+09:00",
+ "updated": "2026-12-31T23:55:53+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -10,11 +10,12 @@
  "sources": {
   "saramin": {
    "ok": true,
-   "count": 656
+   "count": 622
   },
   "jobkorea": {
-   "ok": true,
-   "count": 340
+   "ok": false,
+   "count": 0,
+   "error": "https://www.jobkorea.co.kr/Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page_No=1 요청 실패: HTTPSConnectionPool(host='www.jobkorea.co.kr', port=443): Max retries exceeded with url: /Search/?stext=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&tabType=recruit&ord=RegDtDesc&Page"
   },
   "kofia": {
    "ok": true,
@@ -37,7 +38,7 @@
    ],
    "key": "saramin:55974084",
    "first_seen": "2026-12-31T15:31:03+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "saramin",
@@ -53,7 +54,7 @@
    ],
    "key": "saramin:55973009",
    "first_seen": "2026-12-31T15:31:03+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "jobkorea",
@@ -85,7 +86,7 @@
    ],
    "key": "saramin:55965363",
    "first_seen": "2026-12-30T18:08:52+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "saramin",
@@ -150,7 +151,7 @@
    ],
    "key": "kofia:43742",
    "first_seen": "2026-12-30T18:08:52+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "kofia",
@@ -166,7 +167,7 @@
    ],
    "key": "kofia:43741",
    "first_seen": "2026-12-30T18:08:52+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "jobkorea",
@@ -358,7 +359,7 @@
    ],
    "key": "kofia:43740",
    "first_seen": "2026-12-30T16:08:52+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "kofia",
@@ -374,7 +375,7 @@
    ],
    "key": "kofia:43739",
    "first_seen": "2026-12-30T16:08:52+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "kofia",
@@ -390,7 +391,7 @@
    ],
    "key": "kofia:43737",
    "first_seen": "2026-12-30T16:08:52+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "jobkorea",
@@ -487,7 +488,7 @@
    ],
    "key": "kofia:43735",
    "first_seen": "2026-12-30T12:08:48+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "kofia",
@@ -503,7 +504,7 @@
    ],
    "key": "kofia:43733",
    "first_seen": "2026-12-30T12:08:48+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "kofia",
@@ -519,7 +520,7 @@
    ],
    "key": "kofia:43732",
    "first_seen": "2026-12-30T12:08:48+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "saramin",
@@ -615,7 +616,7 @@
    ],
    "key": "kofia:43726",
    "first_seen": "2026-12-29T18:09:11+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "jobkorea",
@@ -696,7 +697,7 @@
    ],
    "key": "kofia:43722",
    "first_seen": "2026-12-29T16:08:50+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "saramin",
@@ -760,7 +761,7 @@
    ],
    "key": "kofia:43721",
    "first_seen": "2026-12-29T12:08:52+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "kofia",
@@ -776,7 +777,7 @@
    ],
    "key": "kofia:43719",
    "first_seen": "2026-12-29T12:08:52+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "saramin",
@@ -1002,7 +1003,7 @@
    ],
    "key": "saramin:55943443",
    "first_seen": "2026-12-28T16:08:52+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "saramin",
@@ -1853,7 +1854,7 @@
    ],
    "key": "saramin:55917211",
    "first_seen": "2026-12-23T16:08:50+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "saramin",
@@ -2158,7 +2159,7 @@
    ],
    "key": "saramin:55907397",
    "first_seen": "2026-12-22T18:01:50+09:00",
-   "last_seen": "2026-12-30T21:20:01+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "jobkorea",
@@ -3088,7 +3089,7 @@
    ],
    "key": "saramin:55891037",
    "first_seen": "2026-12-21T11:41:51+09:00",
-   "last_seen": "2026-12-30T21:20:01+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "jobkorea",
@@ -3520,7 +3521,7 @@
    ],
    "key": "saramin:55877449",
    "first_seen": "2026-12-18T12:59:06+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "saramin",
@@ -3801,14 +3802,14 @@
    "company": "HR컨설팅(주)",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55868558",
    "posted": "2026-12-17",
-   "deadline": "~ 01/01(금)",
+   "deadline": "내일마감",
    "meta": "서울 강남구 · 경력 2~7년 · 대졸↑ · 정규직",
    "keywords": [
     "운용역"
    ],
    "key": "saramin:55868558",
    "first_seen": "2026-12-17T16:08:57+09:00",
-   "last_seen": "2026-12-30T21:20:01+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "kofia",
@@ -4253,7 +4254,7 @@
    "company": "(주)유니코써치",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856442",
    "posted": "2026-12-16",
-   "deadline": "내일마감",
+   "deadline": "오늘마감",
    "meta": "서울 영등포구 · 경력 4~11년 · 대졸↑ · 정규직",
    "keywords": [
     "운용역",
@@ -4262,7 +4263,7 @@
    ],
    "key": "saramin:55856442",
    "first_seen": "2026-12-16T14:08:49+09:00",
-   "last_seen": "2026-12-30T21:20:01+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "saramin",
@@ -4271,14 +4272,14 @@
    "company": "(주)피너클써치",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55856328",
    "posted": "2026-12-16",
-   "deadline": "내일마감",
+   "deadline": "오늘마감",
    "meta": "서울 영등포구 · 경력10년↑ · 대졸↑ · 정규직",
    "keywords": [
     "운용역"
    ],
    "key": "saramin:55856328",
    "first_seen": "2026-12-16T14:08:49+09:00",
-   "last_seen": "2026-12-30T21:20:01+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "saramin",
@@ -10529,7 +10530,7 @@
    ],
    "key": "saramin:55722444",
    "first_seen": "2026-12-01T21:30:19+09:00",
-   "last_seen": "2026-12-31T15:31:03+09:00"
+   "last_seen": "2026-12-31T23:55:53+09:00"
   },
   {
    "site": "jobkorea",
