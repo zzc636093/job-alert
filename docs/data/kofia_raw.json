@@ -1,6 +1,22 @@
 {
-    "updated":  "2026-12-30T20:08:33+09:00",
+    "updated":  "2026-12-31T14:08:32+09:00",
     "jobs":  [
+                 {
+                     "site":  "kofia",
+                     "id":  "43748",
+                     "title":  "[한국투자증권] 연금혁신본부 퇴직연금 세무전문가(세무사) 경력직 채용",
+                     "company":  "한국투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43748",
+                     "posted":  "2026-12-31"
+                 },
+                 {
+                     "site":  "kofia",
+                     "id":  "43747",
+                     "title":  "[한국투자증권] 연금혁신본부 연금컨설팅부 퇴직연금 계리사 채용",
+                     "company":  "한국투자증권",
+                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43747",
+                     "posted":  "2026-12-31"
+                 },
                  {
                      "site":  "kofia",
                      "id":  "43746",
@@ -224,22 +240,6 @@
                      "company":  "케이펙스자산운용",
                      "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43719",
                      "posted":  "2026-12-29"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43718",
-                     "title":  "[브이아이자산운용] Quant운용팀 채용 공고",
-                     "company":  "브이아이자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43718",
-                     "posted":  "2026-12-29"
-                 },
-                 {
-                     "site":  "kofia",
-                     "id":  "43717",
-                     "title":  "[교보자산운용] 연금WM 디지털마케팅(사원~대리급) 채용공고 (~1/3)",
-                     "company":  "교보자산운용",
-                     "url":  "https://www.kofia.or.kr/brd/m_96/view.do?seq=43717",
-                     "posted":  "2026-12-28"
                  }
              ]
 }
