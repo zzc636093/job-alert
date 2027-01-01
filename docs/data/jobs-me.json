@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:49:14+09:00",
+ "updated": "2027-01-01T16:00:14+09:00",
  "keywords": [
   "트레이더",
   "운용역",
@@ -9,8 +9,9 @@
  ],
  "sources": {
   "saramin": {
-   "ok": true,
-   "count": 656
+   "ok": false,
+   "count": 0,
+   "error": "https://www.saramin.co.kr/zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94&recruitSort=reg_dt&recruitPageCount=40&recruitPage=1 요청 실패: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%ED%8A%B8%EB%A0%88%E"
   },
   "jobkorea": {
    "ok": true,
@@ -53,7 +54,7 @@
    ],
    "key": "jobkorea:50626409",
    "first_seen": "2027-01-01T06:25:36+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "jobkorea",
@@ -69,7 +70,7 @@
    ],
    "key": "jobkorea:50626386",
    "first_seen": "2027-01-01T06:25:36+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "jobkorea",
@@ -85,7 +86,7 @@
    ],
    "key": "jobkorea:50626352",
    "first_seen": "2027-01-01T06:25:36+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "jobkorea",
@@ -101,7 +102,7 @@
    ],
    "key": "jobkorea:50625712",
    "first_seen": "2027-01-01T06:25:36+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "saramin",
@@ -230,7 +231,7 @@
    ],
    "key": "kofia:43742",
    "first_seen": "2026-12-30T18:08:52+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "kofia",
@@ -246,7 +247,7 @@
    ],
    "key": "kofia:43741",
    "first_seen": "2026-12-30T18:08:52+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "jobkorea",
@@ -438,7 +439,7 @@
    ],
    "key": "kofia:43740",
    "first_seen": "2026-12-30T16:08:52+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "kofia",
@@ -454,7 +455,7 @@
    ],
    "key": "kofia:43739",
    "first_seen": "2026-12-30T16:08:52+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "kofia",
@@ -470,7 +471,7 @@
    ],
    "key": "kofia:43737",
    "first_seen": "2026-12-30T16:08:52+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "jobkorea",
@@ -486,7 +487,7 @@
    ],
    "key": "jobkorea:50618639",
    "first_seen": "2026-12-30T16:08:52+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "jobkorea",
@@ -567,7 +568,7 @@
    ],
    "key": "kofia:43735",
    "first_seen": "2026-12-30T12:08:48+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "kofia",
@@ -583,7 +584,7 @@
    ],
    "key": "kofia:43733",
    "first_seen": "2026-12-30T12:08:48+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "kofia",
@@ -599,7 +600,7 @@
    ],
    "key": "kofia:43732",
    "first_seen": "2026-12-30T12:08:48+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "saramin",
@@ -695,7 +696,7 @@
    ],
    "key": "kofia:43726",
    "first_seen": "2026-12-29T18:09:11+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "jobkorea",
@@ -776,7 +777,7 @@
    ],
    "key": "kofia:43722",
    "first_seen": "2026-12-29T16:08:50+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "saramin",
@@ -840,7 +841,7 @@
    ],
    "key": "kofia:43721",
    "first_seen": "2026-12-29T12:08:52+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "kofia",
@@ -856,7 +857,7 @@
    ],
    "key": "kofia:43719",
    "first_seen": "2026-12-29T12:08:52+09:00",
-   "last_seen": "2027-01-01T11:49:14+09:00"
+   "last_seen": "2027-01-01T16:00:14+09:00"
   },
   {
    "site": "saramin",
